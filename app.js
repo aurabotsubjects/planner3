@@ -366,7 +366,7 @@ const closeModal=()=>{$('#modal').hidden=true;$('#modal').innerHTML='';M=null};
 function defaultSrc(t){const n=+((t.name.match(/Term\s*(\d)/i)||[])[1]||1),yr=P(t.start).getFullYear(),y27=yr>=2027;
  const find=(arr,fn)=>(arr||[]).find(fn)||(arr||[])[0];
  const W=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('Writing Process')),
-  SP=find(SPELLING_LESSON_DATA.terms,x=>y27?x.name.startsWith('Year 5 charts — Term '+n):x.name.startsWith('Term '+n)),
+  SP=find(SPELLING_LESSON_DATA.terms,x=>x.name.startsWith('Year 5 charts — Term '+n)),
   DV=find(DEVOTIONS_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('2027')),
   RD=y27&&n===1?(READING_LESSON_DATA.topics.find(x=>/^Boy/.test(x.name))||READING_LESSON_DATA.topics[0]):READING_LESSON_DATA.topics[0],
   areas=TOPIC_LESSON_DATA.areas,A27=areas.find(a=>a.name==='2027 Topics'),AA=areas.find(a=>a.name==='All'),REO=areas.find(a=>/Reo/.test(a.name)),PEA=areas.find(a=>a.name==='PE');
@@ -374,7 +374,7 @@ function defaultSrc(t){const n=+((t.name.match(/Term\s*(\d)/i)||[])[1]||1),yr=P(
  const T2u=REO&&(REO.units.find(u=>y27?u.name.includes('2027 — Term '+n):u.name.includes('Term '+n))||REO.units[0]);
  return{math:{sel:[MATH_LESSON_DATA.topics[0].name],start:1},writing:{sel:[W&&W.name],start:1},reading:{sel:[RD&&RD.name],start:1},spelling:{sel:[SP&&SP.name],start:1},devotion:{sel:[DV&&DV.name],start:1},
   topic1:{sel:[T1.a&&T1.a.name,T1.u&&T1.u.name],start:1},topic2:{sel:[REO&&REO.name,T2u&&T2u.name],start:1},pe:{sel:[PEA&&PEA.units.length?PEA.units[(n-1)%PEA.units.length].name:''],start:1},verse:{start:1},wonder:{start:1}}}
-function srcValid(c){try{return c.devotion.sel[0]&&SRC.devotion.data().terms.some(x=>x.name===c.devotion.sel[0])&&MATH_LESSON_DATA.topics.some(x=>x.name===c.math.sel[0])}catch(e){return false}}
+function srcValid(c){try{return c.devotion.sel[0]&&SRC.devotion.data().terms.some(x=>x.name===c.devotion.sel[0])&&MATH_LESSON_DATA.topics.some(x=>x.name===c.math.sel[0])&&c.spelling&&SPELLING_LESSON_DATA.terms.some(x=>x.name===c.spelling.sel[0])}catch(e){return false}}
 function builderOpen(){const t=curTerm();if(!t.src||!srcValid(t.src))t.src=defaultSrc(t);const c=t.src;if(!c.pe)c.pe=defaultSrc(t).pe;
  const peUnits=((TOPIC_LESSON_DATA.areas.find(a=>a.name==='PE')||{}).units||[]).map(u=>u.name);
  const row=(label,sk,key,pre)=>`<div class="src"><b>${label}</b><div>${selectsHTML('b-'+key,sk,c[key].sel,pre)}<div class="row small" style="margin-top:4px">Start at week <input type="number" min="1" max="60" value="${c[key].start}" id="b-${key}-w" style="width:62px"> of the lesson data</div></div></div>`;
@@ -412,7 +412,10 @@ function doBuild(){const t=curTerm(),c=t.src,mode=document.querySelector('input[
    else if(k==='Roll & Devotion')p=fromWeek('devotion',c.devotion.sel,w,c.devotion.start,WD[i]);
    else if(k==='Writing')p=fromWeek('writing',c.writing.sel,w,c.writing.start,WD[i]);
    else if(k==='Reading')p=fromWeek('reading',c.reading.sel,w,c.reading.start,WD[i]);
-   else if(k==='Spelling'||k==='Testing')p=fromWeek('spelling',c.spelling.sel,w,c.spelling.start,WD[i]);
+   else if(k==='Testing')p=fromWeek('spelling',c.spelling.sel,w,c.spelling.start,WD[i]);
+   else if(k==='Spelling'){/* spelling runs Tue-Thu here, so the three chart lessons (data Mon-Wed) land on Tue-Thu; the data's Thursday review is added to Thursday */
+    const dm={Tuesday:'Monday',Wednesday:'Tuesday',Thursday:'Wednesday'}[WD[i]];p=fromWeek('spelling',c.spelling.sel,w,c.spelling.start,dm||WD[i]);
+    if(p&&dm){p.label=p.label.replace(/^\w+day: /,WD[i]+': ');if(WD[i]==='Thursday'){const rv=fromWeek('spelling',c.spelling.sel,w,c.spelling.start,'Thursday');if(rv)p.summary+='\n\nREVIEW (if time, or use on Friday before the test) — '+rv.label.replace(/^\w+day: /,'')+'\n'+rv.summary}}}
    else if(k==='Topic 1'||k==='Topic')p=fromWeek('topic',c.topic1.sel,w,c.topic1.start,WD[i]);
    else if(k==='Topic 2'){if(WD[i]==='Tuesday'||WD[i]==='Friday')p=peLesson(c.pe,peIx[d]);else if(WD[i]==='Thursday')p=null;else p=reoLesson(c.topic2,reoIx[d])}
    else if(k==='Homework'){const vs=verses(),ws=wonders();if(vs.length)b.verse=verseObj(vs[(c.verse.start-1+w)%vs.length]);if(ws.length)b.wonder=wonderObj(ws[(c.wonder.start-1+w)%ws.length]);filled++}
