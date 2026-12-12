@@ -148,7 +148,7 @@ function sideHTML(){const nav=(v,ic,l,x)=>`<button class="nav${V.view===v&&!x?' 
  <div class="sec-t">Plan</div>
  ${nav('today','☀','Today')}${`<button class="nav${V.view==='tomorrow'?' on':''}" data-a="go" data-v="tomorrow"><span class="ic">➜</span>Tomorrow</button>`}
  ${nav('week','▦','This Week')}${nav('month','▤','Month View')}${nav('term','◫','Term Plan')}
- <a class="nav" href="https://aurabotsubjects.github.io/LessonPlans/" target="_blank" rel="noopener"><span class="ic">▢</span>Lesson Plans<span class="tag">↗</span></a>
+ ${nav('lessons','▢','Lesson Plans')}
  <div class="sec-t">Subjects</div>
  ${SUBJECTS.map(([k,l])=>`<button class="subj${V.view==='subject'&&V.subj===k?' on':''}" data-a="subj" data-v="${k}" style="--h:var(--hl-${k})"><span>${l}</span></button>`).join('')}
  <div class="sec-t">Notes and to-dos</div>
@@ -160,12 +160,32 @@ function sideHTML(){const nav=(v,ic,l,x)=>`<button class="nav${V.view===v&&!x?' 
 
 /* ---------- shared bits ---------- */
 function summaryHTML(b){const p=[];
- if(b.plan&&b.plan.summary)p.push(esc(b.plan.summary));
+ if(b.plan&&b.plan.summary)p.push(fmtPlan(b.plan.summary));
  if(b.verse)p.push(`<span class="lt">Memory verse:</span> ${esc(b.verse.reference)} — ${esc(b.verse.text)}`);
  if(b.wonder)p.push(`<span class="lt">Weekly Wonder:</span> ${esc(b.wonder.question)}<br><span class="lt">Answer:</span> ${esc(b.wonder.answer)}<br>${(b.wonder.facts||[]).map((f,i)=>`${i+1}. ${esc(f)}`).join('<br>')}`);
  if(b.note&&b.note.trim())p.push(`<span class="lt">Notes:</span> ${esc(b.note)}`);
  if(b.links&&b.links.length)p.push(`<span class="lt">Links:</span> `+b.links.map(x=>{const q=parseLink(x);return`<a href="${esc(q.href)}" target="_blank" rel="noopener">${esc(q.label)}</a>`}).join(' · '));
  return p.length?p.join('<br><br>'):null}
+
+/* lesson-plan text -> tidy, styled sections (labels, chips, lists) */
+function fmtPlan(txt){const L=String(txt).split('\n');let out='',first=true,sub=0;
+ const close=()=>{if(sub){out+='</div>';sub=0}};
+ const chips=s=>s.split(/,\s+|;\s+/).filter(Boolean).map(w=>`<span class="pl-chip">${esc(w.trim())}</span>`).join('');
+ const items=s=>`<ul class="pl-ul">`+s.split(/\s+·\s+|;\s+(?=I )/).map(x=>`<li>${esc(x.trim())}</li>`).join('')+`</ul>`;
+ L.forEach(raw=>{if(!raw.trim()){close();return}
+  const ind=/^\s{1,}\S/.test(raw),ln=raw.trim();
+  if(first){first=false;if(!/^(Learning intention|Objective|WALT)/i.test(ln)){close();out+=`<div class="pl-lead">${esc(ln)}</div>`;return}}
+  if(ind){if(!sub){out+='<div class="pl-sub">';sub=1}if(/^1 [A-Z]/.test(ln)&&/\s2 [A-Z]/.test(ln)){out+=ln.split(/\s(?=\d{1,2} [A-Z])/).map(x=>{const q=x.match(/^(\d{1,2}) (.*)$/);return`<div class="pl-it pl-st"><b>${q[1]}</b><span>${esc(q[2])}</span></div>`}).join('');return}
+   out+=`<div class="pl-it">${esc(ln)}</div>`;return}
+  close();
+  let m=/:$/.test(ln)?null:ln.match(/^([A-Z][^:.]{1,44}):\s+(.+)$/);
+  if(m){const lab=m[1],val=m[2];
+   if(/words|vocab/i.test(lab)&&val.split(/,\s+/).length>2&&val.length<220)out+=`<div class="pl-sec"><span class="pl-lab">${esc(lab)}</span><div class="pl-chips">${chips(val)}</div></div>`;
+   else if(/criteria/i.test(lab)&&/\s·\s|;\s+I /.test(val))out+=`<div class="pl-sec"><span class="pl-lab">${esc(lab)}</span>${items(val)}</div>`;
+   else out+=`<div class="pl-sec"><span class="pl-lab">${esc(lab)}</span> ${esc(val)}</div>`;return}
+  if(/:$/.test(ln)&&ln.length<95){out+=`<div class="pl-head">${esc(ln.replace(/:$/,''))}</div>`;return}
+  out+=`<div class="pl-sec">${esc(ln)}</div>`});
+ close();return`<div class="pl">${out}</div>`}
 function parseLink(raw){let label=raw,url=raw;if(raw.includes('::')){const p=raw.split('::');label=p[0].trim();url=p.slice(1).join('::').trim()}
  return{label,href:/^[a-zA-Z][a-zA-Z\d+\-.]*:/.test(url)?url:'https://'+url}}
 const labelOf=b=>b.plan&&b.plan.label?b.plan.label:(b.verse?`Verse ${b.verse.number}: ${b.verse.reference}`:b.wonder?`Wonder ${b.wonder.number}: ${b.wonder.answer}`:'');
@@ -279,6 +299,27 @@ function subjectView(k){
  return`<div class="bar"><h2><span style="background:var(--hl-${k});padding:0 6px;border-radius:6px">${name}</span></h2><select data-ch="termsel">${terms().map(x=>`<option value="${x.id}"${x.id===t.id?' selected':''}>${esc(x.name)}</option>`).join('')}</select><span class="small">${L.length} planned lessons in ${esc(t.name)}</span></div>
  <div class="card">${L.length?L.map(({d,b})=>`<div class="srow"><div class="dd">${WDS[dow(d)]} ${fmtShort(d)}<small>Week ${weekNo(t,d)}</small></div><div class="tx"><b>${esc(labelOf(b)||b.t)}</b>${esc((b.plan&&b.plan.summary)||'')}${b.note?`<div><i>${esc(b.note)}</i></div>`:''}<button class="btn sm ghost noprint" data-a="edit" data-d="${d}" data-id="${b.id}">✎ Edit</button></div></div>`).join(''):`<p class="empty">No ${name} lessons planned in this term yet. Use <b>Term Plan → Build this term</b> to fill them in.</p>`}</div>`}
 
+
+/* ---------- LESSON PLANS (in-app browser, same look as the planner) ---------- */
+function lpStep(d){if(V.lp.sk==='homework'){const n=verses().length+wonders().length;V.lp.day=Math.max(0,Math.min(n-1,(V.lp.day||0)+d));render();return}const s=SRC[V.lp.sk],r=resolve(s,V.lp.sel),L=r.lists[s.lv.length-1]||[];V.lp.day=Math.max(0,Math.min(L.length-1,(V.lp.day||0)+d));render()}
+
+function homeworkLessons(){const vs=verses().map(v=>verseObj(v)),ws=wonders().map(w=>wonderObj(w)),all=[...vs.map(v=>({t:'Memory verse',l:`Verse ${v.number}: ${v.reference}`,v})),...ws.map(w=>({t:'Weekly Wonder',l:`Wonder ${w.number}: ${w.answer}`,w}))];
+ const di=Math.min(V.lp.day||0,Math.max(0,all.length-1)),cur=all[di],hl='var(--c-homework)';
+ const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">Homework</span><span class="lp-path">${cur.t}</span></div><h2 class="lp-h">${esc(cur.l)}</h2>${cur.v?`<div class="pl"><div class="pl-sec"><span class="pl-lab">Reference</span> ${esc(cur.v.reference)}</div><div class="pl-sec"><span class="pl-lab">Verse</span> ${esc(cur.v.text)}</div></div>`:`<div class="pl"><div class="pl-sec"><span class="pl-lab">Question</span> ${esc(cur.w.question)}</div><div class="pl-sec"><span class="pl-lab">Answer</span> ${esc(cur.w.answer)}</div><div class="pl-head">Facts</div><ul class="pl-ul">${(cur.w.facts||[]).map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No homework items.</p>';
+ return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div><div class="lp-tabs">${SUBJECTS.map(([k,l])=>`<button class="chip${k==='homework'?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="lp-grid"><section class="card lp-side"><div class="lp-list" style="margin-top:0">${all.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}">${esc(o.l)}</button>`).join('')}</div></section><section>${body}</section></div>`}
+function lessonsView(){
+ if(!V.lp)V.lp={sk:'spelling',sel:[],day:0};if(V.lp.sk==='homework')return homeworkLessons();const sk=V.lp.sk,s=SRC[sk],r=resolve(s,V.lp.sel),n=s.lv.length;
+ const subs=SUBJECTS;
+ const pick=r.lists.slice(0,n-1).map((L,i)=>`<label class="fl">${esc(s.names[i])}</label><select data-ch="lpsel" data-l="${i}" style="width:100%">${L.map(o=>`<option value="${esc(s.lv[i].val(o))}"${o===r.items[i]?' selected':''}>${esc(s.lv[i].txt(o))}</option>`).join('')}</select>`).join('');
+ const days=r.lists[n-1]||[],di=Math.min(V.lp.day||0,Math.max(0,days.length-1)),cur=days[di];
+ const lab=o=>s.lbl(o),hl=`var(--c-${sk})`;
+ const list=days.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}"><b>${esc(sk==='math'||sk==='topic'&&false?'':'')}</b>${esc(lab(o))}</button>`).join('');
+ const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">${esc((SUBJECTS.find(x=>x[0]===sk)||[])[1])}</span><span class="lp-path">${r.items.slice(0,n-1).map(o=>esc(o&&(o.name||o.label)||'')).join(' › ')}</span></div><h2 class="lp-h">${esc(lab(cur))}</h2><div class="sum" style="border:0;padding:0;margin:0;font-size:13.5px">${fmtPlan(cur.summary||'')}</div><div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No lessons here yet.</p>';
+ return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div>
+ <div class="lp-tabs">${subs.map(([k,l])=>`<button class="chip${k===sk?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="lp-grid"><section class="card lp-side">${pick}<div class="lp-list">${list}</div></section><section>${body}</section></div>`}
+
 /* ---------- TODOS / NOTES ---------- */
 function todosView(){const open=S.todos.filter(x=>!x.done),done=S.todos.filter(x=>x.done);
  const grp=(l,f)=>{const L=open.filter(f);return L.length?`<h2 style="margin-top:12px">${l}</h2>${todoList(L)}`:''};
@@ -320,6 +361,7 @@ function render(){
  else if(v==='month'){if(!V.month){const d=P(selDate());V.month={y:d.getFullYear(),m:d.getMonth()}}h=monthView(V.month.y,V.month.m)}
  else if(v==='term')h=termView();
  else if(v==='subject')h=subjectView(V.subj);
+ else if(v==='lessons')h=lessonsView();
  else if(v==='todos')h=todosView();
  else if(v==='notes')h=notesView();
  else h=settingsView();
@@ -456,7 +498,7 @@ function download(name,text){const a=document.createElement('a');a.href=URL.crea
 
 /* ---------- actions ---------- */
 const A={
- go:e=>setView(e.dataset.v),subj:e=>setView('subject',{subj:e.dataset.v}),theme:e=>{S.theme=e.dataset.v;save();render()},
+ go:e=>setView(e.dataset.v),lpsk:e=>{V.lp={sk:e.dataset.v,sel:[],day:0};render()},lpprev:()=>{lpStep(-1)},lpnext:()=>{lpStep(1)},lpday:e=>{V.lp.day=+e.dataset.v;render()},subj:e=>setView('subject',{subj:e.dataset.v}),theme:e=>{S.theme=e.dataset.v;save();render()},
  open:e=>{const k=e.dataset.d+'|'+e.dataset.id;V.open=V.open===k?null:k;render()},
  edit:e=>{ev&&ev.stopPropagation;editorOpen(e.dataset.d,e.dataset.id)},add:e=>editorOpen(e.dataset.d),
  goday:e=>{V.date=e.dataset.d;setView('today')},goweek:e=>{V.wk=mondayOf(e.dataset.d);setView('week')},
@@ -503,7 +545,8 @@ document.addEventListener('change',e=>{const t=e.target,c=t.dataset&&t.dataset.c
  if(!c)return;
  if(c==='pick')pickChange(t);else if(c==='mtopic')planPane(t.value,M&&M.id?ensureDay(M.d).blocks.find(x=>x.id===M.id):null);
  else if(c==='mhw')hwPrev();else if(c==='datepick'){if(t.value){V.date=nextSchoolDay(t.value);render()}}
- else if(c==='termsel'){S.termId=t.value;save();render()}
+ else if(c==='lpsel'){const l=+t.dataset.l;V.lp.sel=V.lp.sel.slice(0,l);V.lp.sel[l]=t.value;V.lp.day=0;render()}
+  else if(c==='termsel'){S.termId=t.value;save();render()}
  else if(c==='reliefdate'){const d=t.value;$('#rN').value=S.relief[d]||''}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();
  if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.enter){const a=e.target.dataset.enter;A[a]?.(e.target)}});

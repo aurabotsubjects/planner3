@@ -1854,10 +1854,6 @@ window.TOPIC_LESSON_DATA = {
    ]
   },
   {
-   "name": "Art",
-   "units": []
-  },
-  {
    "name": "PE",
    "units": [
     {
