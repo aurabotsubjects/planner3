@@ -4,646 +4,6 @@ window.READING_LESSON_DATA = {
  "subject": "Reading",
  "topics": [
   {
-   "name": "Te Haerenga — Term Reading Voyage",
-   "weeks": [
-    {
-     "name": "Week 1",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: The Journey",
-       "summary": "Whole-class introduction to \"The Journey\", a Year 5/6 fiction story about Wilfred, a young godwit reluctant to join his flock's huge migration from Alaska to New Zealand under respected leader Captain Thunder. Lead-in questions explore doing things you don't want to and prior knowledge of animal migration. Ten key words are taught, including godwit, flock, solemnly, elder and duty. The teacher reads the story together, then checks literal comprehension of the journey's distance, the storm, and how the flock survives it. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension, with light bicultural content by design, setting up the non-fiction kūaka story in Week 8."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: The Journey",
-       "summary": "Guided reading in level groups on The Journey: Group A re-reads the opening pages with the teacher and sequences four picture/sentence cards in order. Group B (teacher-led) focuses on how dialogue reveals character, finding evidence Wilfred is nervous and evidence he becomes brave. Group C explores inference and humour, writing a new line of dialogue Wilfred might say after landing in New Zealand, staying true to character. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: The Journey",
-       "summary": "Paired reading activities on The Journey: a Hot Seat interview of Captain Thunder about the storm and the meaning of the journey, Storm Sequencing of six cut-up sentences describing the storm, a Vocabulary Match-Up on terms like godwit, flock and duty, and a True or False Detective task finding text evidence to prove or disprove eight statements about the story. Curriculum focus: comprehension strategies including inference and evidence-finding, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): The Journey",
-       "summary": "Understanding Project (Part 1) for The Journey: pairs choose a project format — a six-panel comic strip retelling the storm from Captain Thunder's memory, a persuasive mini-speech on whether they'd join the Journey if they were Wilfred, a fact file/travel brochure inviting godwits to New Zealand, or a podcast-style voice diary in role as Wilfred the night before leaving Alaska. About 5 minutes recaps the story and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: The Journey",
-       "summary": "Understanding Project (Part 2) and presentations for The Journey: pairs spend 20–25 minutes finishing and polishing their chosen project (comic strip, persuasive speech, fact file/brochure, or voice diary), then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". This first week's project sets the pattern for the term, closing with the flock's arrival and Wilfred's growth from reluctant to brave. Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 2",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Journey of a Waka",
-       "summary": "Whole-class introduction to \"Journey of a Waka\", a Year 5/6 School Journal explainer on how the ancestors of Māori sailed to Aotearoa aboard waka hourua, covering the signs it was time to leave, essential items carried, the four key crew roles, and the signs land was near. Lead-in questions explore packing for an ocean crossing with no map and prior knowledge of Polynesian wayfinding. Ten key words are taught, including waka hourua, rangatira, tohunga, kaihautū and kaiurungi. The teacher reads the multi-section text together, then checks literal comprehension of the voyage, roles and navigation signs. Curriculum focus: oral language, vocabulary knowledge including kupu Māori, non-fiction text features, and strong bicultural perspectives."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Journey of a Waka",
-       "summary": "Guided reading in level groups on Journey of a Waka: Group A re-reads one section at a time with the teacher, highlighting a key fact from each. Group B locates information across the non-linear, multi-section text, answering questions and matching each role name to its job. Group C compares traditional wayfinding — stars, currents, wind, birds — with modern GPS/compass navigation, discussing which they would trust more and why. Curriculum focus: reading progression through using text features to locate information, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Journey of a Waka",
-       "summary": "Paired reading activities on Journey of a Waka: a Text Feature Scavenger Hunt listing every heading and explaining each section, a Role Card Match racing to pair role titles (rangatira, tohunga, kaihautū, kaiurungi) with their jobs, a Packing List Debate ranking the top five essential items for survival, and Nature-Clue Detectives sorting clues into signs of departure, signs of land, or navigation methods. Curriculum focus: non-fiction text features, comprehension strategies for locating and categorising information, collaborative talk, and bicultural perspectives."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Journey of a Waka",
-       "summary": "Understanding Project (Part 1) for Journey of a Waka: pairs choose a format — an infographic on how to survive a waka hourua journey, a role-play news report interviewing a tohunga about reading stars and currents, a labelled diagram/model of a waka hourua showing supplies and crew positions, or a persuasive pitch for which animal the waka should carry. About 5 minutes recaps the text and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesis, oral language, and bicultural perspectives."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Journey of a Waka",
-       "summary": "Understanding Project (Part 2) and presentations for Journey of a Waka: pairs spend 20–25 minutes finishing their infographic, news report, diagram, or persuasive pitch, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing and relating to others, and synthesis creating a text in response to reading, building bicultural knowledge of voyaging roles for later weeks."
-      }
-     ]
-    },
-    {
-     "name": "Week 3",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Beyond the Reef",
-       "summary": "Whole-class introduction to \"Beyond the Reef\", a genuine Moriori oral history following Ri'i, whose village secretly prepares to leave Rēkohu at night after fighting breaks out, guided by his grieving grandfather Horopapa's dream of a peaceful new island. Lead-in questions explore keeping a big secret from a close friend and prior knowledge of the Moriori people and Rēkohu. Ten words are taught, including paihihi, karakii, umere, hunau and etchu. The teacher reads the story together, then checks literal comprehension of Ri'i's secret job, the departure, and crossing beyond the reef. Curriculum focus: oral language, vocabulary, and bicultural perspectives handled sensitively."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Beyond the Reef",
-       "summary": "Guided reading in level groups on Beyond the Reef: Group A re-reads the three sections with the teacher and sequences six event cards from the fighting breaking out to the canoes crossing the reef. Group B finds evidence Ri'i feels both fear and hope, and discusses why the departure needed to stay secret. Group C infers what Horopapa's dream might represent and compares the roles and preparations here with Journey of a Waka from Week 2. Curriculum focus: reading progression through inference and understanding time-shifts, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Beyond the Reef",
-       "summary": "Paired reading activities on Beyond the Reef: a Farewell Hot Seat re-enacting Ri'i and Moe's last meeting by the reef, Event Sequencing of six to eight cut-up sentences with text evidence, a Vocabulary Match-Up on terms like paihihi, karakii and hunau, and a Secret-Keeper Dilemma debating whether it was right to keep the departure secret from Moe. Curriculum focus: comprehension strategies for inference and evidence-finding, collaborative talk, and bicultural perspectives."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Beyond the Reef",
-       "summary": "Understanding Project (Part 1) for Beyond the Reef: pairs choose a format — a six-panel comic strip retelling the farewell between Ri'i and Moe, a diary entry as Ri'i the night before leaving, a persuasive mini-speech on whether the village council should have chosen peace sooner, or a labelled voyage map of the four canoes and crew roles linking to Week 2. About 5 minutes recaps the story and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and bicultural perspectives."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Beyond the Reef",
-       "summary": "Understanding Project (Part 2) and presentations for Beyond the Reef: pairs spend 20–25 minutes finishing their comic strip, diary entry, persuasive speech, or voyage map, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing and relating to others, and synthesis creating a text in response to reading, carrying the Moriori migration story forward into Week 4's history."
-      }
-     ]
-    },
-    {
-     "name": "Week 4",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: A Short History of Rēkohu",
-       "summary": "Whole-class introduction to \"A Short History of Rēkohu\", a timeline text tracing Moriori history from the peace-making Law of Nunuku through the 1835 invasion, a false 1916 School Journal story, the significance of Tame Horomona Rehe (Tommy Solomon), and today's efforts to recognise Moriori culture. Lead-in questions explore choosing peace when treated unfairly and prior knowledge of the Moriori people. Ten words are taught, including tchakat henu, Law of Nunuku, invasion, dendroglyphs and resilience. The teacher reads the timeline together, then checks literal comprehension of key dates and events. Curriculum focus: oral language, vocabulary, and Aotearoa histories perspectives handled with care."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: A Short History of Rēkohu",
-       "summary": "Guided reading in level groups on A Short History of Rēkohu: Group A re-reads the timeline in date order with the teacher and sequences five to six major events. Group B explains the Law of Nunuku in their own words and finds evidence of the 1835 invasion and Moriori's response. Group C examines why the false 1916 story had a lasting impact and compares it with today's efforts to reclaim the true history. Curriculum focus: reading progression through chronological/timeline features and cause and effect, differentiated instruction, and Aotearoa histories perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: A Short History of Rēkohu",
-       "summary": "Paired reading activities on A Short History of Rēkohu: Timeline Sequencing matching event cards to correct dates, a Vocabulary Match-Up on terms like tchakat henu, dendroglyphs and marae, a respectful Law of Nunuku Discussion on choosing peace even when treated unfairly, and Fact-Check Detectives comparing the false 1916 School Journal excerpt with the real history. Curriculum focus: non-fiction text features, comprehension strategies for evidence-finding and comparing sources, collaborative talk, and Aotearoa histories perspectives."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): A Short History of Rēkohu",
-       "summary": "Understanding Project (Part 1) for A Short History of Rēkohu: pairs choose a format — an annotated timeline poster of eight to ten key events, a persuasive speech on why learning true history matters even when it's hard, a fact file on Kopinga Marae or the Chatham Island black robin, or a respectful role-play interview with a Moriori elder discussing the Law of Nunuku. About 5 minutes recaps the timeline and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and Aotearoa histories perspectives."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: A Short History of Rēkohu",
-       "summary": "Understanding Project (Part 2) and presentations for A Short History of Rēkohu: pairs spend 20–25 minutes finishing their timeline poster, persuasive speech, fact file, or role-play interview, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing, relating to others and thinking critically, and Aotearoa histories perspectives, setting up Week 5's Moriori engineering story."
-      }
-     ]
-    },
-    {
-     "name": "Week 5",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Where No Boat Could Live",
-       "summary": "Whole-class introduction to \"Where No Boat Could Live\", an explanation text on how Moriori engineered the wash-through waka for the fierce \"roaring forties\" seas around the Chatham Islands, including a dismissive 1791 quote from European visitor James Johnstone comparing the waka to \"wheelbarrows\". Lead-in questions explore building a boat to survive stormy seas and prior knowledge of the Chatham Islands' weather. Ten words are taught, including roaring forties, dugout canoe, wash-through waka, ballast and buoyant. The teacher reads the text together, then checks literal comprehension of the design and materials. Curriculum focus: oral language, vocabulary, bicultural perspectives, and a Science/Technology link."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Where No Boat Could Live",
-       "summary": "Guided reading in level groups on Where No Boat Could Live: Group A re-reads the sections on waka kōrari and waka pahī with the teacher and labels a diagram with key parts. Group B explains why letting water \"wash through\" made the waka safer and finds evidence of how Europeans misunderstood the design. Group C evaluates bias by comparing Johnstone's 1791 \"wheelbarrows\" quote with what is now known, connecting to Week 4's false 1916 story. Curriculum focus: reading progression through technical vocabulary and evaluating primary sources, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Where No Boat Could Live",
-       "summary": "Paired reading activities on Where No Boat Could Live: Label the Waka diagramming parts and materials, a Vocabulary Match-Up on terms like ballast, buoyant, capsize, bow and stern, First Impressions vs Facts comparing Johnstone's dismissive quote with the true engineering, and a Design Challenge Discussion on building a boat from natural materials for a stormy sea. Curriculum focus: non-fiction text features including diagrams and primary sources, comprehension strategies for comparing sources and evaluating bias, collaborative talk, and bicultural perspectives."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Where No Boat Could Live",
-       "summary": "Understanding Project (Part 1) for Where No Boat Could Live: pairs choose a format — a labelled diagram or model of a wash-through waka naming all key parts and materials, a persuasive speech on why the design was genius not primitive, a news report/documentary comparing the old dugout canoe with the new waka, or a STEM design challenge sketching their own natural-material boat for stormy seas. About 5 minutes recaps the text and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and the Science/Technology link."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Where No Boat Could Live",
-       "summary": "Understanding Project (Part 2) and presentations for Where No Boat Could Live: pairs spend 20–25 minutes finishing their diagram, speech, news report, or design challenge, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing, relating to others and thinking critically, and bicultural perspectives, closing the term's throughline of correcting biased first impressions ahead of Week 6's archaeology."
-      }
-     ]
-    },
-    {
-     "name": "Week 6",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Te Pokohiwi-o-Kupe",
-       "summary": "Whole-class introduction to an interview text on the archaeological discoveries at Te Pokohiwi-o-Kupe (Wairau Bar), Aotearoa's earliest known settlement, covering DNA, radiocarbon dating and a tropical shell chisel, alongside the disrespectful removal of Rangitāne ancestral remains in the 1940s–50s and the fight for their repatriation. Lead-in questions explore what archaeologists could learn from buried belongings and why treatment of ancestral remains matters. Ten words are taught, including tūpuna, kōiwi tangata, wāhi tapu, radiocarbon dating and repatriation. The teacher reads the interview together with real weight given to both the injustice and the hopeful outcome. Curriculum focus: oral language, vocabulary, non-fiction interview features, literal comprehension, Aotearoa histories perspectives, and a Science link."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Te Pokohiwi-o-Kupe",
-       "summary": "Guided reading in level groups on Te Pokohiwi-o-Kupe: Group A re-reads the interview Q&A with the teacher and sequences six key events in the site's history. Group B explains what DNA, radiocarbon dating and the tropical shell chisel each reveal, and finds evidence of the site's spiritual significance. Group C discusses why removing kōiwi tangata without full community agreement was wrong and what repatriation means for healing today, connecting to Week 4. Curriculum focus: reading progression through interview text structure and evaluating evidence, differentiated instruction, and Aotearoa histories perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Te Pokohiwi-o-Kupe",
-       "summary": "Paired reading activities on Te Pokohiwi-o-Kupe: an Interview Feature Hunt writing a new question and evidence-based answer for Dr Meihana, a Vocabulary Match-Up on terms like tūpuna, kōiwi tangata and taonga, an Evidence Detective task matching archaeological clues to what they reveal, and Timeline Sequencing ordering six to eight events from first settlement to the return of kōiwi tangata. Curriculum focus: non-fiction interview structure, comprehension strategies for evidence-matching and sequencing, collaborative talk, and Aotearoa histories perspectives."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Te Pokohiwi-o-Kupe",
-       "summary": "Understanding Project (Part 1) for Te Pokohiwi-o-Kupe: pairs choose a format — their own interview script in role as an archaeologist, a persuasive speech on why ancestral remains and taonga should be returned to their home communities, a fact file/poster organised by evidence type, or a timeline poster of the site's history from 1280 AD to today. About 5 minutes recaps the text and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and Aotearoa histories perspectives."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Te Pokohiwi-o-Kupe",
-       "summary": "Understanding Project (Part 2) and presentations for Te Pokohiwi-o-Kupe: pairs spend 20–25 minutes finishing their interview script, persuasive speech, fact file, or timeline poster, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". This closes the first half of the term's voyaging and settlement thread before Week 7's return to competing theories of migration. Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing, relating to others and thinking critically and ethically, and Aotearoa histories perspectives."
-      }
-     ]
-    },
-    {
-     "name": "Week 7",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: The Long Pause",
-       "summary": "Whole-class introduction to \"The Long Pause\", a Year 6 non-fiction text explaining the 1,000-year gap between the Lapita migration and the settlement of East Polynesia and Aotearoa. Lead-in questions explore bravery and long pauses in exploration. Ten key words are taught explicitly, including Lapita, hypothesis, waka hourua and radiocarbon dating. The teacher reads the text section by section, summarising each of the three competing scientific theories (canoe technology, resource competition/drought, changing wind patterns) as a class, then checks literal comprehension. Curriculum focus: oral language, vocabulary knowledge, literal comprehension, bicultural perspectives, and a cross-curricular Science link to hypothesis-testing."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: The Long Pause",
-       "summary": "Guided reading in level groups on The Long Pause: Group A re-reads the timeline with the teacher and labels key migration dates. Group B (teacher-led) chooses one of the three theories — technology, resources/drought, or wind patterns — and explains it using evidence from the text. Group C compares all three theories, decides which is most convincing, and discusses why scientists test multiple hypotheses rather than settling for one simple answer. Curriculum focus: reading progression through evaluating multiple explanations and technical vocabulary, differentiated instruction matched to level, and bicultural perspectives on Pacific voyaging heritage."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: The Long Pause",
-       "summary": "Paired reading activities on The Long Pause: Theory Sorting (matching evidence statements to Technology, Resources & Drought, or Wind Patterns), a Vocabulary Match-Up on key terms like Lapita, hypothesis and waka hourua, a Canoe Comparison of the outrigger canoe versus the waka hourua, and \"Which Theory Convinces You?\", where pairs justify their favourite explanation with evidence from the text. Curriculum focus: non-fiction text features such as diagrams and timelines, comprehension strategies for comparing and evaluating competing explanations, collaborative talk, and bicultural perspectives on Polynesian voyaging and archaeology."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): The Long Pause",
-       "summary": "Understanding Project (Part 1) for The Long Pause: pairs choose a project format — a labelled timeline poster of the Lapita migration and long pause, a persuasive speech on which theory best explains it, a documentary-style comparison of canoe technologies, or a detective case file presenting the three theories as clues. About 5 minutes recaps the text and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text, oral language, and key competencies of participating, contributing and thinking."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: The Long Pause",
-       "summary": "Understanding Project (Part 2) and presentations for The Long Pause: pairs spend 20–25 minutes finishing and polishing their chosen project (timeline poster, persuasive speech, documentary comparison, or detective case file), then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others, building on the week's Science link to hypothesis-testing and radiocarbon dating."
-      }
-     ]
-    },
-    {
-     "name": "Week 8",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Kūaka, the Marathon Bird",
-       "summary": "Whole-class introduction to \"Kūaka: The Marathon Bird\", a Year 5/6 School Journal article about the bar-tailed godwit's non-stop 11,000km migration between Alaska and New Zealand. Lead-in questions connect to endurance and seasonal signs in nature, and link back to Week 1's fictional godwit story. Ten key words are taught, including kūaka, migratory, satellite tracking, maramataka and whakataukī. The teacher reads the article together, pausing at photos and diagrams of the route and body changes, then checks literal comprehension of the journey, tracking, and its place in traditional Māori seasonal knowledge. Curriculum focus: oral language, vocabulary, bicultural perspectives, and Science."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Kūaka",
-       "summary": "Guided reading in level groups on Kūaka: Group A re-reads the \"getting ready to fly\" section with the teacher and sequences the stages of migration preparation, from fattening up to organs shrinking, departure, non-stop flight, and recovery. Group B explains how satellite tracking works and finds evidence of the physical toll on the bird's body. Group C discusses why both Māori traditional knowledge (whakataukī, maramataka) and modern satellite science matter for understanding kūaka, connecting to Weeks 6 and 7's science themes. Curriculum focus: sequencing, understanding scientific processes, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Kūaka",
-       "summary": "Paired reading activities on Kūaka: Body Changes Sequencing with stage cards, a Vocabulary Match-Up on terms like migratory, satellite tracking and whakataukī, a V-Formation Discussion where pairs sketch why flying in formation saves energy, and Two Ways of Knowing, matching evidence to traditional Māori knowledge or modern science. Curriculum focus: non-fiction text features like diagrams and photos, comprehension strategies for sequencing and comparing sources of knowledge, collaborative talk, and bicultural perspectives on mātauranga alongside satellite tracking technology."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Kūaka",
-       "summary": "Understanding Project (Part 1) for Kūaka: pairs choose a format — a labelled migration map/diagram with body-change notes, a persuasive speech on the godwit's incredible feat, a news-report style comparison of traditional and scientific knowledge, or a fact file organised by distance, body changes, tracking science and cultural significance. About 5 minutes recaps the text and chooses a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and key competencies of thinking, participating and contributing."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Kūaka",
-       "summary": "Understanding Project (Part 2) and presentations for Kūaka: pairs spend 20–25 minutes finishing their migration map, persuasive speech, news report, or fact file, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". The finished pieces pull together the week's vocabulary, comprehension and research into one shareable product. Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing, relating to others and thinking, and synthesis of the week's Science and bicultural threads around migration, satellite tracking and traditional seasonal knowledge."
-      }
-     ]
-    },
-    {
-     "name": "Week 9",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Te Rā, the Last of Its Kind",
-       "summary": "Whole-class introduction to \"Te Rā\", an interview about a 200+ year old Māori woven sail held for most of the last 200 years in the British Museum. Lead-in questions explore treasured family objects and combining traditional knowledge with science. Ten key words are taught, including taonga, mātauranga, harakeke, raranga and muka. The text is read as an interview with different readers taking each researcher's part, then literal comprehension checks cover Te Rā's age, its journey to London, and how a polarised light microscope helped confirm its harakeke construction. Curriculum focus: oral language, vocabulary, interview text features, and bicultural/Science links."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Te Rā",
-       "summary": "Guided reading in level groups on Te Rā: Group A re-reads the interview with the teacher and identifies the three researchers and their roles. Group B explains what the polarised light microscope revealed and why proving the harakeke scientifically mattered alongside traditional weaving knowledge. Group C discusses why not knowing Te Rā's full whakapapa matters, and why bringing it home — even temporarily — was so emotionally significant, comparing this to Week 6's Te Pokohiwi story. Curriculum focus: interview text structure, understanding scientific evidence, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Te Rā",
-       "summary": "Paired reading activities on Te Rā: an Interview Feature Hunt writing a new question and evidence-based answer, a Vocabulary Match-Up on terms like taonga, mātauranga and raranga, an Evidence Detective activity matching clues (microscope images, weave pattern, split feathers) to what they reveal, and \"How Would It Feel?\", discussing seeing a 200-year-old taonga for the first time. Curriculum focus: interview text features, comprehension strategies for matching evidence, collaborative talk, and bicultural perspectives on mātauranga Māori."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Te Rā",
-       "summary": "Understanding Project (Part 1) for Te Rā: pairs choose a format — an interview script performed in role as one of the three researchers, a persuasive speech on why taonga should be studied and shared with home communities, a fact file on materials, science, history and cultural significance, or a labelled diagram of the sail's parts. About 5 minutes recaps the text and chooses a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and key competencies of thinking and participating."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Te Rā",
-       "summary": "Understanding Project (Part 2) and presentations for Te Rā: pairs spend 20–25 minutes finishing their interview script, persuasive speech, fact file, or labelled diagram, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". The finished pieces draw together the week's vocabulary and comprehension work into a shareable product for the class. Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing, relating to others and thinking, and synthesis of the week's mātauranga Māori and materials-science threads around this taonga's story."
-      }
-     ]
-    },
-    {
-     "name": "Week 10",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Tahu and the Dancing Feathers",
-       "summary": "Whole-class introduction to this fictional story about Tahu, who is given the job of splitting kererū feathers while others weave a new sail, and feels his task is unimportant until he sees the feathers dance in the wind. Lead-in questions explore feeling too young to help and whether small jobs can matter, linking back to Week 9's Te Rā. Ten te reo Māori words are taught, including raranga, karakia, atua and huru manu. The story is read together, noticing Tahu's shift from frustration to pride, then literal comprehension checks cover the plot and his final realisation. Curriculum focus: oral language, vocabulary, and bicultural perspectives."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Tahu and the Dancing Feathers",
-       "summary": "Guided reading in level groups on Tahu and the Dancing Feathers: Group A re-reads the story with the teacher and sequences six key events, from the waka's return to Tahu's final understanding. Group B tracks Tahu's changing feelings from frustration to pride and explains Whaea Pere's line that \"each job, big and small, helped make the sail.\" Group C discusses the theme of patience and valuing contributions, connecting Tahu's feathers to Te Rā's huru manu from Week 9. Curriculum focus: tracking character development, inference, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Tahu and the Dancing Feathers",
-       "summary": "Paired reading activities on Tahu and the Dancing Feathers: a Feather-Splitting Hot Seat re-enacting Tahu's conversation with Whaea Pere, a Vocabulary Match-Up on terms like raranga, karakia and whanaunga, an \"Every Job Matters\" discussion about a time a small job turned out to be important, and Comparing Texts, contrasting this fiction story with Te Rā's non-fiction interview. Curriculum focus: comprehension strategies for inference and comparing texts, collaborative talk, and bicultural perspectives on whānau roles and te reo Māori."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Tahu and the Dancing Feathers",
-       "summary": "Understanding Project (Part 1) for Tahu and the Dancing Feathers: pairs choose a format — a six-panel comic strip retelling Tahu's realisation, a persuasive mini-speech on why every job matters, a diary entry written as Tahu, or a fact-meets-fiction poster comparing this story with Te Rā. About 5 minutes recaps the story and chooses a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis, oral language, and key competencies of participating and contributing."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Tahu and the Dancing Feathers",
-       "summary": "Understanding Project (Part 2) and presentations for Tahu and the Dancing Feathers: pairs spend 20–25 minutes finishing their comic strip, persuasive speech, diary entry, or comparison poster, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". The finished pieces bring together the week's vocabulary, character work and comprehension into a shareable product. Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing and relating to others, and synthesis connecting this week's fiction back to Te Rā's real sail from Week 9."
-      }
-     ]
-    },
-    {
-     "name": "Week 11",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Taki Tahi — Over One, Under One",
-       "summary": "Whole-class introduction to this poem describing weavers making a waka's sail from harakeke, working through the repeated \"taki tahi\" (over one, under one) pattern while chatting about everyday things alongside traditional stories. Lead-in questions explore repetitive jobs done while chatting, and why poets repeat phrases. Ten words are taught, including taki tahi, refrain, simile, metaphor and Tāwhirimātea. The poem is read aloud slowly to build its rhythm, then literal comprehension checks cover what the weavers make, discuss, and how the finished sail is tested against the wind. Curriculum focus: oral language, poetic form, and bicultural perspectives. In line with copyright practice, no lines of the poem itself are reproduced here."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Taki Tahi",
-       "summary": "Guided reading in level groups on Taki Tahi: Group A re-reads the poem section by section with the teacher and counts how many times the refrain appears at each stage. Group B identifies one simile and one metaphor and explains what is being compared. Group C discusses why the poet includes everyday chatter alongside sacred, traditional stories, and connects the poem's message to Te Rā and Tahu and the Dancing Feathers. Curriculum focus: identifying poetic devices, interpreting meaning, differentiated instruction, and bicultural perspectives."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Taki Tahi",
-       "summary": "Paired reading activities on Taki Tahi: a Refrain Hunt counting the repeated phrase and discussing its rhythmic effect, a Vocabulary Match-Up on terms like taki tahi, refrain and karakia, a Simile & Metaphor Detective task finding and explaining examples, and \"Three Texts, One Story\", comparing this poem with Te Rā and Tahu and the Dancing Feathers. Curriculum focus: poetic devices, comprehension strategies for comparing texts, collaborative talk, and bicultural perspectives."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Taki Tahi (term capstone)",
-       "summary": "Understanding Project (Part 1) for Taki Tahi, the term's capstone week: pairs choose a format — writing their own \"over one, under one\" style poem about a repetitive activity, an illustrated poster of the poem's journey from weaving to sailing, a term reflection speech on what they've learned about waka and voyaging, or a \"Three Texts, One Journey\" fact file. About 5 minutes recaps the poem and chooses a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in. Curriculum focus: synthesis across the term, oral language, and key competencies."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Taki Tahi (term capstone)",
-       "summary": "Understanding Project (Part 2) and presentations for Taki Tahi, closing the term's voyaging theme: pairs spend 20–25 minutes finishing their poem, poster, reflection speech, or fact file, then present for 2–3 minutes each with peer feedback, considering marking this final Friday as a small celebration of the term's journey. Curriculum focus: oral language and presenting ideas clearly, key competencies of participating & contributing and relating to others, and synthesis drawing together the whole term's voyaging and weaving threads."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Term 2 — South Africa & Zimbabwe Stories",
-   "weeks": [
-    {
-     "name": "Week 1",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: The Old Woman and Her Pig",
-       "summary": "Whole-class introduction to \"The Old Woman and Her Pig\", a Year 5/6 cumulative tale in which a stubborn pig won't jump a fence and an old woman asks a growing chain of helpers — dog, water, ox, butcher, rope and finally a mouse — to get it moving. Lead-in questions explore getting someone to do what you want and other stories or songs built as growing chains. Ten key words are taught, including cumulative tale, stubborn, pleaded, fetched and trotting. The teacher reads the story together, then checks literal comprehension of what the woman found, the order of the chain and the mouse's bargain. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: The Old Woman and Her Pig",
-       "summary": "Guided reading in level groups on The Old Woman and Her Pig: Group A re-reads the story with the teacher and puts picture/word cards for the chain (pig, dog, water, ox, butcher, rope, mouse) in order. Group B (teacher-led) explores how the repeating pattern builds tension and humour by finding each new complaint as the list grows. Group C looks at cause and effect and the mouse's clever bargain, explaining why the mouse is the only character to get something in return. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: The Old Woman and Her Pig",
-       "summary": "Paired reading activities on The Old Woman and Her Pig (pairs choose one or two): Chain Reaction Retell, retelling the story aloud in order using a card for each link in the chain; a Vocabulary Match-Up on terms like stubborn, pleaded and butcher; and a Persuasion Practice Hot Seat, with one partner as the old woman pleading and the other as the pig, dog, water, ox or butcher refusing, then swapping. Curriculum focus: comprehension strategies including sequencing and cause and effect, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): The Old Woman and Her Pig",
-       "summary": "Understanding Project (Part 1) for The Old Woman and Her Pig: pairs choose a format — a 6–8 panel comic strip of the whole chain reaction, a podcast-style radio play with a silly voice for each character, or inventing their own cumulative chain tale (such as \"The Girl and Her Kite\") and writing or telling its first three links. About 5 minutes recaps the story and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: The Old Woman and Her Pig",
-       "summary": "Understanding Project (Part 2) and presentations for The Old Woman and Her Pig: pairs spend 20–25 minutes finishing and polishing their comic strip, radio play or chain tale, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 2",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: South Africa & Zimbabwe: A Journey Through Time",
-       "summary": "Whole-class introduction to \"South Africa & Zimbabwe: A Journey Through Time\", a Year 5/6 non-fiction timeline text in seven chapters, running from the San people and Great Zimbabwe through Shaka, the Cape settlement of 1652 and apartheid to 27 April 1994. Lead-in questions explore prior knowledge of the two countries, which chapter sounds most interesting, and which moment students would visit in a time machine. Nine key words are taught, including hunter-gatherer, ochre, archaeologist, upheaval and apartheid. The teacher reads the text together, then checks literal comprehension of who the San were, how Zimbabwe got its name and what apartheid was. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and non-fiction text features."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: South Africa & Zimbabwe: A Journey Through Time",
-       "summary": "Guided reading in level groups on A Journey Through Time: Group A re-reads one chapter with the teacher and retells its main event using the Word Watch box. Group B (teacher-led) traces cause and effect across two chapters, explaining how one chapter's events led to the next. Group C evaluates the \"moment to pause on\" box, discussing why the authors include the idea that wealth for some was built on unfairness for others. Curriculum focus: reading progression using headings and timelines to locate information, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: South Africa & Zimbabwe: A Journey Through Time",
-       "summary": "Paired reading activities on A Journey Through Time (pairs choose one or two): Timeline Sequencing, putting the seven cut-up chapter title cards in chronological order and explaining how they knew; a Word Watch Match-Up matching each term to its definition; and Which Moment Surprised You?, using the text's own \"Talk About It\" questions to discuss and write a joint response. Curriculum focus: comprehension strategies including sequencing and cause and effect, non-fiction text features, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): South Africa & Zimbabwe: A Journey Through Time",
-       "summary": "Understanding Project (Part 1) for A Journey Through Time: pairs choose a format — an illustrated timeline poster summarising all seven chapters in one sentence and a small drawing each, a \"Did You Know?\" fact file on one extra fact about San rock art, Great Zimbabwe or another chapter, or a persuasive reflection titled \"Why history like this matters to remember\" using at least two examples from the text. About 5 minutes recaps the text and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and non-fiction text features."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: South Africa & Zimbabwe: A Journey Through Time",
-       "summary": "Understanding Project (Part 2) and presentations for A Journey Through Time: pairs spend 20–25 minutes finishing and polishing their timeline poster, fact file or persuasive reflection, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and thinking critically."
-      }
-     ]
-    },
-    {
-     "name": "Week 3",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: The Small Seed",
-       "summary": "Whole-class introduction to \"The Small Seed\", a Year 5/6 fiction story in which an old chief gives the older boys of the village a seed to grow for a year before choosing his heir. Njabulo's seed never grows and he is scared to show his empty pot, while the other boys secretly do something else when their seeds fail. Lead-in questions explore hiding the truth when embarrassed and what makes a good leader. Eight key words are taught, including chief, mielies, morogo, courage, honest and heir. The teacher reads the story together, then checks literal comprehension of the task, Njabulo's year and why the chief chose him. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: The Small Seed",
-       "summary": "Guided reading in level groups on The Small Seed: Group A re-reads the story with the teacher and sequences five picture/sentence cards showing Njabulo's year, from receiving the seed to the chief's announcement. Group B (teacher-led) finds two pieces of evidence that Njabulo is honest and two that the other boys were not, showing character through actions. Group C works on inference, explaining why the chief gave every boy a seed that could never grow and what he was really testing. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: The Small Seed",
-       "summary": "Paired reading activities on The Small Seed (pairs choose one or two): a Hot Seat interview of Njabulo by a village reporter about the year of waiting, the empty pot and the moment he told the truth; a True or False Detective task finding text evidence to prove or disprove eight statements about the story; and a Vocabulary Match-Up on terms like chief, courage and ashamed. Curriculum focus: comprehension strategies including inference and evidence-finding, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): The Small Seed",
-       "summary": "Understanding Project (Part 1) for The Small Seed: pairs choose a format — a diary entry as Njabulo the night before he must show the chief his empty pot, a persuasive mini-speech on \"Why honesty matters more than winning\" using evidence from the story, or a poster titled \"Wanted: An Honest Leader\" listing the qualities of a good chief. About 5 minutes recaps the story and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: The Small Seed",
-       "summary": "Understanding Project (Part 2) and presentations for The Small Seed: pairs spend 20–25 minutes finishing and polishing their diary entry, speech or poster, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 4",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: A Bowl of Phutu",
-       "summary": "Whole-class introduction to \"A Bowl of Phutu\", a Year 5/6 fiction story about Molahlehi, \"the lost one\", a hungry boy who is fed phutu by a kind woman at the river and promises never to forget her. Years later he becomes King Lebohang, \"be thankful\". Lead-in questions explore being shown kindness when you need it, keeping promises and what a bowl of phutu might mean to the boy. Eight key words are taught, including phutu, Molahlehi, promise, gratitude, recognised and feast. The teacher reads the story together, then checks literal comprehension of the boy's name, his search for food, his promise and how he became king. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: A Bowl of Phutu",
-       "summary": "Guided reading in level groups on A Bowl of Phutu: Group A re-reads the story with the teacher and sequences five picture/sentence cards showing Molahlehi's journey from boy to king. Group B (teacher-led) finds two pieces of evidence that the woman was kind and two that Molahlehi never forgot her kindness. Group C works on inference, explaining why the author changes the boy's name from Molahlehi (\"the lost one\") to King Lebohang (\"be thankful\") and what the author is trying to show. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: A Bowl of Phutu",
-       "summary": "Paired reading activities on A Bowl of Phutu (pairs choose one or two): a Hot Seat interview of King Lebohang by a village reporter about the years of searching, the bowl of phutu and the day he found the woman again; a Vocabulary Match-Up on terms like phutu, gratitude and feast; and Journey Sequencing, ordering six cut-up sentences describing Molahlehi's journey from riverbank to kingship. Curriculum focus: comprehension strategies including inference, evidence-finding and sequencing, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): A Bowl of Phutu",
-       "summary": "Understanding Project (Part 1) for A Bowl of Phutu: pairs choose a format — a six-panel comic strip retelling the reunion scene where King Lebohang gives the woman the bowl of gold, a persuasive mini-speech on \"Why we should always remember to be grateful for kindness\", or a letter from Molahlehi to the kind woman, written partway through his years of searching, explaining how he still remembers her. About 5 minutes recaps the story and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: A Bowl of Phutu",
-       "summary": "Understanding Project (Part 2) and presentations for A Bowl of Phutu: pairs spend 20–25 minutes finishing and polishing their comic strip, speech or letter, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 5",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Storm",
-       "summary": "Whole-class introduction to \"Storm\", a Year 5/6 fiction story set in a fishing village about Marie-Lou, who is blind and \"sees things differently\", and the skills she learns instead of fishing. After the second storm she hears a sound among the rocks and finds a puppy she names Storm, with Inspector Madliwa involved. Lead-in questions explore strengths that aren't always obvious, rescuing an animal and what the title might mean. Eight key words are taught, including fishing village, blind, inspector, rescue, bravery and whimper. The teacher reads the story together, then checks literal comprehension of the night Marie-Lou was born, her skills and the rescue. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Storm",
-       "summary": "Guided reading in level groups on Storm: Group A re-reads the story with the teacher and sequences five picture/sentence cards showing how Marie-Lou finds and keeps Storm. Group B (teacher-led) finds two pieces of evidence that Marie-Lou is skilled despite being blind and two that show her bravery in finding the puppy. Group C works on inference, explaining the double meaning of the title and why it is a clever choice. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Storm",
-       "summary": "Paired reading activities on Storm (pairs choose one or two): a Hot Seat interview of Marie-Lou by a village reporter about growing up blind by the sea, the night of the storm and finding Storm; a Listening Challenge where pairs, eyes closed, make and identify quiet sounds and link this to Marie-Lou's skills; and a Vocabulary Match-Up on terms like blind, rescue and whimper. Curriculum focus: comprehension strategies including inference and evidence-finding, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Storm",
-       "summary": "Understanding Project (Part 1) for Storm: pairs choose a format — a diary entry as Marie-Lou the night she finds Storm, a fact poster on how guide dogs or assistance animals help people with four or five illustrated facts, or an extra scene written as dialogue in which an older Storm helps Marie-Lou through a new challenge. About 5 minutes recaps the story and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text, with a cross-curricular link to assistance animals."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Storm",
-       "summary": "Understanding Project (Part 2) and presentations for Storm: pairs spend 20–25 minutes finishing and polishing their diary entry, fact poster or extra scene, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 6",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: The Boerewors Man",
-       "summary": "Whole-class introduction to \"The Boerewors Man\", a Year 5/6 fiction chase tale in the style of the Gingerbread Man. A sausage made at Hayley's family braai runs away singing, and a growing crowd of people, animals and vehicles chases him to Rondevlei Nature Reserve, where he is offered help crossing the vlei. Lead-in questions explore what happens to characters who run away singing, braais and predicting the outcome. Eight key words are taught, including braai, boerewors, doek, vlei, predicament and fish eagle. The teacher reads the story together, then checks literal comprehension of who joins the chase, in order, and how it ends. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: The Boerewors Man",
-       "summary": "Guided reading in level groups on The Boerewors Man: Group A re-reads the story with the teacher and sequences six picture/sentence cards showing the order the chase grows, from Hayley to the fish eagle. Group B (teacher-led) lists every character who joins the chase, in order, and how each one travels — running, riding or driving. Group C compares the story with the Gingerbread Man or a similar tale, discussing similarities and what is different about the ending. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: The Boerewors Man",
-       "summary": "Paired reading activities on The Boerewors Man (pairs choose one or two): Chase Sequencing of six cut-up sentence strips showing who joins the chase; Write Your Own Verse, using the Boerewors Man's two songs as a model to write a new verse he might sing partway through the chase; and a Vocabulary Match-Up on braai, boerewors, doek and vlei. Curriculum focus: comprehension strategies including sequencing, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): The Boerewors Man",
-       "summary": "Understanding Project (Part 1) for The Boerewors Man: pairs choose a format — a 6–8 panel comic strip retelling the whole chase from the braai to the fish eagle, a radio play with a different voice for each new character who joins, or an alternate ending where the Boerewors Man actually gets away, with an explanation of how. About 5 minutes recaps the story and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: The Boerewors Man",
-       "summary": "Understanding Project (Part 2) and presentations for The Boerewors Man: pairs spend 20–25 minutes finishing and polishing their comic strip, radio play or alternate ending, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 7",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Sisanda's Gift",
-       "summary": "Whole-class introduction to \"Sisanda's Gift\", a Year 5/6 fiction story set at a game reserve about Sisanda, who comes up with a caring idea to help a baby giraffe grieving the loss of his mother. She names him Thokozani, and the reserve manager invites her whole class to meet him. Lead-in questions explore comforting someone who is sad, visiting a game reserve and predicting Sisanda's gift. Seven key words are taught, including game reserve, calf, swarm, grief, comfort and rejoice. The teacher reads the story together, then checks literal comprehension of what Sisanda wants to be, her idea, her visits and the class visit. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Sisanda's Gift",
-       "summary": "Guided reading in level groups on Sisanda's Gift: Group A re-reads the story with the teacher and sequences five picture/sentence cards showing what happens from the bee stings to the class visit. Group B (teacher-led) finds two pieces of evidence that Sisanda is kind and caring and two that the giraffe is getting stronger. Group C works on inference, explaining why reading to the giraffe may have helped him feel better even though he couldn't understand the words. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Sisanda's Gift",
-       "summary": "Paired reading activities on Sisanda's Gift (pairs choose one or two): a Hot Seat interview of Sisanda by a school newspaper reporter about the giraffe, her idea and the class visit; a Would This Work? Discussion on other ways to comfort a grieving or frightened animal and whether Sisanda's idea was a good one; and a Vocabulary Match-Up on terms like calf, swarm and grief. Curriculum focus: comprehension strategies including inference and evidence-finding, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Sisanda's Gift",
-       "summary": "Understanding Project (Part 1) for Sisanda's Gift: pairs choose a format — writing the short original story Sisanda might have read to Thokozani, designing a thank-you card from Thokozani to Sisanda with a message showing how the giraffe feels, or a persuasive mini-speech on \"Why it's important to care about a cause\" using Sisanda's care for animals plus a cause they care about. About 5 minutes recaps the story and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Sisanda's Gift",
-       "summary": "Understanding Project (Part 2) and presentations for Sisanda's Gift: pairs spend 20–25 minutes finishing and polishing their story, thank-you card or speech, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 8",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Wolf's Supper",
-       "summary": "Whole-class introduction to \"Wolf's Supper\", a Year 5/6 trickster-style fable set in the bushveld in which Wolf prowls with a plan for supper, passes up a field mouse and a turtle dove to hold out for a springbok, and then pounces just as something goes wrong. Lead-in questions explore stories where the tables turn, being overconfident and predicting whether Wolf will get his supper. Seven key words are taught, including bushveld, prowl, prey, springbok, crafty, pounce and predicament. The teacher reads the story together, then checks literal comprehension of Wolf's plan, what he actually swallowed, how the animals reacted and the lesson he learned. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Wolf's Supper",
-       "summary": "Guided reading in level groups on Wolf's Supper: Group A re-reads the story with the teacher and sequences five picture/sentence cards showing Wolf's plan, from waking up to the moment he pounces. Group B (teacher-led) finds two pieces of evidence that Wolf is overconfident and one for what actually goes wrong. Group C works on inference, explaining the lesson Wolf learns and describing a time they or someone they know learned a similar lesson. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Wolf's Supper",
-       "summary": "Paired reading activities on Wolf's Supper (pairs choose one or two): a Hot Seat interview of Wolf by a bushveld news reporter about his plan, the bee sting and what he'll do differently next time; a Would You Feel Sorry for Wolf? Debate using the story's own discussion questions, including whether they'd feel differently if he'd caught the springbok; and a Vocabulary Match-Up on terms like prowl, prey and crafty. Curriculum focus: comprehension strategies including inference and evaluating a character, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Wolf's Supper",
-       "summary": "Understanding Project (Part 1) for Wolf's Supper: pairs choose a format — a \"Wolf's diary\" entry for that night describing what went wrong and how he really feels, a \"Wanted\" poster listing his crafty tricks and warning other animals, or their own short trickster fable with a different animal and a clear lesson at the end. About 5 minutes recaps the story and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and oral language."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Wolf's Supper",
-       "summary": "Understanding Project (Part 2) and presentations for Wolf's Supper: pairs spend 20–25 minutes finishing and polishing their diary entry, Wanted poster or trickster fable, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 9",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Why Crocodile Lives in the River",
-       "summary": "Whole-class introduction to \"Why Crocodile Lives in the River\", a Year 5/6 pourquoi tale in which the animals plan a party and tell Crocodile he must bathe in the river first. Too embarrassed to ask for help, Crocodile secretly learns to swim at night while Owl watches in silence, and the story explains why he lives in the river to this day. Lead-in questions explore \"why\" stories, being too embarrassed to ask for help and predicting what the story will explain. Six key words are taught, including pourquoi tale, bathe, cautiously, miserable and meeting place. The teacher reads the story together, then checks literal comprehension of the party, Crocodile's secret and the ending. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and literal comprehension."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Why Crocodile Lives in the River",
-       "summary": "Guided reading in level groups on Why Crocodile Lives in the River: Group A re-reads the story with the teacher and sequences five picture/sentence cards showing what happens from the party planning to Crocodile's threat. Group B (teacher-led) finds one piece of evidence that Crocodile is afraid at the start and one that he is angry by the end, tracking his changing feelings. Group C works on inference, explaining why cultures around the world tell \"why\" stories and giving another example from a different culture. Curriculum focus: reading progression through fluency and comprehension at instructional level, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Why Crocodile Lives in the River",
-       "summary": "Paired reading activities on Why Crocodile Lives in the River (pairs choose one or two): a Hot Seat with one partner as Crocodile and one as Owl, asking about the secret night swim and what Owl saw and didn't say; a Should He Have Told a Friend? Discussion on whether it was a good idea for Crocodile to go to the river alone at night; and a Vocabulary Match-Up on terms like pourquoi tale, cautiously and miserable. Curriculum focus: comprehension strategies including inference and evidence-finding, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Why Crocodile Lives in the River",
-       "summary": "Understanding Project (Part 1) for Why Crocodile Lives in the River: pairs choose a format — writing their own pourquoi tale explaining why another animal looks or behaves a certain way, a six-panel comic strip of Crocodile's secret night swim with Owl watching silently, or a persuasive mini-speech on \"Why it's better to ask for help than to hide a problem\" using evidence from the story. About 5 minutes recaps the story and picks a format, 35 minutes for planning and drafting, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and comparing the pourquoi tale with other text types."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Why Crocodile Lives in the River",
-       "summary": "Understanding Project (Part 2) and presentations for Why Crocodile Lives in the River: pairs spend 20–25 minutes finishing and polishing their pourquoi tale, comic strip or speech, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". Curriculum focus: oral language and presenting ideas clearly, and key competencies of participating & contributing and relating to others."
-      }
-     ]
-    },
-    {
-     "name": "Week 10",
-     "days": [
-      {
-       "day": "Monday",
-       "title": "Lead-in, vocabulary & comprehension: Nelson Mandela: The Long Walk to Freedom",
-       "summary": "Whole-class introduction to \"Nelson Mandela: The Long Walk to Freedom\", a Year 5/6 biography following Mandela from his birth as Rolihlahla, through the fight against apartheid and 18 years on Robben Island, to his presidency, his choice of forgiveness and Nelson Mandela International Day. Lead-in questions explore what students already know, why forgiveness can be so powerful, and how reading a true story differs from a made-up one. Nine key words are taught, including apartheid, ANC, activist, reconciliation, Rainbow Nation and legacy. The teacher reads the text together, then checks literal comprehension of his arrest, how he kept hope alive and why Mandela Day is linked to the number 67. Curriculum focus: oral language, vocabulary knowledge, activating prior knowledge and non-fiction text features of biography."
-      },
-      {
-       "day": "Tuesday",
-       "title": "Guided reading in level groups: Nelson Mandela: The Long Walk to Freedom",
-       "summary": "Guided reading in level groups on Nelson Mandela: The Long Walk to Freedom: Group A re-reads the biography with the teacher and sequences six picture/date cards showing key moments from his birth to his death. Group B (teacher-led) finds two pieces of evidence that Mandela stayed hopeful in prison and two that he chose forgiveness afterwards. Group C evaluates why forgiveness mattered for South Africa's future, discussing why it may have been more powerful than revenge. Curriculum focus: reading progression through chronological and timeline features and cause and effect, and differentiated instruction matched to level."
-      },
-      {
-       "day": "Wednesday",
-       "title": "Paired reading activities: Nelson Mandela: The Long Walk to Freedom",
-       "summary": "Paired reading activities on Nelson Mandela: The Long Walk to Freedom (pairs choose one or two): Timeline Sequencing of eight key date/event cards from Mandela's life, explaining how they knew the order; a Vocabulary Match-Up on terms like apartheid, reconciliation and legacy; and a Talk About It Discussion using the text's own questions about what helped Mandela stay hopeful, why forgiveness mattered, and what they could do for 67 minutes to help their community. Curriculum focus: comprehension strategies including evidence-finding and evaluating a real person's choices, and collaborative talk."
-      },
-      {
-       "day": "Thursday",
-       "title": "Understanding Project (Part 1): Nelson Mandela: The Long Walk to Freedom",
-       "summary": "Understanding Project (Part 1) for Nelson Mandela: The Long Walk to Freedom: pairs choose a format — designing a Nelson Mandela Day poster that plans their own persuasive 67-minute act of service for their community, writing a speech Mandela might give today encouraging young people to build a fairer world, or a fact file/poster on his life organised into childhood, activism, prison, presidency and legacy. About 5 minutes recaps the text and picks a format, 35 minutes for planning and building, and 5–10 minutes for a teacher check-in per pair. Curriculum focus: synthesising understanding into a created text and key competencies of participating & contributing."
-      },
-      {
-       "day": "Friday",
-       "title": "Understanding Project (Part 2) & presentations: Nelson Mandela: The Long Walk to Freedom",
-       "summary": "Understanding Project (Part 2) and presentations for Nelson Mandela: The Long Walk to Freedom: pairs spend 20–25 minutes finishing and polishing their poster, speech or fact file, then present for 2–3 minutes each with peer feedback such as \"two stars and a wish\". This closes the term's reading. Curriculum focus: oral language and presenting ideas clearly, and key competencies of relating to others and thinking critically."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "Boy: Tales of Childhood — Book Study (Roald Dahl)",
    "weeks": [
     {
@@ -2138,6 +1498,311 @@ window.READING_LESSON_DATA = {
        "day": "Friday",
        "title": "Lesson 5: The Full Scroll",
        "summary": "The Full Scroll. Students bring together the three saved paragraph sentences from Lessons 2–4 for “Pentecost and the Holy Spirit” (beginning, middle, end), merge them into one clear 2–4 sentence summary, cutting repetition and smoothing the joins. They then check it against the Bushido checklist (honour the truth, discipline to cut, clarity is strength, speak with your own voice) and earn the Master’s Seal. This is the main summative piece for Story 40 of 40 (Rank 8: Master Samurai), and gives a simple four-point rubric for the whole story."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The BFG — Book Study (Roald Dahl)",
+   "weeks": [
+    {
+     "name": "Week 1: The Witching Hour",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapters 1–2 (The Witching Hour; Who?)",
+       "summary": "Focus: Chapters 1–2: The Witching Hour; Who? — Sophie at the window and the tall black figure\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to notice how an author builds suspense and fear through word choice, sentence length and detail.\nSuccess criteria: I can find language choices (short sentences, capital letters, the senses, pauses) and explain how each one makes the reader feel tense.\nKey question: Dahl doesn’t describe the figure all at once — it is ‘something tall… something very tall and very black and very thin’. Why might he reveal it a little at a time? How does it make you feel as a reader?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapter 3 (The Snatch)",
+       "summary": "Focus: Chapter 3: The Snatch — a hand at the window\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to notice how an author builds suspense and fear through word choice, sentence length and detail.\nSuccess criteria: I can find language choices (short sentences, capital letters, the senses, pauses) and explain how each one makes the reader feel tense.\nKey question: The narrator suddenly speaks straight to the reader: ‘If you can think of anything more terrifying than that… let’s hear about it.’ Why might Dahl talk directly to us here? What effect does it have?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 4 (The Cave)",
+       "summary": "Focus: Chapter 4: The Cave — a wild ride to Giant Country\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to notice how an author builds suspense and fear through word choice, sentence length and detail.\nSuccess criteria: I can find language choices (short sentences, capital letters, the senses, pauses) and explain how each one makes the reader feel tense.\nKey question: Sophie imagines the Giant will eat her raw, boil her or fry her like bacon. What do these guesses show about how she feels? How does Dahl make the fear worse in the moments before the lights come on?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 5 (The BFG)",
+       "summary": "Focus: Chapter 5: The BFG — a giant who doesn’t eat people\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to notice how an author builds suspense and fear through word choice, sentence length and detail.\nSuccess criteria: I can find language choices (short sentences, capital letters, the senses, pauses) and explain how each one makes the reader feel tense.\nKey question: The BFG mixes up words (‘human beans’, ‘cannybully’, ‘scrumdiddlyumptious’). Why might Dahl give him this way of speaking? How does it change how we feel about him compared with the figure at the window?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 1 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 1 Quiz — 20 questions\nCovers: Week 1: The Witching Hour (Chapters 1–5)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 2: Giant Country",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 6 (The Giants)",
+       "summary": "Focus: Chapter 6: The Giants — why Sophie was snatched, and the nine giants outside\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to work out what a character is like from what they say and do, and to compare two characters.\nSuccess criteria: I can use a character’s words and actions as evidence for their personality, and compare the BFG with the other giants (or Sophie) using examples from the book.\nKey question: The BFG is twenty-four feet tall, but in Giant Country he calls himself ‘the runt’. How does being smaller than the other giants shape the way he lives and feels?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapter 7 (part 1) (Sophie’s orphanage and the BFG’s tear)",
+       "summary": "Focus: Chapter 7 (part 1): Sophie’s orphanage and the BFG’s tear · stop at ‘Now tell me what you were doing in our village.’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to work out what a character is like from what they say and do, and to compare two characters.\nSuccess criteria: I can use a character’s words and actions as evidence for their personality, and compare the BFG with the other giants (or Sophie) using examples from the book.\nKey question: The BFG cries a bucket-sized tear about the cellar — yet a minute earlier he said Sophie’s head was ‘full of squashed flies’. What does this contrast tell us about his character?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 7 (part 2) (Dream-blowing and the marvellous ears)",
+       "summary": "Focus: Chapter 7 (part 2): Dream-blowing and the marvellous ears · start at ‘If you is really wanting to know…’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to work out what a character is like from what they say and do, and to compare two characters.\nSuccess criteria: I can use a character’s words and actions as evidence for their personality, and compare the BFG with the other giants (or Sophie) using examples from the book.\nKey question: Sophie says she believes the BFG about plants screaming and trees moaning, even though it is hard to believe. What does this show about her, and why does trust matter between them?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 8 (Snozzcumbers)",
+       "summary": "Focus: Chapter 8: Snozzcumbers — the only food in Giant Country\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to work out what a character is like from what they say and do, and to compare two characters.\nSuccess criteria: I can use a character’s words and actions as evidence for their personality, and compare the BFG with the other giants (or Sophie) using examples from the book.\nKey question: Sophie keeps correcting the BFG’s words until he looks forlorn, then she says she loves how he talks. Why does she change, and why is this ‘the nicest present’ he has ever been given?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 2 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 2 Quiz — 20 questions\nCovers: Week 2: Giant Country (Chapters 6–8)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 3: A Close Call",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 9 (part 1) (The Bloodbottler arrives)",
+       "summary": "Focus: Chapter 9 (part 1): The Bloodbottler arrives · stop at ‘She crawled into it.’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to explain how an author uses humour and exaggeration alongside danger to keep readers hooked.\nSuccess criteria: I can point out funny and scary moments in the text and explain how the author blends them (through word play, silly names and over-the-top description).\nKey question: The Bloodbottler shouts insults like ‘runty little scumscrewer’ and ‘prunty little pogswizzler’. Why might Dahl make a dangerous villain’s insults sound silly?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapter 9 (part 2) (Sophie in the snozzcumber)",
+       "summary": "Focus: Chapter 9 (part 2): Sophie in the snozzcumber · start at ‘The Bloodbottler and the BFG were coming back towards the table now.’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to explain how an author uses humour and exaggeration alongside danger to keep readers hooked.\nSuccess criteria: I can point out funny and scary moments in the text and explain how the author blends them (through word play, silly names and over-the-top description).\nKey question: The BFG is ‘nearly fainting with fear’ but still talks the Bloodbottler into taking a bite. What does this show about his courage? Can you be brave and scared at the same time?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 10 (Frobscottle and Whizzpoppers)",
+       "summary": "Focus: Chapter 10: Frobscottle and Whizzpoppers\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to explain how an author uses humour and exaggeration alongside danger to keep readers hooked.\nSuccess criteria: I can point out funny and scary moments in the text and explain how the author blends them (through word play, silly names and over-the-top description).\nKey question: The BFG and Sophie disagree about whether whizzpopping is rude. How does Dahl use this to make readers laugh, and what does it show about how different groups have different rules about manners?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 11 (part 1) (Past the giants, in the BFG’s pocket)",
+       "summary": "Focus: Chapter 11 (part 1): Past the giants, in the BFG’s pocket · stop at ‘Grobby little grub!’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to explain how an author uses humour and exaggeration alongside danger to keep readers hooked.\nSuccess criteria: I can point out funny and scary moments in the text and explain how the author blends them (through word play, silly names and over-the-top description).\nKey question: The giants call him names like ‘runt’ and ‘squib’ and toss him around like a ball. Why do you think they treat him this way? How does it change how we feel about the BFG?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 3 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 3 Quiz — 20 questions\nCovers: Week 3: A Close Call (Chapters 9–11)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 4: Dream Country",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 11 (part 2) (How giants hunt, and who kills their own kind)",
+       "summary": "Focus: Chapter 11 (part 2): How giants hunt, and who kills their own kind · start at ‘At last the BFG got clear of them all.’ · stop after ‘Is you quite cosy down there in my pocket?’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to work out what invented words mean using context clues and word parts, and to explain why an author invents language.\nSuccess criteria: I can use clues in the sentence and parts of a word (sounds, beginnings, endings) to work out what a ‘gobblefunk’ word means, and explain how invented words change the story.\nKey question: The BFG says human beans are the only animals that kill their own kind, and Sophie falls silent. Why? What is Dahl asking readers to think about?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapters 11 (end) – 12 (Arrival in Dream Country, and Dream-Catching)",
+       "summary": "Focus: Chapters 11 (end) – 12: Arrival in Dream Country, and Dream-Catching · start at ‘Then suddenly, once again, the BFG went into that magical top gear.’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to work out what invented words mean using context clues and word parts, and to explain why an author invents language.\nSuccess criteria: I can use clues in the sentence and parts of a word (sounds, beginnings, endings) to work out what a ‘gobblefunk’ word means, and explain how invented words change the story.\nKey question: The BFG cries ‘Oh mince my maggots! Oh swipe my swoggles!’ when he catches a trogglehumper. Using the context, what do you think a ‘trogglehumper’ is? Which clues in the text helped you?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 13 (A Trogglehumper for the Fleshlumpeater)",
+       "summary": "Focus: Chapter 13: A Trogglehumper for the Fleshlumpeater\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to work out what invented words mean using context clues and word parts, and to explain why an author invents language.\nSuccess criteria: I can use clues in the sentence and parts of a word (sounds, beginnings, endings) to work out what a ‘gobblefunk’ word means, and explain how invented words change the story.\nKey question: The Fleshlumpeater screams about ‘Jack’ and his ‘spikesticking beanstalk’. Which well-known story is Dahl referring to? Why is it funny that giants fear Jack, and why does the author link to a story the reader already knows?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 14 (part 1) (Dreams)",
+       "summary": "Focus: Chapter 14 (part 1): Dreams — the BFG’s labels · stop after ‘…it is always fighting to get out.’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to work out what invented words mean using context clues and word parts, and to explain why an author invents language.\nSuccess criteria: I can use clues in the sentence and parts of a word (sounds, beginnings, endings) to work out what a ‘gobblefunk’ word means, and explain how invented words change the story.\nKey question: The BFG’s labels have misspellings like ‘teecher’, and he gets upset when Sophie asks ‘The kiss of what?’ What does this show about how he feels about never having been to school? How does Sophie handle it?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 4 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 4 Quiz — 20 questions\nCovers: Week 4: Dream Country (Chapters 11–14)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 5: Dreams and Words",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 14 (part 2) (The dream jars)",
+       "summary": "Focus: Chapter 14 (part 2): The dream jars · start at ‘The BFG stood up and walked over to one of the many shelves.’ · stop after the tiny labels (‘…rock and roll musik when it flies.’)\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to identify a theme in a text and support it with evidence from more than one place.\nSuccess criteria: I can name a big idea in the story (such as imagination, learning or courage) and find at least two examples in different parts of the book that show it.\nKey question: Many of the dreams end with the dreamer waking up to real life (a mum calling for breakfast, a dad saying ‘get up you lazy slob’). Why does Dahl end so many dreams this way? What does it tell us about what dreams are for?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapters 14 (end) – 15 (part 1) (The book from the bedroom, and the giants gallop to England)",
+       "summary": "Focus: Chapters 14 (end) – 15 (part 1): The book from the bedroom, and the giants gallop to England · start at ‘What amazes me,’ Sophie said · stop after ‘…how is you getting in to see the Queen anyway?’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to identify a theme in a text and support it with evidence from more than one place.\nSuccess criteria: I can name a big idea in the story (such as imagination, learning or courage) and find at least two examples in different parts of the book that show it.\nKey question: The BFG says he can’t stop the giants because he is a ‘titchy little runty giant’, but Sophie won’t give up. Compare how the two characters respond to feeling helpless.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 15 (part 2) (‘We’ll make her dream it!’)",
+       "summary": "Focus: Chapter 15 (part 2): ‘We’ll make her dream it!’ · start at ‘Now hold on a sec,’ Sophie said · stop after ‘Very close,’ the BFG said.\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to identify a theme in a text and support it with evidence from more than one place.\nSuccess criteria: I can name a big idea in the story (such as imagination, learning or courage) and find at least two examples in different parts of the book that show it.\nKey question: The BFG compares mixing dreams to mixing a cake. Explain how this comparison helps Sophie (and us) understand how dreams can be made. Why do authors use comparisons like this?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 15 (part 3) (The dream Sophie designs)",
+       "summary": "Focus: Chapter 15 (part 3): The dream Sophie designs · start at ‘I want the Queen to dream that nine disgusting giants…’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to identify a theme in a text and support it with evidence from more than one place.\nSuccess criteria: I can name a big idea in the story (such as imagination, learning or courage) and find at least two examples in different parts of the book that show it.\nKey question: Sophie says the window-sill is ‘the lovely part’ because a dream that comes true will make the Queen believe the rest. What does she understand about how people come to believe things?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 5 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 5 Quiz — 20 questions\nCovers: Week 5: Dreams and Words (Chapters 14–15)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 6: The Great Plan",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 16 (part 1) (Mixing the Dream)",
+       "summary": "Focus: Chapter 16 (part 1): Mixing the Dream · stop after ‘I refuse to sit next to that beastly thing!’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to explain how each step of a plan leads to the next (cause and effect) and where things might go wrong.\nSuccess criteria: I can explain how one event in the plan causes the next, and predict a problem the characters might face.\nKey question: Sophie says ‘I don’t want to give the Queen a nightmare!’ but the BFG says it’s the only way. Do you agree with him? Is it fair to scare one person to save many?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapters 16 (end) – 17 (part 1) (The ear ride to London)",
+       "summary": "Focus: Chapters 16 (end) – 17 (part 1): The ear ride to London · start at ‘Then where is you going to sit?’ · stop after ‘…seeing things that weren’t there.’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to explain how each step of a plan leads to the next (cause and effect) and where things might go wrong.\nSuccess criteria: I can explain how one event in the plan causes the next, and predict a problem the characters might face.\nKey question: On the way they see the giants galloping home with ‘bulging stomachs’. How does this encounter change Sophie’s feelings about the mission?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapters 17 (part 2) – 18 (Hyde Park Corner and the Palace)",
+       "summary": "Focus: Chapters 17 (part 2) – 18: Hyde Park Corner and the Palace · start at ‘Sophie and the BFG came at last to a large place full of trees.’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to explain how each step of a plan leads to the next (cause and effect) and where things might go wrong.\nSuccess criteria: I can explain how one event in the plan causes the next, and predict a problem the characters might face.\nKey question: Sophie knows London and the Palace; the BFG has his ears. Give two examples of how they help each other, and explain why teamwork matters in this mission.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 19 (part 1) (Dawn and the Queen’s nightmare)",
+       "summary": "Focus: Chapter 19 (part 1): Dawn and the Queen’s nightmare · stop after ‘Please do.’ (just before the curtains are pulled aside)\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to explain how each step of a plan leads to the next (cause and effect) and where things might go wrong.\nSuccess criteria: I can explain how one event in the plan causes the next, and predict a problem the characters might face.\nKey question: Mary says the newspaper story matches the Queen’s dream. Why does this coincidence help convince the Queen the dream may be true? How does it build tension?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 6 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 6 Quiz — 20 questions\nCovers: Week 6: The Great Plan (Chapters 16–19)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 7: Meet the Queen",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 19 (part 2) (The Queen sees Sophie)",
+       "summary": "Focus: Chapter 19 (part 2): The Queen sees Sophie · start at ‘With a swish, the great curtains were pulled aside.’ · stop after ‘Take her downstairs and give her some breakfast,’ the Queen said.\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to notice how an author uses different registers of language (formal, casual, invented) to show who a character is and to create humour.\nSuccess criteria: I can find examples of formal and informal language in the text, explain what each tells us about the speaker, and use the right register when I write for a particular audience.\nKey question: The Queen says, ‘I dreamed that a giant put you there!’ How does the dream help Sophie convince her? Which of the Queen’s words show she is trying to stay calm and polite?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapter 19 (end) (The BFG bows before the Queen)",
+       "summary": "Focus: Chapter 19 (end): The BFG bows before the Queen · start at ‘Just then, there was a rustle in the bushes beside the lake.’ · stop at the end of the chapter\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to notice how an author uses different registers of language (formal, casual, invented) to show who a character is and to create humour.\nSuccess criteria: I can find examples of formal and informal language in the text, explain what each tells us about the speaker, and use the right register when I write for a particular audience.\nKey question: Compare how the BFG speaks (‘Your Majester… I is your humbug servant’) with how the Queen speaks (‘We are very pleased to meet you’). What does each way of speaking tell you about the two characters? Why do you think the Queen never laughs at him?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 20 (part 1) (The Royal Breakfast: Mr Tibbs and the giant’s chair)",
+       "summary": "Focus: Chapter 20 (part 1): The Royal Breakfast: Mr Tibbs and the giant’s chair · stop after ‘…bicirculers and telescoops to see what is going on at the other end!’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to notice how an author uses different registers of language (formal, casual, invented) to show who a character is and to create humour.\nSuccess criteria: I can find examples of formal and informal language in the text, explain what each tells us about the speaker, and use the right register when I write for a particular audience.\nKey question: Mr Tibbs says a six-foot man needs a two-foot-high seat, so a 24-foot giant needs an eight-foot seat: ‘Everything must be multiplied by four.’ Show the maths for the eggs, bacon and toast. How does the narrator use long lists and grand words to make Mr Tibbs funny?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 20 (part 2) (Breakfast with the giant)",
+       "summary": "Focus: Chapter 20 (part 2): Breakfast with the giant · start at ‘Footmen arrived carrying silver trays…’ · stop after ‘Tell him to bake more,’ the Queen said.\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to notice how an author uses different registers of language (formal, casual, invented) to show who a character is and to create humour.\nSuccess criteria: I can find examples of formal and informal language in the text, explain what each tells us about the speaker, and use the right register when I write for a particular audience.\nKey question: The Queen keeps calm and hospitable even when the BFG whizzpops. What does Dahl want us to think about her? Find two lines that show her sense of humour and two that show her authority.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 7 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 7 Quiz — 20 questions\nCovers: Week 7: Meet the Queen (Chapters 19–20)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 8: Capture!",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapter 20 (end) (The Queen checks the BFG’s story)",
+       "summary": "Focus: Chapter 20 (end): The Queen checks the BFG’s story · start at ‘While all this was going on, Sophie had been telling the Queen everything…’ · stop at the end of the chapter\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to form an opinion about a character’s choices and to justify it with reasons and evidence from the text.\nSuccess criteria: I can say whether I agree or disagree with a decision in the story, give at least two reasons, and support them with a quotation or example.\nKey question: The Queen doesn’t simply believe the BFG: she checks his story with the Kings and Sultans first. Do you think this was a wise decision? Give two reasons, using ideas from the text. (Teacher note: the Sultan’s remarks reflect outdated ideas about a real place; discuss why we should be careful about stereotypes.)\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapter 21 (The Plan)",
+       "summary": "Focus: Chapter 21: The Plan · read the whole chapter\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to form an opinion about a character’s choices and to justify it with reasons and evidence from the text.\nSuccess criteria: I can say whether I agree or disagree with a decision in the story, give at least two reasons, and support them with a quotation or example.\nKey question: The Head of the Army wants to ‘mow them down with machine-guns’, but the Queen says ‘we must bring them back alive.’ Whose idea do you agree with, and why? Support your opinion with two reasons.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapter 22 (part 1) (The flight to Giant Country)",
+       "summary": "Focus: Chapter 22 (part 1): The flight to Giant Country · stop after ‘They all moved on.’\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to form an opinion about a character’s choices and to justify it with reasons and evidence from the text.\nSuccess criteria: I can say whether I agree or disagree with a decision in the story, give at least two reasons, and support them with a quotation or example.\nKey question: The pilot says the two blank pages at the back of an atlas ‘are for new countries. You’re meant to fill them in yourself.’ What do you think he means? How does this show that he thinks differently from the Head of the Air Force?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Chapter 22 (part 2) (Trapping the giants and the brooch trick)",
+       "summary": "Focus: Chapter 22 (part 2): Trapping the giants and the brooch trick · start at ‘Then they saw them!’ · stop after ‘…wiped the pin and handed it back to Sophie.’\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to form an opinion about a character’s choices and to justify it with reasons and evidence from the text.\nSuccess criteria: I can say whether I agree or disagree with a decision in the story, give at least two reasons, and support them with a quotation or example.\nKey question: The BFG makes the giant believe he was bitten by a ‘vindscreen viper’. Was tricking the Fleshlumpeater the right thing to do? Explain your opinion using two reasons, referring to what you know about the giants.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 8 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 8 Quiz — 20 questions\nCovers: Week 8: Capture! (Chapters 20–22)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 9: The Author",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Teacher read: Chapters 22 (end) – 23 (Trussed up, the pit and the snozzcumbers)",
+       "summary": "Focus: Chapters 22 (end) – 23: Trussed up, the pit and the snozzcumbers · start at ‘Curiously, not one of the other eight snoring giants had woken up during this shimozzle.’ · read to the end of Chapter 23\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to evaluate an ending and to compare how a story’s beginning and end show change in its characters.\nSuccess criteria: I can explain how the ending resolves the problem, compare the first and last chapters, and say whether I think the ending is satisfying and why.\nKey question: The giants are imprisoned and fed snozzcumbers ‘for ever’. Is that a fair ending for them? Explain your view using at least two reasons, considering what they did and what the Queen said about murder.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Group read: Chapter 24 (The Author)",
+       "summary": "Focus: Chapter 24: The Author · read the whole chapter\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to evaluate an ending and to compare how a story’s beginning and end show change in its characters.\nSuccess criteria: I can explain how the ending resolves the problem, compare the first and last chapters, and say whether I think the ending is satisfying and why.\nKey question: The BFG chooses to write a book and keep his name off it. What does this tell you about his character? What has changed in him since Chapter 1?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Teacher read: Chapters 1 and 24 (bookends) (Re-read the opening page of Chapter 1 and the closing page of Chapter 24 and compare)",
+       "summary": "Focus: Chapters 1 and 24 (bookends): Re-read the opening page of Chapter 1 and the closing page of Chapter 24 and compare\nReading: Teacher reads aloud (slideshow or class copy) · 45 minutes\nLearning intentions: We are learning to evaluate an ending and to compare how a story’s beginning and end show change in its characters.\nSuccess criteria: I can explain how the ending resolves the problem, compare the first and last chapters, and say whether I think the ending is satisfying and why.\nKey question: Compare the mood of Chapter 1 (silence, moonlight, fear, a tall black figure) with the last chapter. How does Dahl show that fear has become friendship? Which words in each part help you feel the difference?\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Thursday",
+       "title": "Group read: Reader’s theatre (A performance of key scenes from the whole book)",
+       "summary": "Focus: Reader’s theatre: A performance of key scenes from the whole book\nReading: Group reading (groups of 4, taking turns), with worksheet · 45 minutes\nLearning intentions: We are learning to evaluate an ending and to compare how a story’s beginning and end show change in its characters.\nSuccess criteria: I can explain how the ending resolves the problem, compare the first and last chapters, and say whether I think the ending is satisfying and why.\nKey question: Which character has changed the most in the story? Support your view with evidence from at least two chapters.\nLesson sequence: Settle and lead-in questions — 5 min → Reading — 15–20 min → Comprehension and inference — 15 min → Go-away reflection (reading journal) — 5 min"
+      },
+      {
+       "day": "Friday",
+       "title": "Quiz: Week 9 Quiz — 20 questions",
+       "summary": "Weekly quiz: Week 9 Quiz — 20 questions\nCovers: Week 9: The Author (Chapters 22–24)\nTime: 45 minutes: quiz about 35 min, review answers and reflect about 10 min\nUse the printed student quiz or the app; mark with the answer key and review answers together, discussing misconceptions."
+      }
+     ]
+    },
+    {
+     "name": "Week 10: Final Project & Celebration",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Plan: final project",
+       "summary": "Focus: Plan: Choose project, plan/storyboard, gather resources, assign group roles.\nLearning intentions: We are learning to plan, make and present a final project that shows our understanding of The BFG and its big ideas.\nSuccess criteria: Explains a theme (kindness, courage, friendship, being different) and supports it with clear evidence from the book. · Ideas are clear, organised and suit the audience and purpose. · Finished work showing care, original ideas and improvements made after feedback. · Shares the work fairly, listens to others and helps the group succeed.\nLesson sequence: Choose a project (10 min) → Plan or storyboard (20 min) → Gather resources and assign group roles (15 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Produce: final project",
+       "summary": "Focus: Produce: Main production time.\nLearning intentions: We are learning to plan, make and present a final project that shows our understanding of The BFG and its big ideas.\nSuccess criteria: Explains a theme (kindness, courage, friendship, being different) and supports it with clear evidence from the book. · Ideas are clear, organised and suit the audience and purpose. · Finished work showing care, original ideas and improvements made after feedback. · Shares the work fairly, listens to others and helps the group succeed.\nLesson sequence: Recap the plan (5 min) → Main production time (35 min) → Tidy up and check progress (5 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Polish: final project",
+       "summary": "Focus: Polish: Finishing touches, rehearsal/polish, prepare for presenting.\nLearning intentions: We are learning to plan, make and present a final project that shows our understanding of The BFG and its big ideas.\nSuccess criteria: Explains a theme (kindness, courage, friendship, being different) and supports it with clear evidence from the book. · Ideas are clear, organised and suit the audience and purpose. · Finished work showing care, original ideas and improvements made after feedback. · Shares the work fairly, listens to others and helps the group succeed.\nLesson sequence: Finishing touches (20 min) → Rehearse or polish (15 min) → Prepare to present (10 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Presentation and gallery walk",
+       "summary": "Focus: Presentation / gallery walk day\nLearning intentions: We are learning to plan, make and present a final project that shows our understanding of The BFG and its big ideas.\nSuccess criteria: Explains a theme (kindness, courage, friendship, being different) and supports it with clear evidence from the book. · Ideas are clear, organised and suit the audience and purpose. · Finished work showing care, original ideas and improvements made after feedback. · Shares the work fairly, listens to others and helps the group succeed.\nLesson sequence: Present or display projects → give Glow and Grow feedback on sticky notes → mark with the rubric"
+      },
+      {
+       "day": "Friday",
+       "title": "Celebration and whole-unit reflection",
+       "summary": "Focus: Celebration and reflection\nActivity: Celebration & Whole-Unit Reflection — no quiz this week. Whole-class reflection circle: share the one big idea students will carry forward from this book. Certificates presented. Optional: enjoy a class 'frobscottle' (lemonade) toast and share favourite moments from the term."
       }
      ]
     }

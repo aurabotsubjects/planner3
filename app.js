@@ -45,7 +45,7 @@ const SRC={
  topic:{data:D(()=>TOPIC_LESSON_DATA,{}),lv:[{k:'areas',val:nm,txt:nm},{k:'units',val:nm,txt:nm},{k:'weeks',val:nm,txt:nm},{k:'days',val:dayVal,txt:dayTxt}],lbl:dayTxt,names:['Area','Unit','Week','Day']}
 };
 const wsub=re=>()=>{try{return{terms:WRITING_LESSON_DATA.terms.filter(u=>re.test(u.name))}}catch(e){return{terms:[]}}};
-SRC.writing.data=wsub(/Writing Process/);
+SRC.writing.data=wsub(/Writing Process|Writing Keys/);
 SRC.vocab={...SRC.writing,data:wsub(/Vocabulary Focus/),names:['Term / unit','Week','Day']};
 SRC.warmup={...SRC.writing,data:wsub(/^Term \d$/),names:['Term','Week','Day']};
 const WSK={vocab:'writing',warmup:'writing'},baseSk=sk=>WSK[sk]||sk;
@@ -157,7 +157,7 @@ function sideHTML(){const nav=(v,ic,l,x)=>`<button class="nav${V.view===v&&!x?' 
  <div class="sec-t">Plan</div>
  ${nav('today','☀','Today')}${`<button class="nav${V.view==='tomorrow'?' on':''}" data-a="go" data-v="tomorrow"><span class="ic">➜</span>Tomorrow</button>`}
  ${nav('week','▦','This Week')}${nav('month','▤','Month View')}${nav('term','◫','Term Plan')}
- ${nav('lessons','▢','Lesson Plans')}${nav('events','◈','Event Calendar')}
+ ${nav('lessons','▢','Lesson Plans')}${nav('events','◈','Event Calendar')}${nav('map','◧','Study Map')}
  <div class="sec-t">Subjects</div>
  ${SUBJECTS.map(([k,l])=>`<button class="subj${V.view==='subject'&&V.subj===k?' on':''}" data-a="subj" data-v="${k}" style="--h:var(--hl-${k})"><span>${l}</span></button>`).join('')}
  <div class="sec-t">Notes and to-dos</div>
@@ -512,6 +512,59 @@ function cal27(s){if(s.cal27)return;s.cal27=1;s.cal=s.cal||[];
  C('Secondary Prize Giving (Years 7–11)','2027-12-14','','19:00','school','7pm.');
  C('Last day of the year: school finishes at 12pm','2027-12-15','','12:00','term','',true)}
 
+/* ---------- STUDY MAP (what is taught in each term) ---------- */
+const MAPS=[['math','Maths','#d8d2fb'],['reading','Reading','#ffd0d0'],['writing','Writing','#c9f0d3'],['spelling','Spelling','#ffd0e6'],['devotion','Devotion','#fff0a8'],['topic','Topic','#e0d3ff'],['reo','Te reo Māori','#cdeedd'],['pe','PE','#d7ecff'],['hw','Homework','#ffdcbd']];
+const mclean=s=>String(s||'').replace(/^(Week|Story)\s*\d+\s*:\s*/i,'').replace(/^\w+day:\s*/,'').replace(/\s+/g,' ').trim();
+function srcOf(t){const d=defaultSrc(t);return t.src&&srcValid(t.src)?{...d,...t.src}:d}
+function wkName(sk,sel,start,w){const s=SRC[sk];try{let list=s.data()[s.lv[0].k]||[],it=null;for(let i=0;i<sel.length;i++){it=list.find(x=>String(s.lv[i].val(x))===String(sel[i]));if(!it)return'';list=s.lv[i+1]?(it[s.lv[i+1].k]||[]):[]}const wk=list[start-1+w];return wk?String(wk.name||''):''}catch(e){return''}}
+function wkObj(sk,sel,start,w){const s=SRC[sk];try{let list=s.data()[s.lv[0].k]||[],it=null;for(let i=0;i<sel.length;i++){it=list.find(x=>String(s.lv[i].val(x))===String(sel[i]));if(!it)return null;list=s.lv[i+1]?(it[s.lv[i+1].k]||[]):[]}return list[start-1+w]||null}catch(e){return null}}
+const spellTheme=wk=>wk?(wk.days||[]).slice(0,3).map(d=>String(d.title||'').replace(/\s*(spelling pattern )?chart \+ Our Words$/i,'').trim()).filter(Boolean).join(' · '):'';
+function mathSeq(c){const T=MATH_LESSON_DATA.topics,ti=Math.max(0,T.findIndex(x=>x.name===c.math.sel[0])),ci=c.math.start-1,o=[];for(let a=ti;a<T.length;a++)for(let b=(a===ti?ci:0);b<T[a].chapters.length;b++)if(!T[a].chapters[b].optional)o.push([T[a].name,T[a].chapters[b]]);return o}
+function seqFlat(areaName,unitName){const A=TOPIC_LESSON_DATA.areas.find(x=>x.name===areaName);if(!A)return[];const u0=Math.max(0,A.units.findIndex(x=>x.name===unitName)),o=[];for(let a=u0;a<A.units.length;a++)A.units[a].weeks.forEach(wk=>(wk.days||[]).forEach(dy=>o.push([A.units[a],wk,dy])));return o}
+function sess(p){let math=0,reo=0,pe=0;for(let w=0;w<p.weeks;w++)for(let i=0;i<5;i++){const d=addDays(p.start,7*w+i);if(S.off[d])continue;math++;if(i===0||i===2)reo++;if(i===1||i===4)pe++}return{math,reo,pe}}
+const mathFlat=()=>{const o=[];MATH_LESSON_DATA.topics.forEach((t,a)=>t.chapters.forEach((ch,b)=>{if(!ch.optional)o.push([a,b])}));return o};
+function mathPos(c){const T=MATH_LESSON_DATA.topics,ti=Math.max(0,T.findIndex(x=>x.name===c.math.sel[0])),ci=c.math.start-1,k=mathFlat().findIndex(([a,b])=>a===ti&&b>=ci);return k<0?mathFlat().length:k}
+function mathAt(pos){const F=mathFlat(),e=F[Math.min(pos,F.length-1)];return{sel:[MATH_LESSON_DATA.topics[e[0]].name,''],start:e[1]+1}}
+function projectTerm(t){const c=srcOf(t),seq=mathSeq(c),vs=verses(),ws=wonders(),W=[];let mi=0,ri=0,pi=0;
+ const reoF=seqFlat(c.topic2.sel[0],c.topic2.sel[1]),peF=seqFlat('PE',c.pe.sel[0]);
+ for(let w=0;w<t.weeks;w++){const mon=addDays(t.start,7*w),days=[0,1,2,3,4].map(i=>addDays(mon,i)),row={mon,off:[...new Set(days.filter(d=>S.off[d]).map(d=>S.off[d]))],ev:calAll().filter(e=>e.from<=days[4]&&(e.to||e.from)>=mon),math:[],reo:[],pe:[]};
+  days.forEach((d,i)=>{if(S.off[d])return;const m=seq[mi++];if(m)row.math.push(m);if(i===0||i===2){const r=reoF[c.topic2.start-1+ri++];if(r)row.reo.push(r)}if(i===1||i===4){const p=peF[c.pe.start-1+pi++];if(p)row.pe.push(p)}});
+  row.reading=mclean(wkName('reading',c.reading.sel,c.reading.start,w));row.focus=mclean(wkName('writing',c.writing.sel,c.writing.start,w));row.vocab=mclean(wkName('vocab',c.vocab.sel,c.vocab.start,w));
+  row.spelling=spellTheme(wkObj('spelling',c.spelling.sel,c.spelling.start,w));row.devotion=mclean(wkName('devotion',c.devotion.sel,c.devotion.start,w));row.topic=mclean(wkName('topic',c.topic1.sel,c.topic1.start,w));
+  const v=vs.length?vs[(c.verse.start-1+w)%vs.length]:null,wd=ws.length?ws[(c.wonder.start-1+w)%ws.length]:null;row.verse=v?v.reference:'';row.wonder=wd?wd.answer:'';W.push(row)}
+ return{c,W}}
+const uniq=a=>[...new Set(a.filter(Boolean))];
+const unitShort=s=>mclean(s).replace(/^Te Reo Māori 2027 — /,'').replace(/^Term \d — (Morninglight 2027: )?/,'').replace(/^Term \d — (Writing Process: |Writing Keys|Vocabulary Focus: )/,'$1');
+function mapView(){const M2=V.map||(V.map={tab:'year'}),L=realTerms(),tab=M2.tab;
+ const bar=`<div class="bar"><h2>Study Map</h2><span class="grow"></span><span class="row noprint"><button class="btn sm${tab==='year'?' on':''}" data-a="mapv" data-v="year">Whole year</button>${L.map(t=>`<button class="btn sm${tab===t.id?' on':''}" data-a="mapv" data-v="${t.id}">${esc(termNm(t))}</button>`).join('')}<button class="btn sm" data-a="print">Print</button></span></div>`;
+ if(tab!=='year'){const t=L.find(x=>x.id===tab);if(t)return bar+mapTerm(t)}
+ const P2=L.map(t=>({t,p:projectTerm(t)}));
+ const cell=(k,{t,p})=>{const c=p.c,W=p.W;let h='';
+  if(k==='math'){const m={};W.forEach(r=>r.math.forEach(x=>m[x[0]]=(m[x[0]]||0)+1));h=Object.keys(m).map(n=>`<div class="mi"><b>${esc(mclean(n))}</b> <span>${m[n]} ${m[n]===1?'lesson':'lessons'}</span></div>`).join('')}
+  else if(k==='reading')h=`<div class="mi"><b>${esc(mclean(c.reading.sel[0]).replace(/ — Book Study.*|\s*\(Roald Dahl\)/,''))}</b></div>`;
+  else if(k==='writing')h=`<div class="mi"><b>Focus:</b> ${esc(unitShort(c.writing.sel[0]))}</div><div class="mi"><b>Vocab:</b> ${esc(unitShort(c.vocab.sel[0]))}</div>`;
+  else if(k==='spelling')h=`<div class="mi"><b>${esc(mclean(c.spelling.sel[0]))}</b></div><div class="mi"><span>${esc(W.map(r=>r.spelling).filter(Boolean).slice(0,2).join(' · '))}…</span></div>`;
+  else if(k==='devotion')h=`<div class="mi"><b>${esc(unitShort(c.devotion.sel[0]))}</b></div>`;
+  else if(k==='topic')h=`<div class="mi"><b>${esc(mclean(c.topic1.sel[1]))}</b></div>`;
+  else if(k==='reo')h=uniq(W.flatMap(r=>r.reo.map(x=>unitShort(x[0].name)))).map(n=>`<div class="mi"><b>${esc(n)}</b></div>`).join('');
+  else if(k==='pe')h=uniq(W.flatMap(r=>r.pe.map(x=>x[0].name))).map(n=>`<div class="mi"><b>${esc(n)}</b></div>`).join('');
+  else if(k==='hw'){const vs=uniq(W.map(r=>r.verse)),ws=uniq(W.map(r=>r.wonder));h=`<div class="mi"><b>Verses:</b> ${esc(vs[0]||'')} to ${esc(vs[vs.length-1]||'')}</div><div class="mi"><b>Weekly Wonders:</b> ${ws.length} (${esc(ws.slice(0,2).join(', '))}…)</div>`}
+  return h||'<span class="muted">Not planned yet</span>'};
+ const evCell=({t})=>{const L2=[];calAll().filter(e=>e.from>=t.start&&e.from<=termEnd(t)&&e.cat!=='library').forEach(e=>L2.push(`${fmtShort(e.from)}: ${e.t}`));
+  const off=[];for(let d=t.start;d<=termEnd(t);d=addDays(d,1))if(S.off[d]&&!isWeekend(d))off.push(`${fmtShort(d)}: ${S.off[d]}`);
+  return(off.length?`<div class="mi"><b>No school</b> ${off.map(esc).join(' · ')}</div>`:'')+(L2.length?`<div class="mi"><b>Events</b> ${L2.map(esc).join(' · ')}</div>`:'')};
+ return bar+`<p class="small noprint">Everything taught in each term, taken from each term’s Build settings (Term Plan → Build this term). Click a term name for the week-by-week map.</p>
+ <div class="yscroll"><table class="mtab"><tr><th></th>${P2.map(({t})=>`<th class="mth" data-a="mapv" data-v="${t.id}"><b>${esc(termNm(t))}</b><span>${fmtShort(t.start)} to ${fmtShort(termEnd(t))} · ${schoolDaysBetween(t.start,termEnd(t))} school days</span></th>`).join('')}</tr>
+ ${MAPS.map(([k,l,c])=>`<tr><th style="background:${c}">${l}</th>${P2.map(x=>`<td>${cell(k,x)}</td>`).join('')}</tr>`).join('')}
+ <tr><th>Days off and events</th>${P2.map(x=>`<td class="small">${evCell(x)}</td>`).join('')}</tr></table></div>`}
+function mapTerm(t){const {c,W}=projectTerm(t),span=r=>r.length?r.join('<br>'):'<span class="muted">·</span>';
+ const mathC=r=>{if(!r.math.length)return'<span class="muted">·</span>';const a=r.math[0],b=r.math[r.math.length-1];return`<div class="mi"><span>${esc(mclean(a[0]))}</span></div>${esc(a[1].label)}${r.math.length>1?` <span class="muted">to</span> ${esc(b[1].label)}`:''}`};
+ const rows=W.map((r,i)=>`<tr><th><b>Week ${i+1}</b><span>${rangeTxt(r.mon,addDays(r.mon,4))}</span>${r.off.map(o=>`<em>${esc(o)}</em>`).join('')}${r.ev.map(e=>`<em class="ev2">${esc(e.t)}</em>`).join('')}</th>
+  <td>${mathC(r)}</td><td>${esc(r.reading)||'·'}</td><td><b>Focus</b> ${esc(r.focus)||'·'}<br><b>Vocab</b> ${esc(r.vocab)||'·'}</td><td>${esc(r.spelling)||'·'}</td><td>${esc(r.devotion)||'·'}</td><td>${esc(r.topic)||'·'}</td>
+  <td>${span(uniq(r.reo.map(x=>mclean(x[1].name))).map(esc))}</td><td>${span(uniq(r.pe.map(x=>x[0].name+': '+mclean(x[1].name))).map(esc))}</td><td>${r.verse?`<b>Verse</b> ${esc(r.verse)}<br>`:''}${r.wonder?`<b>Wonder</b> ${esc(r.wonder)}`:''}</td></tr>`).join('');
+ return`<h3 style="margin:4px 0 10px">${esc(t.name)} <span class="small">${fmtShort(t.start)} to ${fmtShort(termEnd(t))} · ${schoolDaysBetween(t.start,termEnd(t))} school days</span></h3>
+ <div class="yscroll"><table class="mtab mwk"><tr><th>Week</th>${MAPS.filter(m=>m[0]!=='writing'||1).map(([k,l,col])=>`<th style="background:${col}">${l}</th>`).join('')}</tr>${rows}</table></div>`}
+
 /* ---------- render ---------- */
 function render(){
  document.documentElement.dataset.theme=S.theme==='pastel'?'':S.theme;
@@ -527,6 +580,7 @@ function render(){
  else if(v==='todos')h=todosView();
  else if(v==='notes')h=notesView();
  else if(v==='events')h=eventsView();
+ else if(v==='map')h=mapView();
  else h=settingsView();
  $('#main').innerHTML=h;ckTick();
  document.title='Teacher planner';}
@@ -574,16 +628,19 @@ const closeModal=()=>{$('#modal').hidden=true;$('#modal').innerHTML='';M=null};
 /* ---------- term builder ---------- */
 function defaultSrc(t){const n=+((t.name.match(/Term\s*(\d)/i)||[])[1]||1),yr=P(t.start).getFullYear(),y27=yr>=2027;
  const find=(arr,fn)=>(arr||[]).find(fn)||(arr||[])[0];
- const W=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('Writing Process')),
+ const W=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes(y27&&n===2?'Writing Keys':'Writing Process')),
   VC=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n+' — Vocabulary Focus')),WU=WRITING_LESSON_DATA.terms.find(x=>x.name==='Term '+n)||WRITING_LESSON_DATA.terms[0],
   SP=find(SPELLING_LESSON_DATA.terms,x=>x.name.startsWith('Year 5 charts — Term '+n)),
   DV=find(DEVOTIONS_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('2027')),
-  RD=y27&&n===1?(READING_LESSON_DATA.topics.find(x=>/^Boy/.test(x.name))||READING_LESSON_DATA.topics[0]):READING_LESSON_DATA.topics[0],
+  RD=(y27&&READING_LESSON_DATA.topics.find(x=>({1:/^Boy/,2:/Bible Stories/,3:/BFG/,4:/Japanese Legends/})[n]&&({1:/^Boy/,2:/Bible Stories/,3:/BFG/,4:/Japanese Legends/})[n].test(x.name)))||READING_LESSON_DATA.topics[0],
   areas=TOPIC_LESSON_DATA.areas,A27=areas.find(a=>a.name==='2027 Topics'),AA=areas.find(a=>a.name==='All'),REO=areas.find(a=>/Reo/.test(a.name)),PEA=areas.find(a=>a.name==='PE');
  const T1=A27?{a:A27,u:A27.units[Math.min(n-1,A27.units.length-1)]}:{a:areas[0],u:areas[0].units[0]};
  const T2u=REO&&(REO.units.find(u=>y27?u.name.includes('2027 — Term '+n):u.name.includes('Term '+n))||REO.units[0]);
- return{math:{sel:[MATH_LESSON_DATA.topics[0].name],start:1},writing:{sel:[W&&W.name],start:1},vocab:{sel:[VC&&VC.name],start:1},warmup:{sel:[WU&&WU.name],start:1},reading:{sel:[RD&&RD.name],start:1},spelling:{sel:[SP&&SP.name],start:1},devotion:{sel:[DV&&DV.name],start:1},
-  topic1:{sel:[T1.a&&T1.a.name,T1.u&&T1.u.name],start:1},topic2:{sel:[REO&&REO.name,T2u&&T2u.name],start:1},pe:{sel:[PEA&&PEA.units.length?PEA.units[(n-1)%PEA.units.length].name:''],start:1},verse:{start:1},wonder:{start:1}}}
+ const r={math:{sel:[MATH_LESSON_DATA.topics[0].name],start:1},writing:{sel:[W&&W.name],start:1},vocab:{sel:[VC&&VC.name],start:1},warmup:{sel:[WU&&WU.name],start:1},reading:{sel:[RD&&RD.name],start:1},spelling:{sel:[SP&&SP.name],start:1},devotion:{sel:[DV&&DV.name],start:1},
+  topic1:{sel:[T1.a&&T1.a.name,T1.u&&T1.u.name],start:1},topic2:{sel:[REO&&REO.name,T2u&&T2u.name],start:1},pe:{sel:[PEA&&PEA.units.length?PEA.units[(n-1)%PEA.units.length].name:''],start:1},verse:{start:1},wonder:{start:1}};
+ /* later terms carry on from where the term before stopped (maths chapters, te reo, PE, verses, wonders) */
+ try{const prev=realTerms().filter(x=>x.start<t.start).pop();if(prev){const pc=srcOf(prev),q=sess(prev);r.math=mathAt(mathPos(pc)+q.math);r.verse={start:(pc.verse.start||1)+prev.weeks};r.wonder={start:(pc.wonder.start||1)+prev.weeks};r.topic2={sel:pc.topic2.sel.slice(),start:pc.topic2.start+q.reo};r.pe={sel:pc.pe.sel.slice(),start:pc.pe.start+q.pe}}}catch(e){console.warn('carry',e)}
+ return r}
 function srcValid(c){try{return c.devotion.sel[0]&&SRC.devotion.data().terms.some(x=>x.name===c.devotion.sel[0])&&MATH_LESSON_DATA.topics.some(x=>x.name===c.math.sel[0])&&c.spelling&&SPELLING_LESSON_DATA.terms.some(x=>x.name===c.spelling.sel[0])}catch(e){return false}}
 function builderOpen(){const t=curTerm();if(!t.src||!srcValid(t.src))t.src=defaultSrc(t);const c=t.src;if(!c.pe)c.pe=defaultSrc(t).pe;if(!c.vocab||!c.warmup){const dd=defaultSrc(t);c.vocab=dd.vocab;c.warmup=dd.warmup}
  const peUnits=((TOPIC_LESSON_DATA.areas.find(a=>a.name==='PE')||{}).units||[]).map(u=>u.name);
@@ -720,7 +777,7 @@ const A={
  termsave:()=>{const t=S.terms.find(x=>x.id===M.tid),s=$('#tS').value;if(!s)return toast('Pick a start date.');t.name=$('#tN').value.trim()||t.name;t.start=mondayOf(s);t.weeks=Math.max(1,Math.min(14,+$('#tW').value||10));{const e=$('#tE').value;if(e)t.end=e;else delete t.end}closeModal();save();render()},
  termdel:()=>{if(!confirm('Delete this term? Planned lessons stay saved by date.'))return;S.terms=S.terms.filter(x=>x.id!==M.tid);if(S.termId===M.tid)S.termId=null;closeModal();save();render()},
  relief:reliefOpen,reliefprint:reliefPrint,
- cview:e=>{EV().tab=e.dataset.v;render()},cshift:e=>{const E=EV();E.m+=+e.dataset.v;if(E.m<0){E.m=11;E.y--}if(E.m>11){E.m=0;E.y++}render()},cnow:()=>{const E=EV(),d=P(homeIso);E.y=d.getFullYear();E.m=d.getMonth();render()},
+ mapv:e=>{(V.map=V.map||{}).tab=e.dataset.v;render();scrollTo(0,0)},cview:e=>{EV().tab=e.dataset.v;render()},cshift:e=>{const E=EV();E.m+=+e.dataset.v;if(E.m<0){E.m=11;E.y--}if(E.m>11){E.m=0;E.y++}render()},cnow:()=>{const E=EV(),d=P(homeIso);E.y=d.getFullYear();E.m=d.getMonth();render()},
  cmonth:e=>{const E=EV(),d=e.dataset.d?P(e.dataset.d):null;if(d){E.y=d.getFullYear();E.m=d.getMonth()}else E.m=+e.dataset.m;E.tab='month';render();scrollTo(0,0)},
  cnew:e=>calModal(null,e.dataset.d),cedit:e=>calModal(e.dataset.id),coff:e=>offModal(e.dataset.d,e.dataset.to),
  cfilt:e=>{const E=EV(),k=e.dataset.v,i=E.f.indexOf(k);if(i>=0)E.f.splice(i,1);else E.f.push(k);render()},

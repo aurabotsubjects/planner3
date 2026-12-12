@@ -276,3 +276,15 @@ label.fl{display:block;font-size:11.5px;font-weight:700;color:var(--mute);margin
 .ldot{width:12px;height:12px;border-radius:50%;margin-top:3px;flex:none;border:1px solid rgba(0,0,0,.12)}
 .ltxt small{display:block;color:var(--mute);font-size:12px;font-weight:400;margin-top:1px}
 @media print{.cc{min-height:60px}}
+
+/* study map */
+.mtab{border-collapse:collapse;font-size:12px;width:100%;min-width:900px}
+.mtab th,.mtab td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left;background:#fff}
+.mtab th{background:#faf7fb;font-weight:700;min-width:96px}
+.mtab .mth{background:#f1f8ea;cursor:pointer;font-size:13px}.mtab .mth span{display:block;font-weight:500;color:var(--mute);font-size:11px;margin-top:2px}
+.mtab .mth:hover{background:#e6f3d9}
+.mtab .mi{margin-bottom:4px;line-height:1.3}.mtab .mi span{color:var(--mute)}
+.mwk th:first-child{position:sticky;left:0;min-width:110px}.mwk th span{display:block;font-weight:500;color:var(--mute);font-size:11px}
+.mwk th em{display:block;font-style:normal;font-size:10.5px;background:#e3d9ec;border-radius:4px;padding:1px 4px;margin-top:3px;font-weight:600}
+.mwk th em.ev2{background:#ffe7a8}
+.mwk td{min-width:110px;line-height:1.35}

@@ -1329,6 +1329,311 @@ window.WRITING_LESSON_DATA = {
    ]
   },
   {
+   "name": "Term 2 — Writing Keys (e-asTTle)",
+   "weeks": [
+    {
+     "name": "Week 1: Opening Orientation and Idea Avalanche",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Launch: Meet the Writing Keys",
+       "summary": "WALT: We are learning how the Writing Keys work so we can choose and show off the skills that grow our writing.\nKey focus: Introduce the passport, START HERE keys and the mark-it routine\nSuccess criteria: I can explain that a key is coloured in after 5 proofs in 5 pieces of writing. · I can circle, arrow and comment a key in my writing. · I know which key I am starting with (START HERE).\nWriting prompt: Think of a time you learned something new from someone in your whānau or family. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport and START HERE (8 min) → How a key works: circle, arrow, comment (7 min) → First piece: plan (5 min) → Write (8 min) → Share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: SL2 Opening Orientation",
+       "summary": "WALT: We are learning to use the key “Opening Orientation”: start by telling who, what, where and when.\nKey: SL2 Opening Orientation (Structure & Language, e-asTTle R3)\nSuccess criteria: I can told who was there. · I can told what the event was and where. · I can told when it happened.\nWhat it is: The orientation is the opening of your recount. It tells the reader WHO was there, WHAT the event was, WHERE it was and WHEN it happened, so they can picture the scene before the action starts.\nPractice activity: Orientation Detective\nLength: ~30 minutes\nNote: if Monday’s launch lesson was missed, spend 5 minutes introducing the passport and the circle, arrow, comment routine first.\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Orientation Detective (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with SL2 Opening Orientation",
+       "summary": "WALT: We are learning to show the key “Opening Orientation” on purpose in a whole piece of writing.\nKey: SL2 Opening Orientation in action (Structure & Language, e-asTTle R3)\nSuccess criteria: I can use Opening Orientation in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: A birthday or family celebration. / A holiday with my family.\nYear 6 prompts: A school camp, trip or special event. / A sports day or game with my friends.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: ID1 Idea Avalanche",
+       "summary": "WALT: We are learning to use the key “Idea Avalanche”: fill your writing with lots of ideas that all fit the topic.\nKey: ID1 Idea Avalanche (Ideas, e-asTTle R3)\nSuccess criteria: I can have at least 6 different ideas. · Every idea is about the prompt. · I can did not repeat the same idea in different words.\nWhat it is: Ideas are the things you tell the reader: what happened, what you saw, what was said, what you did. An Idea Avalanche means you pack in MANY ideas, and every one of them is about the topic.\nPractice activity: Idea Avalanche Race\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Idea Avalanche Race (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with ID1 Idea Avalanche and update the passport",
+       "summary": "WALT: We are learning to show the key “Idea Avalanche” on purpose in a whole piece of writing.\nKey: ID1 Idea Avalanche in action (Ideas, e-asTTle R3)\nSuccess criteria: I can use Idea Avalanche in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: A special day with my whānau. / The best thing that happened at school this term.\nYear 6 prompts: A time my friends and I did something we will never forget. / A time I tried something brand new.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 2: Past Tense Power and Capital & Full Stop Hero",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus SL2, ID1)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time you learned something new from someone in your whānau or family. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: SL4 Past Tense Power",
+       "summary": "WALT: We are learning to use the key “Past Tense Power”: keep verbs in the past, use I and we, and choose action words.\nKey: SL4 Past Tense Power (Structure & Language, e-asTTle R3)\nSuccess criteria: All my verbs are in the past tense. · I can used I or we. · I can used at least 3 action verbs (not just went, was, did).\nWhat it is: A recount is about something that already happened, so your verbs need to be in the past tense (walked, jumped, laughed). Use I or we to speak in your own voice, and pick strong action verbs.\nPractice activity: Tense Detective\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Tense Detective (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with SL4 Past Tense Power",
+       "summary": "WALT: We are learning to show the key “Past Tense Power” on purpose in a whole piece of writing.\nKey: SL4 Past Tense Power in action (Structure & Language, e-asTTle R3)\nSuccess criteria: I can use Past Tense Power in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: A time I went somewhere with my friends. / The best day of the holidays.\nYear 6 prompts: A time I did something I had never done. / A time I surprised myself.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: PU1 Capital & Full Stop Hero",
+       "summary": "WALT: We are learning to use the key “Capital & Full Stop Hero”: start every sentence with a capital and finish it with the right mark.\nKey: PU1 Capital & Full Stop Hero (Punctuation, e-asTTle R3)\nSuccess criteria: Every sentence starts with a capital. · Every sentence ends with a correct mark. · Names and places have capitals.\nWhat it is: Sentences begin with a capital letter and end with a full stop (.), question mark (?) or exclamation mark (!). Names of people and places also have capitals.\nPractice activity: Punctuation Rescue\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Punctuation Rescue (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with PU1 Capital & Full Stop Hero and update the passport",
+       "summary": "WALT: We are learning to show the key “Capital & Full Stop Hero” on purpose in a whole piece of writing.\nKey: PU1 Capital & Full Stop Hero in action (Punctuation, e-asTTle R3)\nSuccess criteria: I can use Capital & Full Stop Hero in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: What I did last weekend. / My family and where we live.\nYear 6 prompts: A busy day at school. / Last time my friends and I were together.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 3: 5W Detail Boost and Power Verbs",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus SL4, PU1)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time you and your friends solved a problem together. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: ID2 5W Detail Boost",
+       "summary": "WALT: We are learning to use the key “5W Detail Boost”: add who, what, where, when and how to give ideas some meat.\nKey: ID2 5W Detail Boost (Ideas, e-asTTle R3)\nSuccess criteria: My idea answers at least 3 of the 5W questions. · The extra details are about the same idea. · I can used real names, places and times.\nWhat it is: A plain idea is like a bare sandwich. Adding detail adds the filling. The 5W questions help: WHO was there? WHAT exactly happened? WHERE? WHEN? HOW?\nPractice activity: 5W Dice\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: 5W Dice (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with ID2 5W Detail Boost",
+       "summary": "WALT: We are learning to show the key “5W Detail Boost” on purpose in a whole piece of writing.\nKey: ID2 5W Detail Boost in action (Ideas, e-asTTle R3)\nSuccess criteria: I can use 5W Detail Boost in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: A time I went fishing, camping or to a farm. / My favourite family meal and who made it.\nYear 6 prompts: The day I helped on the farm, at a sports game or at home. / A day at school camp.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: VO2 Power Verbs",
+       "summary": "WALT: We are learning to use the key “Power Verbs”: choose action words that show exactly how it happened.\nKey: VO2 Power Verbs (Vocabulary, e-asTTle R3)\nSuccess criteria: I can used at least 4 power verbs. · Each one matches the action. · I can did not use the same power verb more than once.\nWhat it is: A power verb shows exactly how an action happened. Instead of \"ran\", try \"sprinted\", \"bolted\" or \"scrambled\". Instead of \"looked\": \"glared\", \"peered\", \"gazed\".\nPractice activity: Verb Ladder\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Verb Ladder (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with VO2 Power Verbs and update the passport",
+       "summary": "WALT: We are learning to show the key “Power Verbs” on purpose in a whole piece of writing.\nKey: VO2 Power Verbs in action (Vocabulary, e-asTTle R3)\nSuccess criteria: I can use Power Verbs in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: A race at school. / A day of playing outside.\nYear 6 prompts: A fast-paced game or sport. / A chase, a rescue or a rush to get somewhere.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 4: Compound Combos and Link It Up",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus ID2, VO2)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time you tried hard and were proud of yourself. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: SS2 Compound Combos",
+       "summary": "WALT: We are learning to use the key “Compound Combos”: join two complete ideas with a comma and a joining word.\nKey: SS2 Compound Combos (Sentence Structure, e-asTTle R3)\nSuccess criteria: I can wrote at least 3 compound sentences. · Each uses a FANBOYS word with a comma. · Both halves are complete sentences.\nWhat it is: A compound sentence joins two complete sentences with a joining word (FANBOYS: for, and, nor, but, or, yet, so). Put a comma before the joining word. Example: \"I wanted to swim, but the water was freezing.\"\nPractice activity: FANBOYS Builder\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: FANBOYS Builder (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with SS2 Compound Combos",
+       "summary": "WALT: We are learning to show the key “Compound Combos” on purpose in a whole piece of writing.\nKey: SS2 Compound Combos in action (Sentence Structure, e-asTTle R3)\nSuccess criteria: I can use Compound Combos in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: What I like and do not like about winter. / Things I did at the park.\nYear 6 prompts: A time I wanted one thing but got another. / What I did on the weekend and why.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: OR2 Link It Up",
+       "summary": "WALT: We are learning to use the key “Link It Up”: use linking words so each idea flows into the next.\nKey: OR2 Link It Up (Organisation, e-asTTle R3)\nSuccess criteria: I can used time AND cause linking words. · The linking words show the right connection. · My piece does not sound choppy.\nWhat it is: Linking words (connectives) join ideas and show how they connect. Time: after, while, before. Cause: because, so. Contrast: but, however. Addition: also, as well as.\nPractice activity: Connective Sort\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Connective Sort (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with OR2 Link It Up and update the passport",
+       "summary": "WALT: We are learning to show the key “Link It Up” on purpose in a whole piece of writing.\nKey: OR2 Link It Up in action (Organisation, e-asTTle R3)\nSuccess criteria: I can use Link It Up in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: Why I love the weekend. / A time something went wrong and what happened next.\nYear 6 prompts: A time we had to change our plan. / A tricky situation that came right in the end.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 5: Events in Order and Banish Boring Words",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus SS2, OR2)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time you helped someone. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: SL3 Events in Order",
+       "summary": "WALT: We are learning to use the key “Events in Order”: tell the story step by step, with time words.\nKey: SL3 Events in Order (Structure & Language, e-asTTle R3)\nSuccess criteria: My events are in the order they happened. · I can used at least 4 different time words. · I can did not overuse \"then\".\nWhat it is: The body of a recount is a SEQUENCE of events in the order they happened. Time connectives such as first, then, next, after that, meanwhile and finally help the reader follow.\nPractice activity: Time Word Ladder\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Time Word Ladder (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with SL3 Events in Order",
+       "summary": "WALT: We are learning to show the key “Events in Order” on purpose in a whole piece of writing.\nKey: SL3 Events in Order in action (Structure & Language, e-asTTle R3)\nSuccess criteria: I can use Events in Order in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: What happened on the weekend. / My day at the swimming pool.\nYear 6 prompts: The sequence of a school sports day. / The day we cooked a meal with our family.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: VO1 Banish Boring Words",
+       "summary": "WALT: We are learning to use the key “Banish Boring Words”: swap tired words (said, nice, good, went, big) for fresh ones.\nKey: VO1 Banish Boring Words (Vocabulary, e-asTTle R3)\nSuccess criteria: I can replaced at least 5 boring words. · My new words fit the meaning. · I can did not use a thesaurus word I do not understand.\nWhat it is: Some words are used so much that they stop painting pictures: said, nice, good, bad, went, big, got. Banish them and use a more exact word instead.\nPractice activity: Word Banishing Ceremony\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Word Banishing Ceremony (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with VO1 Banish Boring Words and update the passport",
+       "summary": "WALT: We are learning to show the key “Banish Boring Words” on purpose in a whole piece of writing.\nKey: VO1 Banish Boring Words in action (Vocabulary, e-asTTle R3)\nSuccess criteria: I can use Banish Boring Words in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: A walk at the park, no \"nice\" or \"good\". / My best meal, with no \"yummy\".\nYear 6 prompts: A big event, no \"went\" or \"said\". / A conversation with a friend, no \"said\".\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 6: Because Power and Complex Crew",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus SL3, VO1)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a school camp, trip or special day. Write to recount what happened.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: ID3 Because Power",
+       "summary": "WALT: We are learning to use the key “Because Power”: explain WHY and HOW so one idea becomes a strong idea.\nKey: ID3 Because Power (Ideas, e-asTTle R4)\nSuccess criteria: I can explained at least one idea with a reason. · My reason makes sense and is not just \"because it was fun\". · I can used a joining word such as because, so, or which meant.\nWhat it is: Elaboration means saying more about an idea. The easiest way is to explain it. Use because, so, which meant, and that is why to tell the reader the reason behind what happened.\nPractice activity: Why Chain\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Why Chain (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with ID3 Because Power",
+       "summary": "WALT: We are learning to show the key “Because Power” on purpose in a whole piece of writing.\nKey: ID3 Because Power in action (Ideas, e-asTTle R4)\nSuccess criteria: I can use Because Power in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: A time I felt really proud and why. / The best part of a family day and why it was the best.\nYear 6 prompts: A time I tried hard at something and what pushed me to keep going. / A time I made a tricky decision and why I chose what I did.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: SS3 Complex Crew",
+       "summary": "WALT: We are learning to use the key “Complex Crew”: add a \"because / when / although\" part to extend a sentence.\nKey: SS3 Complex Crew (Sentence Structure, e-asTTle R3)\nSuccess criteria: I can wrote at least 3 complex sentences. · Each has a main part and an extra part. · I can used a comma when the extra part came first.\nWhat it is: A complex sentence has a main part that stands alone plus a part that cannot (it starts with a word like because, when, although, while, if, after, since). \"Although it was raining, we played outside.\"\nPractice activity: Conjunction Spin\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Conjunction Spin (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with SS3 Complex Crew and update the passport",
+       "summary": "WALT: We are learning to show the key “Complex Crew” on purpose in a whole piece of writing.\nKey: SS3 Complex Crew in action (Sentence Structure, e-asTTle R3)\nSuccess criteria: I can use Complex Crew in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: Why I like my pet or my favourite place. / What I did when it rained.\nYear 6 prompts: A time I kept going even though it was hard. / A decision I made and why.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 7: List Commas and Tense Lock & Pronoun Check",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus ID3, SS3)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time something did not go to plan, but turned out okay. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: PU2 List Commas",
+       "summary": "WALT: We are learning to use the key “List Commas”: use commas to separate items in a list.\nKey: PU2 List Commas (Punctuation, e-asTTle R4)\nSuccess criteria: I can used at least 3 lists. · Every list has commas in the right places. · I can did not put a comma before the last \"and\" in a way that confuses.\nWhat it is: When you list 3 or more things, separate them with commas, and use \"and\" before the last. \"We packed jandals, a towel, sunscreen and a drink bottle.\"\nPractice activity: Packing List Challenge\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Packing List Challenge (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with PU2 List Commas",
+       "summary": "WALT: We are learning to show the key “List Commas” on purpose in a whole piece of writing.\nKey: PU2 List Commas in action (Punctuation, e-asTTle R4)\nSuccess criteria: I can use List Commas in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: What I packed for a holiday. / What we ate at a family dinner.\nYear 6 prompts: Things I saw on a school trip. / The people, places and moments from a big day.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: OR3 Tense Lock & Pronoun Check",
+       "summary": "WALT: We are learning to use the key “Tense Lock & Pronoun Check”: keep tense steady and make sure every he, she, it and they is clear.\nKey: OR3 Tense Lock & Pronoun Check (Organisation, e-asTTle R4)\nSuccess criteria: All my verbs are in the same tense. · Every pronoun points to a clear person or thing. · I can fixed anything that confused a reader.\nWhat it is: A smooth text keeps the same tense from start to finish. Pronouns (he, she, it, they) must clearly point to the right person or thing.\nPractice activity: Arrow Detective\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Arrow Detective (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with OR3 Tense Lock & Pronoun Check and update the passport",
+       "summary": "WALT: We are learning to show the key “Tense Lock & Pronoun Check” on purpose in a whole piece of writing.\nKey: OR3 Tense Lock & Pronoun Check in action (Organisation, e-asTTle R4)\nSuccess criteria: I can use Tense Lock & Pronoun Check in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: A time my brother, sister or friend and I did something together. / A time I played with two or three friends.\nYear 6 prompts: A day at camp with several people, focusing on clear \"he\", \"she\" and \"they\". / A group project that went well.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 8: Feelings Finder and Simile Studio",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus PU2, OR3)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time you learned something new from someone in your whānau or family. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: ID4 Feelings Finder",
+       "summary": "WALT: We are learning to use the key “Feelings Finder”: show what you felt and what you were thinking.\nKey: ID4 Feelings Finder (Ideas, e-asTTle R4)\nSuccess criteria: I can showed a feeling at an important moment. · I can included a thought or a body clue (heart pounding, wobbly legs). · The feeling matches what really happened.\nWhat it is: Great recounts are not just a list of what happened. They tell what it was like inside you. Add a feeling, a thought or a worry at key moments.\nPractice activity: Feelings Thermometer\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Feelings Thermometer (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with ID4 Feelings Finder",
+       "summary": "WALT: We are learning to show the key “Feelings Finder” on purpose in a whole piece of writing.\nKey: ID4 Feelings Finder in action (Ideas, e-asTTle R4)\nSuccess criteria: I can use Feelings Finder in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: A time I felt nervous and then proud. / A time I felt excited about something with my friends.\nYear 6 prompts: A time I felt completely out of my comfort zone. / A time something did not go as planned and how I felt.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: VO4 Simile Studio",
+       "summary": "WALT: We are learning to use the key “Simile Studio”: compare things with \"like\" and \"as\" to make pictures in the mind.\nKey: VO4 Simile Studio (Vocabulary, e-asTTle R4)\nSuccess criteria: I can wrote at least 2 similes. · They are fresh and not worn out. · They make sense and add to the mood.\nWhat it is: A simile compares two different things using like or as. \"My heart was like a drum.\" \"The water was as cold as ice.\" It helps readers see and feel what you mean. Idioms (it was raining cats and dogs) can help too.\nPractice activity: Simile Swap Shop\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Simile Swap Shop (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with VO4 Simile Studio and update the passport",
+       "summary": "WALT: We are learning to show the key “Simile Studio” on purpose in a whole piece of writing.\nKey: VO4 Simile Studio in action (Vocabulary, e-asTTle R4)\nSuccess criteria: I can use Simile Studio in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: A storm or a sunny day. / The first day of school.\nYear 6 prompts: A moment of fear or excitement, using a simile. / A busy place described with figurative language.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 9: Paragraph Power and Proof Pro",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Write it: a new piece with the keep-it-up keys",
+       "summary": "WALT: We are learning to plan and write a whole piece while showing the keys we already know.\nKey focus: Keep-it-up writing (keys already earned plus ID4, VO4)\nSuccess criteria: I can plan my piece before I write. · I can show at least two keys on purpose and mark them (circle, arrow, comment). · I can check my checklist against my writing.\nWriting prompt: Think of a time you learned something new from someone in your whānau or family. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Passport check (3 min) → Plan the piece (5 min) → Write with the keep-it-up keys, marking as you go (20 min) → Quick share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Key mini-lesson: OR4 Paragraph Power",
+       "summary": "WALT: We are learning to use the key “Paragraph Power”: start a new paragraph when time, place, speaker or idea changes.\nKey: OR4 Paragraph Power (Organisation, e-asTTle R5)\nSuccess criteria: My piece has at least 3 paragraphs. · I can started a new paragraph when time, place, idea or person changed. · Each paragraph has at least 3 sentences.\nWhat it is: A paragraph is a group of sentences about one main idea. Start a new paragraph when something changes: Time, Idea, Place or Person. We call this TIPP.\nPractice activity: TIPP Slash\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: TIPP Slash (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Write it with OR4 Paragraph Power",
+       "summary": "WALT: We are learning to show the key “Paragraph Power” on purpose in a whole piece of writing.\nKey: OR4 Paragraph Power in action (Organisation, e-asTTle R5)\nSuccess criteria: I can use Paragraph Power in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can keep the keys I already own in my writing.\nYear 5 prompts: A full day at camp. / My family holiday, with a new paragraph for each part.\nYear 6 prompts: A big event with at least four paragraphs. / A sports season in three phases.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (20 min) → Teacher-time group and proof check (5 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Key mini-lesson: SP6 Proof Pro",
+       "summary": "WALT: We are learning to use the key “Proof Pro”: spot and fix spelling mistakes with smart checking strategies.\nKey: SP6 Proof Pro (Spelling, e-asTTle R4)\nSuccess criteria: I can underlined at least 5 uncertain words. · I can fixed them with a strategy. · My final piece has fewer errors than my first draft.\nWhat it is: Proofreading is how you catch errors you did not see while writing. Use strategies: have-a-go, underline wobbly words, check the word wall, use a dictionary, read backwards word by word.\nPractice activity: Proofreading Pit Stop\nLength: ~30 minutes\nLesson flow: Hook and what it is (4 min) → Example ladder: Not yet, Got it, Wow (5 min) → Activity: Proofreading Pit Stop (10 min) → Try it in 3 sentences (8 min) → Exit check (3 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Write it with SP6 Proof Pro and update the passport",
+       "summary": "WALT: We are learning to show the key “Proof Pro” on purpose in a whole piece of writing.\nKey: SP6 Proof Pro in action (Spelling, e-asTTle R4)\nSuccess criteria: I can use Proof Pro in my piece and mark it (circle, arrow, comment). · I can say which key code I used and where. · I can decide if I have the 5 proofs to colour in the key.\nYear 5 prompts: Any recount, then proofread it. / A time I helped someone, then check each word.\nYear 6 prompts: A longer recount with spelling checks. / A real piece I will publish, proofread to the end.\nLength: ~30 minutes\nLesson flow: Recap the steps (3 min) → Choose a prompt (2 min) → Write and mark (18 min) → Proof it and update the passport (5 min) → Share (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 10: Test-day toolkit and passport celebration",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "Test-day toolkit: before, during, after",
+       "summary": "WALT: We are learning what to do before, during and after a timed writing test so we can show our best keys.\nSuccess criteria: I can name 3 things to do before I start writing. · I can name the checks I do while I write and when I finish. · I have chosen 2 keys to show off on purpose.\nWriting prompt: Think of a time you learned something new from someone in your whānau or family. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Read the toolkit together (8 min) → Practise the 2-minute plan on a prompt (7 min) → Choose 2 keys to show on purpose (5 min) → Write the plan and opening only (8 min) → Share (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "Practice test: write a recount (timed)",
+       "summary": "WALT: We are learning to write a whole recount in a set time, showing the keys we know.\nSuccess criteria: I can plan in 2 minutes and then write for about 20 minutes. · I show my 2 chosen keys and mark them. · I leave time to check my writing.\nWriting prompt: Think of a time you and your friends solved a problem together. Write to recount that time.\nLength: ~30 minutes\nLesson flow: Quick plan (3 min) → Write the recount, silent and timed (22 min) → Check using the “after” list (5 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "Mark it: self-check against the keys",
+       "summary": "WALT: We are learning to mark our own writing against the keys so we can see what we showed and what to try next.\nSuccess criteria: I can find at least 3 keys in my writing and circle, arrow and comment them. · I can name one key I almost showed. · I know my next START HERE key.\nLength: ~30 minutes\nLesson flow: Re-read the piece (3 min) → Circle, arrow, comment each key (12 min) → Partner check (7 min) → Choose a next key (5 min) → Share (3 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "Fix it: improve a piece using the keys",
+       "summary": "WALT: We are learning to improve a piece of writing by adding or fixing one key at a time.\nSuccess criteria: I can choose one key to add or fix in my piece. · I can rewrite part of my piece to show it better. · I can explain what I changed and why.\nLength: ~30 minutes\nLesson flow: Pick the key to improve (4 min) → Revise one paragraph (15 min) → Compare before and after with a partner (6 min) → Update the passport (5 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Passport review and celebration",
+       "summary": "WALT: We are learning to review what we have achieved in our writing passport and set a goal for next term.\nSuccess criteria: I can count my proofs and colour in any key with 5. · I can name the keys I have earned this term. · I can set a goal for my next key.\nLength: ~30 minutes\nLesson flow: Passport review (10 min) → Celebrate coloured-in keys (7 min) → Goal setting (8 min) → Share (5 min)"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Term 2 — Writing Process: Explanation & Report (How Does That Work?)",
    "weeks": [
     {
