@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teacher planner</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="data/math.js"></script>
+<script src="data/writing.js"></script>
+<script src="data/spelling.js"></script>
+<script src="data/reading.js"></script>
+<script src="data/topic.js"></script>
+<script src="data/devotions.js"></script>
+<script src="data/verses.js"></script>
+<script src="data/wonders.js"></script>
+</head><body>
+<div class="app"><aside class="side noprint" id="side"></aside><main class="main" id="main"></main></div>
+<div class="ov noprint" id="modal" hidden></div>
+<div id="printArea"></div>
+<div class="toast noprint" id="toast" role="status" hidden></div>
+<input type="file" id="fileIn" accept=".json" hidden>
+<script src="app.js"></script>
+</body></html>
