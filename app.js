@@ -86,7 +86,7 @@ const defaultTerms=()=>[
  {id:'t1-2027',name:'Term 1 2027',start:'2027-02-01',weeks:10,src:null}];
 const VALUES=['Aroha — Love: God, others, self, world','Mōhio — Know: God, His story and our place in it','Manaaki — Serve faithfully with our gifts and talents','Pānga — Impact: bringing God’s Kingdom to earth','Soli Deo Gloria'];
 let S=load();
-function blankState(){return{v:3,name:'Mr Clark',theme:'pastel',template:defaultTemplate(),terms:defaultTerms(),termId:null,days:{},off:{},events:{},weekNotes:{},dayNotes:{},relief:{},
+function blankState(){return{v:3,name:'Mr Clark',theme:'pastel',template:defaultTemplate(),terms:defaultTerms(),termId:null,days:{},off:{},events:{},cal:[],weekNotes:{},dayNotes:{},relief:{},
  todos:[{id:uid(),t:'Welcome! Add your first to-do here',tag:'Admin',due:'',done:false}],noteList:[],rep:{d:0,n:25},view:'today',sel:null}}
 function friAssembly(s){if(s.friAsm)return;s.friAsm=1;const L=s.template.Friday||[];if(!L.some(b=>b.t==='Assembly'||b.t==='Roll & Devotion')){const dv=(s.template.Monday||[]).find(b=>b.t==='Roll & Devotion');L.push({...mkBlock('Friday',L.length,dv?dv.s:'08:50',dv?dv.e:'09:20','Assembly')});s.template.Friday=L.sort((x,y)=>tm(x.s)-tm(y.s))}
  const fa=(s.template.Friday||[]).find(b=>b.t==='Assembly');
@@ -101,7 +101,7 @@ function orient27(s){friAssembly(s);if(!s.noT4){s.noT4=1;s.terms=s.terms.filter(
  ['2027-01-28','2027-01-29'].forEach(d=>{if(s.days[d])return;const keep=['Break','Morning Tea','Lunch','Pack Up','Home','Assembly'];s.days[d]={blocks:(s.template[WD[dow(d)]]||[]).map(b=>({...b,plan:null,verse:null,wonder:null,links:[],note:keep.includes(b.t)?'':(b.t==='Roll & Devotion'?'Welcome, meet the class, devotion':'Orientation: routines and class set-up')}))};if(!s.dayNotes[d])s.dayNotes[d]='Orientation and welcome: setting up the class and teaching routines. No formal lesson planning.'})}
 function load(){let s=null;try{s=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
  if(!s){s=blankState();try{migrateV1(s)}catch(e){console.warn('migrate',e)}}
- const b=blankState();Object.keys(b).forEach(k=>{if(s[k]===undefined)s[k]=b[k]});try{orient27(s);orient2(s)}catch(e){console.warn('orient',e)}return s}
+ const b=blankState();Object.keys(b).forEach(k=>{if(s[k]===undefined)s[k]=b[k]});try{orient27(s);orient2(s)}catch(e){console.warn('orient',e)}try{cal27(s)}catch(e){console.warn('cal27',e)}return s}
 let saveT=null;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));const e=$('#saved');if(e)e.textContent='Saved on this device '+new Date().toLocaleTimeString('en-NZ',{hour:'numeric',minute:'2-digit'})}catch(e){}}
 const saveSoon=()=>{clearTimeout(saveT);saveT=setTimeout(save,300)};
@@ -131,7 +131,7 @@ function migrateV1(s,raw){
 
 /* ---------- terms + days ---------- */
 const terms=()=>S.terms.slice().sort((a,b)=>a.start<b.start?-1:1);
-const termEnd=t=>addDays(t.start,7*t.weeks-3);
+const termEnd=t=>t.end||addDays(t.start,7*t.weeks-3);
 function curTerm(){let t=S.terms.find(x=>x.id===S.termId);if(t)return t;
  const L=terms();return L.find(x=>todayIso<=termEnd(x))||L[L.length-1]}
 const termOf=d=>terms().find(t=>d>=t.start&&d<=addDays(t.start,7*t.weeks-1));
@@ -157,7 +157,7 @@ function sideHTML(){const nav=(v,ic,l,x)=>`<button class="nav${V.view===v&&!x?' 
  <div class="sec-t">Plan</div>
  ${nav('today','☀','Today')}${`<button class="nav${V.view==='tomorrow'?' on':''}" data-a="go" data-v="tomorrow"><span class="ic">➜</span>Tomorrow</button>`}
  ${nav('week','▦','This Week')}${nav('month','▤','Month View')}${nav('term','◫','Term Plan')}
- ${nav('lessons','▢','Lesson Plans')}
+ ${nav('lessons','▢','Lesson Plans')}${nav('events','◈','Event Calendar')}
  <div class="sec-t">Subjects</div>
  ${SUBJECTS.map(([k,l])=>`<button class="subj${V.view==='subject'&&V.subj===k?' on':''}" data-a="subj" data-v="${k}" style="--h:var(--hl-${k})"><span>${l}</span></button>`).join('')}
  <div class="sec-t">Notes and to-dos</div>
@@ -217,7 +217,7 @@ function fmtPlan(txt){const L=String(txt).split('\n');let out='',first=true,sub=
 function parseLink(raw){let label=raw,url=raw;if(raw.includes('::')){const p=raw.split('::');label=p[0].trim();url=p.slice(1).join('::').trim()}
  return{label,href:/^[a-zA-Z][a-zA-Z\d+\-.]*:/.test(url)?url:'https://'+url}}
 const labelOf=b=>b.plan&&b.plan.label?b.plan.label:(b.t==='Writing'&&b.parts&&(b.parts.vocab||b.parts.warmup)?(b.parts.vocab||b.parts.warmup).label.replace(/^\w+day: /,''):b.verse?`Verse ${b.verse.number}: ${b.verse.reference}`:b.wonder?`Wonder ${b.wonder.number}: ${b.wonder.answer}`:'');
-function eventsOn(d){return S.events[d]||[]}
+function eventsOn(d){return(S.events[d]||[]).concat(calAll().filter(e=>e.from===d).map(e=>({id:e.id,cal:1,time:e.time,t:e.t+(e.to&&e.to>e.from?' (until '+fmtShort(e.to)+')':'')})))}
 function countdown(){
  const L=terms();let t=L.find(x=>todayIso>=x.start&&todayIso<=termEnd(x));
  if(t){const n=schoolDaysBetween(todayIso,termEnd(t));return{l:`${t.name} ends`,n,u:'school days',sub:`${Math.max(0,Math.round((P(termEnd(t))-P(todayIso))/864e5))} days to go`}}
@@ -266,7 +266,7 @@ function todayView(d){
    <div class="row noprint" style="margin-top:6px"><button class="btn sm ghost" data-a="${off?'unoff':'markoff'}" data-d="${d}">${off?'Remove “no school” mark':'Mark as no-school day'}</button></div></section>
   <section class="card"><h2>Day notes</h2><textarea data-bind="daynote" data-d="${d}" placeholder="Notes for this day…">${esc(S.dayNotes[d]||'')}</textarea></section></div>
  <div class="stack">
-  <section class="card"><h2>On the calendar</h2>${evs.length?evs.map(e=>`<div class="ev"><span class="tmx">${e.time?t12f(e.time):'All day'}</span><span>${esc(e.t)}</span><button class="ibtn x noprint" data-a="evdel" data-d="${d}" data-id="${e.id}">✕</button></div>`).join(''):'<div class="empty">Nothing on the calendar.</div>'}
+  <section class="card"><h2>On the calendar</h2>${evs.length?evs.map(e=>`<div class="ev"><span class="tmx">${e.time?t12f(e.time):'All day'}</span><span>${esc(e.t)}</span>${e.cal?`<button class="ibtn x noprint" data-a="cedit" data-id="${e.id}">✎</button>`:`<button class="ibtn x noprint" data-a="evdel" data-d="${d}" data-id="${e.id}">✕</button>`}</div>`).join(''):'<div class="empty">Nothing on the calendar.</div>'}
    <div class="row noprint" style="margin-top:8px"><input type="time" id="evT" style="width:105px"><input type="text" id="evN" placeholder="Add event…" style="flex:1;min-width:120px" data-enter="evadd" data-d="${d}"><button class="btn sm" data-a="evadd" data-d="${d}">Add</button></div></section>
   ${late.length?`<section class="card"><h2>Don’t forget</h2>${late.map(x=>`<div class="todo"><input type="checkbox" data-a="tdone" data-id="${x.id}"><span class="tt">${esc(x.t)}${x.due<d?`<span class="tg late">due ${fmtShort(x.due)}</span>`:`<span class="tg">today</span>`}</span></div>`).join('')}</section>`:''}
   <section class="card"><h2>Today’s focus</h2>${focus.length?focus.map(b=>`<div class="focus" style="--c:${col(b.t)}"><b>${esc(b.t.replace('Roll & ',''))}</b><span>${esc(labelOf(b))}</span></div>`).join(''):'<div class="empty">Add lesson plans to see your focus for the day.</div>'}</section>
@@ -424,6 +424,94 @@ function settingsView(){const L=S.template[TDAY]||[];
  <section class="card"><h2>Backup</h2><div class="row"><button class="btn sm" data-a="exp">Save backup</button><button class="btn sm" data-a="imp">Load backup</button><button class="btn sm" data-a="imp2">Import from planner2</button></div>
  <p class="small">Everything is saved in this browser only, so save a backup now and then.</p></section></div></div>`}
 
+/* ---------- EVENT CALENDAR (school events, not lessons) ---------- */
+const CATS=[['school','School event','#ffe7a8'],['library','Library','#c9f0d3'],['meeting','Meeting','#d8d2fb'],['tod','Teacher only / PLD','#ffd0e6'],['assess','Assessment / exams','#ffdcbd'],['term','Term dates','#c9e3ff'],['personal','Personal / other','#e8e8ee']];
+const catOf=k=>CATS.find(c=>c[0]===k)||CATS[6];
+const calAll=()=>S.cal||(S.cal=[]);
+const calOn=d=>calAll().filter(e=>e.from<=d&&(e.to||e.from)>=d).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+const realTerms=()=>terms().filter(t=>t.id!=='orient-2027');
+const termNm=t=>t.name.replace(/\s*\d{4}\s*$/,'');
+function termChips(d){const o=[];realTerms().forEach(t=>{if(t.start===d)o.push({id:t.id,t:termNm(t)+' starts'});if(termEnd(t)===d)o.push({id:t.id,t:termNm(t)+' ends'})});return o}
+const inHols=d=>{const L=realTerms();for(let i=0;i<L.length-1;i++)if(d>termEnd(L[i])&&d<L[i+1].start)return true;return false};
+const EV=()=>V.ev||(V.ev={tab:'month',y:P(homeIso).getFullYear(),m:P(homeIso).getMonth(),f:[]});
+const prevWd=d=>dow(d)===0?addDays(d,-3):addDays(d,-1);
+const lDate=d=>P(d).toLocaleDateString('en-NZ',{weekday:'short',day:'numeric',month:'short'});
+function dayItems(d){const o=[];if(S.off[d])o.push({k:'off',t:S.off[d],d});termChips(d).forEach(c=>o.push({k:'term',t:c.t,id:c.id}));calOn(d).forEach(e=>o.push({k:'cal',e}));return o}
+function itemHTML(it){
+ if(it.k==='off')return`<div class="cev off" data-a="coff" data-d="${it.d}" title="Day off. Click to edit.">${esc(it.t)}</div>`;
+ if(it.k==='term')return`<div class="cev auto" data-a="termset" data-id="${it.id}" title="Set in Timetable & Settings, Terms">${esc(it.t)}</div>`;
+ const e=it.e,c=catOf(e.cat);return`<div class="cev" style="background:${c[2]}" data-a="cedit" data-id="${e.id}" title="${esc(c[1]+(e.note?': '+e.note:''))}">${e.time?t12(e.time)+' ':''}${esc(e.t)}</div>`}
+function evBar(title){const E=EV(),first=iso(new Date(E.y,E.m,1));
+ return`<div class="bar"><h2>${title}</h2>${E.tab==='month'?`<button class="btn sm" data-a="cshift" data-v="-1">‹</button><button class="btn sm" data-a="cnow">Today</button><button class="btn sm" data-a="cshift" data-v="1">›</button>`:''}
+ <span class="grow"></span><span class="row noprint">${[['month','Month'],['year','Year at a glance'],['list','List']].map(([k,l])=>`<button class="btn sm${E.tab===k?' on':''}" data-a="cview" data-v="${k}">${l}</button>`).join('')}<button class="btn sm pri" data-a="cnew" data-d="${E.tab==='month'?first:homeIso}">＋ Add event</button><button class="btn sm" data-a="print">Print</button></span></div>`}
+const legend=()=>`<div class="legend">${CATS.map(c=>`<span style="background:${c[2]}">${c[1]}</span>`).join('')}<span class="lg-off">No school</span><span class="lg-auto">Term start / end</span><span class="lg-hol">School holidays</span></div>`;
+function eventsView(){const E=EV();
+ return evBar(E.tab==='month'?`${MONTHS[E.m]} ${E.y}`:E.tab==='year'?'Year at a glance':'All events')+(E.tab==='month'?evMonth(E.y,E.m):E.tab==='year'?evYear():evList())}
+function evMonth(y,m){const first=iso(new Date(y,m,1)),start=mondayOf(first),n=Math.ceil((dow(first)+new Date(y,m+1,0).getDate())/7)*7;let cells='';
+ for(let i=0;i<n;i++){const d=addDays(start,i),inM=P(d).getMonth()===m,we=isWeekend(d);
+  cells+=`<div class="cc${inM?'':' out'}${we?' we':''}${S.off[d]?' off':''}${inHols(d)?' hol':''}${d===todayIso?' today':''}" data-a="cnew" data-d="${d}"><div class="d"><b>${P(d).getDate()}</b></div>${dayItems(d).map(itemHTML).join('')}</div>`}
+ return`${legend()}<div class="mgrid">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<div class="mh">${x}</div>`).join('')}${cells}</div>
+ <p class="small noprint" style="margin-top:8px">Click a day to add an event, or click an event to change it. Blue boxes come from your term dates in Timetable &amp; Settings.</p>
+ <div class="tabs-r noprint">${MONTHS.map((x,i)=>`<button class="${i===m?'on':''}" data-a="cmonth" data-m="${i}" style="--c:hsl(${i*30},70%,88%)">${x.slice(0,3)}</button>`).join('')}</div>`}
+const rangeTxt=(a,b)=>{const A1=P(a),B1=P(b),mo=x=>MONTHS[x.getMonth()].slice(0,3);return A1.getMonth()===B1.getMonth()?`${A1.getDate()}-${B1.getDate()} ${mo(A1)}`:`${A1.getDate()} ${mo(A1)}-${B1.getDate()} ${mo(B1)}`};
+function evYear(){const L=realTerms(),orient=terms().find(t=>t.id==='orient-2027');let out='',yO=0;
+ L.forEach((t,ti)=>{const mons=[],pre=ti===0&&orient&&addDays(orient.start,7*orient.weeks)===t.start?orient.weeks:0;
+  for(let w=0;w<pre;w++)mons.push(addDays(orient.start,7*w));for(let w=0;w<t.weeks;w++)mons.push(addDays(t.start,7*w));
+  let tot=0;const cols=mons.map((m,i)=>{const days=[0,1,2,3,4].map(k=>addDays(m,k)),open=days.filter(d=>!S.off[d]);
+   const half=calAll().filter(e=>e.half&&days.includes(e.from)&&!S.off[e.from]).length,n=open.length-half*.5;tot+=n;
+   const a=i<pre?(open[0]||days[0]):days[0],b=i<pre?(open[open.length-1]||days[4]):days[4];
+   const hol=[...new Set(days.filter(d=>S.off[d]).map(d=>S.off[d]))],ev=calAll().filter(e=>e.from<=days[4]&&(e.to||e.from)>=m);
+   return{m,lab:rangeTxt(a,b),hol,mt:ev.filter(e=>e.cat==='meeting'||e.cat==='tod'),ev:ev.filter(e=>e.cat!=='meeting'&&e.cat!=='tod'),n,wk:i+1}});
+  yO+=tot;
+  const row=(lab,f)=>`<tr><th>${lab}</th>${cols.map(c=>`<td data-a="cmonth" data-d="${c.m}">${f(c)}</td>`).join('')}</tr>`;
+  const evs=l=>l.map(e=>`<div class="yev" style="background:${catOf(e.cat)[2]}">${esc(e.t)}</div>`).join('');
+  out+=`<section class="card"><h2>${esc(t.name)} <span class="sm">${tot} days open · ${tot*2} half days</span></h2><div class="yscroll"><table class="ytab"><tr><th></th>${cols.map(c=>`<th class="yh">Week ${c.wk}</th>`).join('')}</tr>
+  ${row('Date',c=>c.lab)}${row('Holidays',c=>c.hol.map(h=>`<div class="yev yoff">${esc(h)}</div>`).join(''))}${row('Meetings',c=>evs(c.mt))}${row('Events',c=>evs(c.ev))}${row('Days open',c=>`<b>${c.n}</b>`)}${row('Half days',c=>`<b>${c.n*2}</b>`)}</table></div></section>`});
+ return`<p class="small">Layout follows your year sheet (Term 1 Week 1 is the 28–29 Jan start). Click any week to jump to that month.</p>${out}
+ <section class="card"><h2>Year total <span class="sm">${yO} days open · ${yO*2} half days</span></h2><p class="small">Your sheet says the year needs 376 half days (380 including the 4 half days of teacher only time from the Ministry).</p></section>`}
+function evList(){const E=EV(),hide=new Set(E.f),yr=P(realTerms()[0]?realTerms()[0].start:homeIso).getFullYear(),y0=yr+'-01-01',y1=yr+'-12-31',R=[];
+ for(let d=y0;d<=y1;d=addDays(d,1)){
+  if(S.off[d]&&!isWeekend(d)){const l=R[R.length-1];if(l&&l.k==='off'&&l.t===S.off[d]&&l.to===prevWd(d))l.to=d;else R.push({k:'off',cat:'off',t:S.off[d],from:d,to:d})}
+  termChips(d).forEach(c=>R.push({k:'term',cat:'auto',t:c.t,from:d,to:d,id:c.id}))}
+ calAll().forEach(e=>R.push({k:'cal',cat:e.cat,t:e.t,from:e.from,to:e.to||e.from,time:e.time,note:e.note,id:e.id,half:e.half}));
+ R.sort((a,b)=>a.from<b.from?-1:a.from>b.from?1:(a.time||'').localeCompare(b.time||''));
+ let h='',mo=-1;const flt=[...CATS.map(c=>[c[0],c[1],c[2]]),['off','No school','#e9e2ef'],['auto','Term start / end','#d9ecff']];
+ R.filter(r=>!hide.has(r.cat)).forEach(r=>{const m=P(r.from).getMonth();if(m!==mo){mo=m;h+=`<div class="lmh">${MONTHS[m]}</div>`}
+  const col=r.cat==='off'?'#e9e2ef':r.cat==='auto'?'#d9ecff':catOf(r.cat)[2],dt=r.to!==r.from?lDate(r.from)+' – '+lDate(r.to):lDate(r.from);
+  const act=r.k==='off'?`data-a="coff" data-d="${r.from}" data-to="${r.to}"`:r.k==='term'?`data-a="termset" data-id="${r.id}"`:`data-a="cedit" data-id="${r.id}"`;
+  h+=`<div class="lrow" ${act}><span class="ldate">${dt}</span><span class="ldot" style="background:${col}"></span><span class="ltxt"><b>${r.time?t12(r.time)+' · ':''}${esc(r.t)}${r.half?' (half day)':''}</b>${r.note?`<small>${esc(r.note)}</small>`:''}</span></div>`});
+ return`<div class="legend noprint">${flt.map(([k,l,c])=>`<button class="lgb${hide.has(k)?' offf':''}" style="background:${c}" data-a="cfilt" data-v="${k}">${hide.has(k)?'✕ ':'✓ '}${l}</button>`).join('')}</div><section class="card">${h||'<div class="empty">Nothing to show.</div>'}</section>`}
+function calModal(id,d){const e=id?calAll().find(x=>x.id===id):null;M={cal:e?e.id:null};
+ modal(`<h3>${e?'Edit event':'Add event'}</h3><label class="fl">What’s happening?</label><input type="text" id="cT" value="${esc(e?e.t:'')}" style="width:100%" placeholder="e.g. Athletics day, Library visit, Staff meeting">
+ <div class="grid2"><div><label class="fl">Type</label><select id="cC" style="width:100%">${CATS.map(c=>`<option value="${c[0]}"${e&&e.cat===c[0]?' selected':''}>${c[1]}</option>`).join('')}<option value="off">No school (day off)</option></select></div><div><label class="fl">Time (optional)</label><input type="time" id="cTm" value="${e&&e.time||''}" style="width:100%"></div></div>
+ <div class="grid2"><div><label class="fl">Date</label><input type="date" id="cF" value="${e?e.from:d}" style="width:100%"></div><div><label class="fl">Last day (only if it runs over several days)</label><input type="date" id="cE" value="${e&&e.to&&e.to!==e.from?e.to:''}" style="width:100%"></div></div>
+ <label class="fl">Notes</label><textarea id="cN" rows="3" style="width:100%">${esc(e&&e.note||'')}</textarea>
+ <label class="row small" style="margin-top:8px;gap:6px"><input type="checkbox" id="cH"${e&&e.half?' checked':''}> Counts as a half day (takes ½ off the days open)</label>
+ <div class="row sp" style="margin-top:12px"><span>${e?`<button class="btn" data-a="cdel">Delete</button>`:''}</span><span class="row"><button class="btn" data-a="mclose">Cancel</button><button class="btn pri" data-a="csave">Save</button></span></div>`);setTimeout(()=>{const x=$('#cT');if(x)x.focus()},30)}
+function offModal(d,to){to=to||d;M={off:d,to};
+ modal(`<h3>Day off: ${d===to?lDate(d):lDate(d)+' – '+lDate(to)}</h3><label class="fl">Why is there no school?</label><input type="text" id="oT" value="${esc(S.off[d]||'')}" style="width:100%">
+ <p class="small">Lessons are skipped on these days when you build a term, and they don’t count as days open.</p>
+ <div class="row sp" style="margin-top:12px"><span><button class="btn" data-a="odel">Make it a school day</button></span><span class="row"><button class="btn" data-a="mclose">Cancel</button><button class="btn pri" data-a="osave">Save</button></span></div>`)}
+const offDays=(a,b)=>{const o=[];for(let d=a;d<=b;d=addDays(d,1))if(!isWeekend(d)&&S.off[d])o.push(d);return o};
+
+/* the 2027 year sheet: terms, days off and events (added once, then yours to change) */
+function cal27(s){if(s.cal27)return;s.cal27=1;s.cal=s.cal||[];
+ const T=[['t2-2027','Term 2 2027','2027-04-26',''],['t3-2027','Term 3 2027','2027-07-19',''],['t4-2027','Term 4 2027','2027-10-11','2027-12-15']];
+ T.forEach(([id,name,start,end])=>{if(!s.terms.some(t=>t.start===start||t.id===id)){const t={id,name,start,weeks:10,src:null};if(end)t.end=end;s.terms.push(t)}});
+ const O={'2027-01-25':'PLD, teacher only day','2027-01-26':'PLD, teacher only day','2027-02-08':'Waitangi Day (observed)','2027-03-26':'Good Friday','2027-03-29':'Easter Monday','2027-03-30':'Easter Tuesday','2027-04-26':'ANZAC Day (observed)','2027-06-07':'King’s Birthday','2027-06-25':'Matariki','2027-08-27':'Teacher only day (day to confirm)','2027-10-25':'Labour Day','2027-11-11':'Teacher only day (day to confirm)','2027-11-12':'Canterbury Show Day','2027-12-16':'School year finished','2027-12-17':'School year finished'};
+ Object.keys(O).forEach(d=>{if(!s.off[d]||s.off[d]==='Before the school year starts')s.off[d]=O[d]});
+ const C=(t,from,to,time,cat,note,half)=>s.cal.push({id:'c27-'+s.cal.length,t,from,to:to||'',time:time||'',cat,note:note||'',half:!!half});
+ C('Jolene meets with head students and new council','2027-01-27','','','meeting','Could be organised at the end of 2026.');
+ C('School starts: Mihi Whakatau and Family Picnic','2027-01-28','','','school','Years 11–13 begin as well. Periods 1, 2 and 3 in homeroom, 12:45pm mihi whakatau, 1:15pm lunch, games etc. in the afternoon. Family Picnic activities: Jolene with Student Council and Head Students.');
+ C('Normal timetables begin','2027-01-29','','','school');
+ ['2027-02-08','2027-03-01','2027-03-22','2027-05-03','2027-05-24','2027-06-14','2027-07-26','2027-08-16','2027-09-06'].forEach(m=>C('Library visit (day to confirm)',m,addDays(m,4),'','library','Library week from your year sheet. Change to the actual day.'));
+ C('Half teacher only day (day and time to confirm)','2027-06-18','','','tod','Shown as ½ TOD on your sheet. Placed on the Friday for now.',true);
+ C('NCEA exams (Years 11–13)','2027-11-09','2027-12-03','','assess','9 Nov to 3 Dec.');
+ C('Graduation Dinner (date to confirm)','2027-12-03','','','school','Years 12–13, incorporating awards, leavers etc.');
+ C('Primary Prize Giving','2027-12-14','','13:30','school','1:30 to 2:30pm.');
+ C('Secondary Prize Giving (Years 7–11)','2027-12-14','','19:00','school','7pm.');
+ C('Last day of the year: school finishes at 12pm','2027-12-15','','12:00','term','',true)}
+
 /* ---------- render ---------- */
 function render(){
  document.documentElement.dataset.theme=S.theme==='pastel'?'':S.theme;
@@ -438,6 +526,7 @@ function render(){
  else if(v==='lessons')h=lessonsView();
  else if(v==='todos')h=todosView();
  else if(v==='notes')h=notesView();
+ else if(v==='events')h=eventsView();
  else h=settingsView();
  $('#main').innerHTML=h;ckTick();
  document.title='Teacher planner';}
@@ -547,6 +636,7 @@ function doBuild(){const t=curTerm(),c=t.src,mode=document.querySelector('input[
 /* ---------- term settings ---------- */
 function termSettings(id){const t=id?S.terms.find(x=>x.id===id):curTerm();M={tid:t.id};
  modal(`<h3>Term dates</h3><label class="fl">Name</label><input type="text" id="tN" value="${esc(t.name)}" style="width:100%"><div class="grid2"><div><label class="fl">First Monday</label><input type="date" id="tS" value="${t.start}" style="width:100%"></div><div><label class="fl">Weeks</label><input type="number" id="tW" min="1" max="14" value="${t.weeks}" style="width:100%"></div></div>
+ <label class="fl">Last day of term (leave blank for the Friday of the last week)</label><input type="date" id="tE" value="${t.end||''}" style="width:100%">
  <p class="small">Start on a Monday. If your term starts mid-week (e.g. Waitangi Day), pick that week’s Monday and mark the missing days as no-school.</p>
  <div class="row sp" style="margin-top:12px"><span>${S.terms.length>1?`<button class="btn" data-a="termdel">Delete term</button>`:''}</span><span class="row"><button class="btn" data-a="mclose">Cancel</button><button class="btn pri" data-a="termsave">Save</button></span></div>`)}
 function termNew(){const L=terms(),last=L[L.length-1],start=mondayOf(addDays(termEnd(last),63)),t={id:uid(),name:'New term',start,weeks:10,src:null};S.terms.push(t);S.termId=t.id;save();termSettings(t.id)}
@@ -627,9 +717,22 @@ const A={
  build:builderOpen,dobuild:doBuild,mclose:closeModal,msave:editorSave,
  mdel:()=>{if(!confirm('Delete this lesson from this day?'))return;const day=ensureDay(M.d);day.blocks=day.blocks.filter(x=>x.id!==M.id);closeModal();save();render()},
  termset:e=>termSettings(e.dataset.id),termnew:termNew,
- termsave:()=>{const t=S.terms.find(x=>x.id===M.tid),s=$('#tS').value;if(!s)return toast('Pick a start date.');t.name=$('#tN').value.trim()||t.name;t.start=mondayOf(s);t.weeks=Math.max(1,Math.min(14,+$('#tW').value||10));closeModal();save();render()},
+ termsave:()=>{const t=S.terms.find(x=>x.id===M.tid),s=$('#tS').value;if(!s)return toast('Pick a start date.');t.name=$('#tN').value.trim()||t.name;t.start=mondayOf(s);t.weeks=Math.max(1,Math.min(14,+$('#tW').value||10));{const e=$('#tE').value;if(e)t.end=e;else delete t.end}closeModal();save();render()},
  termdel:()=>{if(!confirm('Delete this term? Planned lessons stay saved by date.'))return;S.terms=S.terms.filter(x=>x.id!==M.tid);if(S.termId===M.tid)S.termId=null;closeModal();save();render()},
  relief:reliefOpen,reliefprint:reliefPrint,
+ cview:e=>{EV().tab=e.dataset.v;render()},cshift:e=>{const E=EV();E.m+=+e.dataset.v;if(E.m<0){E.m=11;E.y--}if(E.m>11){E.m=0;E.y++}render()},cnow:()=>{const E=EV(),d=P(homeIso);E.y=d.getFullYear();E.m=d.getMonth();render()},
+ cmonth:e=>{const E=EV(),d=e.dataset.d?P(e.dataset.d):null;if(d){E.y=d.getFullYear();E.m=d.getMonth()}else E.m=+e.dataset.m;E.tab='month';render();scrollTo(0,0)},
+ cnew:e=>calModal(null,e.dataset.d),cedit:e=>calModal(e.dataset.id),coff:e=>offModal(e.dataset.d,e.dataset.to),
+ cfilt:e=>{const E=EV(),k=e.dataset.v,i=E.f.indexOf(k);if(i>=0)E.f.splice(i,1);else E.f.push(k);render()},
+ csave:()=>{const t=$('#cT').value.trim(),f=$('#cF').value,e2=$('#cE').value,c=$('#cC').value;if(!t)return $('#cT').focus();if(!f)return toast('Pick a date.');
+  const to=e2&&e2>f?e2:'',old=M&&M.cal;
+  if(c==='off'){for(let d=f;d<=(to||f);d=addDays(d,1))if(!isWeekend(d))S.off[d]=t;if(old)S.cal=calAll().filter(x=>x.id!==old)}
+  else{const o={id:old||uid(),t,cat:c,from:f,to,time:$('#cTm').value||'',note:$('#cN').value.trim(),half:$('#cH').checked},i=calAll().findIndex(x=>x.id===o.id);if(i>=0)S.cal[i]=o;else S.cal.push(o)}
+  closeModal();save();render()},
+ cdel:()=>{if(!confirm('Delete this event?'))return;S.cal=calAll().filter(x=>x.id!==M.cal);closeModal();save();render()},
+ osave:()=>{const t=$('#oT').value.trim()||'No school';offDays(M.off,M.to).forEach(d=>S.off[d]=t);closeModal();save();render()},
+ odel:()=>{offDays(M.off,M.to).forEach(d=>delete S.off[d]);closeModal();save();render()},
+
  ckm:e=>{CK.mode=e.dataset.v;CK.cd.done=false;render()},ckgo:ckGo,ckreset:()=>{if(CK.mode==='cd'){const v=Math.max(1,Math.min(600,+($('#cdMin')?.value)||CK.cd.min));CK.cd={min:v,left:v*6e4,run:false,end:0,done:false}}else CK.sw={ms:0,run:false,start:0};render()},
  exp:()=>download('teacher-planner3-backup.json',JSON.stringify(S)),
  imp:()=>$('#fileIn').click(),
@@ -661,7 +764,7 @@ document.addEventListener('input',e=>{const t=e.target,b=t.dataset&&t.dataset.bi
  else if(b==='tt'){const x=S.template[TDAY][+t.dataset.i];if(x)x[t.dataset.f]=t.value}
  saveSoon()});
 $('#fileIn').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);
- if(d&&d.v===3){S=d;const b=blankState();Object.keys(b).forEach(k=>{if(S[k]===undefined)S[k]=b[k]})}
+ if(d&&d.v===3){S=d;const b=blankState();Object.keys(b).forEach(k=>{if(S[k]===undefined)S[k]=b[k]});try{cal27(S)}catch(x){}}
  else if(Array.isArray(d)||d.week){migrateV1(S,JSON.stringify(Array.isArray(d)?{week:d}:d))}else throw 0;
  save();render();toast('Backup loaded.')}catch(x){toast('That isn’t a planner backup file.')}};r.readAsText(f);e.target.value=''});
 window.addEventListener('beforeprint',()=>{if(!document.body.classList.contains('printing-relief'))$('#printArea').innerHTML=''});
