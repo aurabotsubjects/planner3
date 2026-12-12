@@ -44,7 +44,16 @@ const SRC={
  devotion:{data:D(()=>DEVOTIONS_LESSON_DATA,{}),lv:[{k:'terms',val:nm,txt:nm},{k:'weeks',val:nm,txt:nm},{k:'days',val:dayVal,txt:dayTxt}],lbl:dayTxt,names:['Term','Week','Day']},
  topic:{data:D(()=>TOPIC_LESSON_DATA,{}),lv:[{k:'areas',val:nm,txt:nm},{k:'units',val:nm,txt:nm},{k:'weeks',val:nm,txt:nm},{k:'days',val:dayVal,txt:dayTxt}],lbl:dayTxt,names:['Area','Unit','Week','Day']}
 };
-const PRE={math:1,writing:1,reading:1,spelling:1,devotion:1,topic:2}; // levels chosen before "week"
+const wsub=re=>()=>{try{return{terms:WRITING_LESSON_DATA.terms.filter(u=>re.test(u.name))}}catch(e){return{terms:[]}}};
+SRC.writing.data=wsub(/Writing Process/);
+SRC.vocab={...SRC.writing,data:wsub(/Vocabulary Focus/),names:['Term / unit','Week','Day']};
+SRC.warmup={...SRC.writing,data:wsub(/^Term \d$/),names:['Term','Week','Day']};
+const WSK={vocab:'writing',warmup:'writing'},baseSk=sk=>WSK[sk]||sk;
+const WPARTS=[['vocab','Vocab','vocab'],['warmup','Warm-up','warmup'],['focus','Focus','writing']];
+function partsOf(b){if(!b)return[];if(b.t!=='Writing')return b.plan?[{k:'plan',l:'',p:b.plan}]:[];const o=[],pr=b.parts||{};
+ if(pr.vocab)o.push({k:'vocab',l:'Vocab',p:pr.vocab});if(pr.warmup)o.push({k:'warmup',l:'Warm-up',p:pr.warmup});if(b.plan)o.push({k:'focus',l:'Focus',p:b.plan});return o}
+const partTxt=(x,max)=>x.k==='warmup'?String(x.p.label||'').replace(/^\w+day: /,''):shortSum(x.p.summary,max);
+const PRE={math:1,writing:1,vocab:1,warmup:1,reading:1,spelling:1,devotion:1,topic:2}; // levels chosen before "week"
 const verses=()=>{try{return MEMORY_VERSE_DATA.verses||[]}catch(e){return[]}};
 const wonders=()=>{try{return WEEKLY_WONDER_DATA.wonders||[]}catch(e){return[]}};
 function resolve(s,sel){const lists=[],items=[];let list=s.data()[s.lv[0].k]||[];
@@ -160,13 +169,25 @@ function sideHTML(){const nav=(v,ic,l,x)=>`<button class="nav${V.view===v&&!x?' 
 
 /* ---------- shared bits ---------- */
 function summaryHTML(b){const p=[];
- if(b.plan&&b.plan.summary)p.push(`<div class="pl-short">${esc(shortSum(b.plan.summary))}</div>`);
+ partsOf(b).forEach(x=>{if(x.p&&(x.p.summary||x.p.label)){const ml=medLines(x.p);p.push(`<div class="pl-short">${x.l?`<span class="pl-part">${x.l}</span> `:''}${ml?ml.map(esc).join('<br>'):esc(partTxt(x,170))}</div>`)}});
  if(b.verse)p.push(`<span class="lt">Memory verse:</span> ${esc(b.verse.reference)} — ${esc(b.verse.text)}`);
  if(b.wonder)p.push(`<span class="lt">Weekly Wonder:</span> ${esc(b.wonder.question)}<br><span class="lt">Answer:</span> ${esc(b.wonder.answer)}<br>${(b.wonder.facts||[]).map((f,i)=>`${i+1}. ${esc(f)}`).join('<br>')}`);
  if(b.note&&b.note.trim())p.push(`<span class="lt">Notes:</span> ${esc(b.note)}`);
  if(b.links&&b.links.length)p.push(`<span class="lt">Links:</span> `+b.links.map(x=>{const q=parseLink(x);return`<a href="${esc(q.href)}" target="_blank" rel="noopener">${esc(q.label)}</a>`}).join(' · '));
  return p.length?p.join('<br><br>'):null}
 
+
+
+/* a little more detail for Maths and Devotion (Today, relief plan and OneNote paste) */
+function medLines(p){if(!p||!p.summary||(p.sk!=='math'&&p.sk!=='devotion'))return null;
+ const L=String(p.summary).split('\n').map(x=>x.trim()).filter(Boolean),get=re=>{const l=L.find(x=>re.test(x));return l?l.replace(/^[^:]+:\s*/,'').replace(/\s+/g,' ').trim():''};
+ const cut=(s,n)=>s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s,first=s=>((s.match(/^.+?[.?!](?=\s|$)/)||[s])[0]).trim(),cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ const out=[];
+ if(p.sk==='math'){const obj=get(/^Objective:/),ap=get(/^Approach:/).replace(/^(To begin this lesson|To start this lesson|To begin|To start|Begin this lesson)[, ]*(by )?/i,''),lang=get(/^Language:/);
+  if(obj)out.push(obj);if(ap)out.push('Start: '+cut(cap(first(ap)),170));if(lang)out.push('Key words: '+cut(lang,80));}
+ else{const li=get(/^Learning intentions?:/),big=get(/^Big idea:/),pas=get(/^Passage:/).split(' · ')[0];
+  if(li)out.push(cut(li,230));if(big)out.push('Big idea: '+cut(big,150));if(pas)out.push('Passage: '+pas);}
+ return out.length?out:null}
 
 /* short one-line summary for the weekly planner (full plans live on the Lesson Plans page) */
 function shortSum(txt,max){max=max||170;const L=String(txt||'').split('\n').map(x=>x.trim()).filter(Boolean);
@@ -195,7 +216,7 @@ function fmtPlan(txt){const L=String(txt).split('\n');let out='',first=true,sub=
  close();return`<div class="pl">${out}</div>`}
 function parseLink(raw){let label=raw,url=raw;if(raw.includes('::')){const p=raw.split('::');label=p[0].trim();url=p.slice(1).join('::').trim()}
  return{label,href:/^[a-zA-Z][a-zA-Z\d+\-.]*:/.test(url)?url:'https://'+url}}
-const labelOf=b=>b.plan&&b.plan.label?b.plan.label:(b.verse?`Verse ${b.verse.number}: ${b.verse.reference}`:b.wonder?`Wonder ${b.wonder.number}: ${b.wonder.answer}`:'');
+const labelOf=b=>b.plan&&b.plan.label?b.plan.label:(b.t==='Writing'&&b.parts&&(b.parts.vocab||b.parts.warmup)?(b.parts.vocab||b.parts.warmup).label.replace(/^\w+day: /,''):b.verse?`Verse ${b.verse.number}: ${b.verse.reference}`:b.wonder?`Wonder ${b.wonder.number}: ${b.wonder.answer}`:'');
 function eventsOn(d){return S.events[d]||[]}
 function countdown(){
  const L=terms();let t=L.find(x=>todayIso>=x.start&&todayIso<=termEnd(x));
@@ -227,7 +248,7 @@ function lessonRow(d,b,i){const brk=NOBODY.includes(b.t),sm=summaryHTML(b),lab=l
  const nowMin=new Date().getHours()*60+new Date().getMinutes(),isNow=d===todayIso&&nowMin>=tm(b.s)&&nowMin<tm(b.e);
  return`<div class="slot"><div class="tm">${t12(b.s)}</div><div class="les${brk?' brk':''}${isNow?' now':''}" style="--c:${col(b.t)}" ${brk?'':`data-a="open" data-d="${d}" data-id="${b.id}"`}>
  <div class="h"><b>${esc(b.t)}</b><span class="lab">${esc(lab)}</span>${brk?'':`<span class="arr">${open?'▲':'▼'}</span>`}</div>
- ${open?`<div class="sum">${sm||'<span class="muted">No lesson plan added yet.</span>'}</div><div class="acts noprint">${b.plan&&b.plan.sk?`<button class="btn sm pri" data-a="fullplan" data-d="${d}" data-id="${b.id}">Full lesson plan ›</button>`:''}<button class="btn sm" data-a="edit" data-d="${d}" data-id="${b.id}">✎ Edit / add plan</button></div>`:''}</div></div>`}
+ ${open?`<div class="sum">${sm||'<span class="muted">No lesson plan added yet.</span>'}</div><div class="acts noprint">${partsOf(b).filter(x=>x.p&&x.p.sk).map(x=>`<button class="btn sm pri" data-a="fullplan" data-d="${d}" data-id="${b.id}" data-part="${x.k}">Full ${x.l?x.l.toLowerCase()+' ':''}lesson plan ›</button>`).join('')}<button class="btn sm" data-a="edit" data-d="${d}" data-id="${b.id}">✎ Edit / add plan</button></div>`:''}</div></div>`}
 function todayView(d){
  const off=S.off[d],bl=sortBlocks(blocksFor(d).slice()),t=termOf(d),isT=d===todayIso,cd=countdown();
  const evs=eventsOn(d),late=S.todos.filter(x=>!x.done&&x.due&&x.due<=d),
@@ -266,7 +287,7 @@ function weekView(m){
   return`<div class="wcol${d===todayIso?' today':''}${off?' off':''}"><div class="dh" data-a="goday" data-d="${d}"><b>${WD[i]}</b><span>${fmtShort(d)}</span></div>
   ${off?`<div class="evtag">${esc(off)}</div>`:''}${ev.map(e=>`<div class="evtag">${e.time?t12(e.time)+' ':''}${esc(e.t)}</div>`).join('')}
   ${off?'':bl.filter(b=>!['Pack Up','Home'].includes(b.t)).map(b=>{const brk=NOBODY.includes(b.t),lab=labelOf(b);
-   return`<div class="wb${brk?' brk':''}" style="--c:${col(b.t)}" ${brk?'':`data-a="edit" data-d="${d}" data-id="${b.id}"`}><div class="t">${esc(b.t)}<span>${t12(b.s)}</span></div>${lab?`<div class="l">${esc(lab)}</div>`:''}${!brk&&b.plan&&b.plan.summary?`<div class="s">${esc(shortSum(b.plan.summary,120))}</div>`:''}${b.note?`<div class="nt">${esc(b.note)}</div>`:''}</div>`}).join('')}
+   return`<div class="wb${brk?' brk':''}" style="--c:${col(b.t)}" ${brk?'':`data-a="edit" data-d="${d}" data-id="${b.id}"`}><div class="t">${esc(b.t)}<span>${t12(b.s)}</span></div>${lab?`<div class="l">${esc(lab)}</div>`:''}${brk?'':partsOf(b).map(x=>x.p&&x.p.summary?`<div class="s">${x.l?`<b>${x.l}:</b> `:''}${esc(partTxt(x,x.l?85:120))}</div>`:'').join('')}${b.note?`<div class="nt">${esc(b.note)}</div>`:''}</div>`}).join('')}
   <button class="btn sm ghost noprint" data-a="add" data-d="${d}">＋ lesson</button></div>`}).join('')}</div>`}
 
 /* ---------- MONTH ---------- */
@@ -304,7 +325,7 @@ function subjectView(k){
   sortBlocks(blocksFor(d).slice()).forEach(b=>{if(keyOf(b.t)!==k&&!(k==='spelling'&&keyOf(b.t)==='spelling'))return;if(!labelOf(b)&&!b.note&&!b.verse&&!b.wonder)return;L.push({d,b})})}
  const name=(SUBJECTS.find(s=>s[0]===k)||[])[1];
  return`<div class="bar"><h2><span style="background:var(--hl-${k});padding:0 6px;border-radius:6px">${name}</span></h2><select data-ch="termsel">${terms().map(x=>`<option value="${x.id}"${x.id===t.id?' selected':''}>${esc(x.name)}</option>`).join('')}</select><span class="small">${L.length} planned lessons in ${esc(t.name)}</span></div>
- <div class="card">${L.length?L.map(({d,b})=>`<div class="srow"><div class="dd">${WDS[dow(d)]} ${fmtShort(d)}<small>Week ${weekNo(t,d)}</small></div><div class="tx"><b>${esc(labelOf(b)||b.t)}</b>${esc(shortSum((b.plan&&b.plan.summary)||''))}${b.note?`<div><i>${esc(b.note)}</i></div>`:''}<button class="btn sm ghost noprint" data-a="edit" data-d="${d}" data-id="${b.id}">✎ Edit</button></div></div>`).join(''):`<p class="empty">No ${name} lessons planned in this term yet. Use <b>Term Plan → Build this term</b> to fill them in.</p>`}</div>`}
+ <div class="card">${L.length?L.map(({d,b})=>`<div class="srow"><div class="dd">${WDS[dow(d)]} ${fmtShort(d)}<small>Week ${weekNo(t,d)}</small></div><div class="tx"><b>${esc(labelOf(b)||b.t)}</b>${partsOf(b).map(x=>`<div>${x.l?`<span class="pl-part">${x.l}</span> `:''}${esc(partTxt(x,170))}</div>`).join('')}${b.note?`<div><i>${esc(b.note)}</i></div>`:''}<button class="btn sm ghost noprint" data-a="edit" data-d="${d}" data-id="${b.id}">✎ Edit</button></div></div>`).join(''):`<p class="empty">No ${name} lessons planned in this term yet. Use <b>Term Plan → Build this term</b> to fill them in.</p>`}</div>`}
 
 
 
@@ -314,7 +335,7 @@ const _fullLoaded={};
 function loadFull(name,cb){if(!name||(window.FULL&&_fullLoaded[name]===2)){cb&&cb();return}
  if(_fullLoaded[name]===1){const t=setInterval(()=>{if(_fullLoaded[name]===2){clearInterval(t);cb&&cb()}},120);return}
  _fullLoaded[name]=1;const s=document.createElement('script');s.src='data/full/full-'+name+'.js';s.onload=()=>{_fullLoaded[name]=2;cb&&cb()};s.onerror=()=>{_fullLoaded[name]=2;cb&&cb()};document.head.appendChild(s)}
-function openFull(b){const p=b.plan,sk=p.sk,s=SRC[sk];if(!s)return;const sel=p.sel||[];const days=resolve(s,sel.slice(0,-1)).lists;
+function openFull(b,part){const p=part==='vocab'||part==='warmup'?(b.parts||{})[part]:b.plan;if(!p)return;const sk=p.sk,s=SRC[sk];if(!s)return;const sel=p.sel||[];const days=resolve(s,sel.slice(0,-1)).lists;
  const L=(resolve(s,sel).lists[s.lv.length-1])||[];const di=Math.max(0,L.findIndex(o=>String(s.lv[s.lv.length-1].val(o))===String(sel[sel.length-1])));
  V.lp={sk,sel:sel.slice(0,-1),day:di};setView('lessons')}
 function fullHTML(key){let h=(window.FULL||{})[key];if(h&&h[0]==='=')h=window.FULL[h.slice(1)];if(!h)return null;return h[0]==='<'?h:mdHTML(h)}
@@ -357,7 +378,7 @@ function homeworkLessons(){const vs=verses().map(v=>verseObj(v)),ws=wonders().ma
  return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div><div class="lp-tabs">${SUBJECTS.map(([k,l])=>`<button class="chip${k==='homework'?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
  <div class="lp-grid"><section class="card lp-side"><label class="fl">Homework type</label><select data-ch="hwtype" style="width:100%"><option value="verse"${V.lp.hw!=='wonder'?' selected':''}>Memory verses</option><option value="wonder"${V.lp.hw==='wonder'?' selected':''}>Weekly Wonder</option></select><div class="lp-list">${all.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}">${esc(o.l)}</button>`).join('')}</div></section><section>${body}</section></div>`}
 
-function planBody(sk,r,n,cur,s){const kv=[...r.items.slice(0,n-1).map((o,i)=>s.lv[i].val(o)),s.lv[n-1].val(cur)],key=sk+'|'+kv.join('|'),ff=fullFile(sk,kv);
+function planBody(sk,r,n,cur,s){const kv=[...r.items.slice(0,n-1).map((o,i)=>s.lv[i].val(o)),s.lv[n-1].val(cur)],key=baseSk(sk)+'|'+kv.join('|'),ff=fullFile(baseSk(sk),kv);
  if(ff&&!(window.FULL&&_fullLoaded[ff]===2)){loadFull(ff,()=>{if(V.view==='lessons')render()});return'<div class="lt-doc"><p class="empty">Loading the full lesson plan…</p></div>'}
  const h=fullHTML(key);if(h)return`<div class="lt-doc">${h}</div>`;
  return`<div class="lt-doc">${fmtPlan(cur.summary||'')}<p class="lt-small" style="margin-top:10px">This lesson has a summary only — add detail with Edit on the day.</p></div>`}
@@ -366,12 +387,12 @@ function lessonsView(){
  const subs=SUBJECTS;
  const pick=r.lists.slice(0,n-1).map((L,i)=>`<label class="fl">${esc(s.names[i])}</label><select data-ch="lpsel" data-l="${i}" style="width:100%">${L.map(o=>`<option value="${esc(s.lv[i].val(o))}"${o===r.items[i]?' selected':''}>${esc(s.lv[i].txt(o))}</option>`).join('')}</select>`).join('');
  const days=r.lists[n-1]||[],di=Math.min(V.lp.day||0,Math.max(0,days.length-1)),cur=days[di];
- const lab=o=>s.lbl(o),hl=`var(--c-${sk})`;
+ const lab=o=>s.lbl(o),hl=`var(--c-${baseSk(sk)})`;
  const list=days.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}"><b>${esc(sk==='math'||sk==='topic'&&false?'':'')}</b>${esc(lab(o))}</button>`).join('');
- const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">${esc((SUBJECTS.find(x=>x[0]===sk)||[])[1])}</span><span class="lp-path">${r.items.slice(0,n-1).map(o=>esc(o&&(o.name||o.label)||'')).join(' › ')}</span></div><h2 class="lp-h">${esc(lab(cur))}</h2><div class="lp-brief"><span class="pl-lab">Weekly planner summary</span> ${esc(shortSum(cur.summary||''))}</div>${planBody(sk,r,n,cur,s)}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No lessons here yet.</p>';
+ const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">${esc((SUBJECTS.find(x=>x[0]===baseSk(sk))||[])[1])}</span><span class="lp-path">${r.items.slice(0,n-1).map(o=>esc(o&&(o.name||o.label)||'')).join(' › ')}</span></div><h2 class="lp-h">${esc(lab(cur))}</h2><div class="lp-brief"><span class="pl-lab">Weekly planner summary</span> ${esc(shortSum(cur.summary||''))}</div>${planBody(sk,r,n,cur,s)}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No lessons here yet.</p>';
  return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div>
- <div class="lp-tabs">${subs.map(([k,l])=>`<button class="chip${k===sk?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
- <div class="lp-grid"><section class="card lp-side">${pick}<div class="lp-list">${list}</div></section><section>${body}</section></div>`}
+ <div class="lp-tabs">${subs.map(([k,l])=>`<button class="chip${k===baseSk(sk)?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="lp-grid"><section class="card lp-side">${baseSk(sk)==='writing'?`<label class="fl">Writing part</label><select data-ch="wpart" style="width:100%">${[['vocab','Vocabulary'],['warmup','Warm-up'],['writing','Focus (writing process)']].map(([v,l])=>`<option value="${v}"${v===sk?' selected':''}>${l}</option>`).join('')}</select>`:''}${pick}<div class="lp-list">${list}</div></section><section>${body}</section></div>`}
 
 /* ---------- TODOS / NOTES ---------- */
 function todosView(){const open=S.todos.filter(x=>!x.done),done=S.todos.filter(x=>x.done);
@@ -435,7 +456,10 @@ function editorOpen(d,id){const day=ensureDay(d),b=id?day.blocks.find(x=>x.id===
  <div class="row sp" style="margin-top:14px"><span>${b?`<button class="btn" data-a="mdel">Delete lesson</button>`:''}${b&&b.t!=='Homework'?'':''}</span><span class="row"><button class="btn" data-a="mclose">Cancel</button><button class="btn pri" data-a="msave">Save lesson</button></span></div>`);
  planPane(topic,b)}
 function planPane(topic,b){const sk=SKEY[topic],same=b&&b.t===topic;let h='';
- if(sk){const hasPlan=same&&b.plan&&b.plan.sk===sk&&b.plan.sel&&b.plan.sel.length,sel=hasPlan?b.plan.sel:[],r=resolve(SRC[sk],sel);
+ if(topic==='Writing'){h=WPARTS.map(([k,l,psk])=>{const cp=same&&b?(k==='focus'?b.plan:(b.parts||{})[k]):null,hasP=cp&&cp.sk===psk&&cp.sel&&cp.sel.length,sel=hasP?cp.sel:[],r=resolve(SRC[psk],sel),px='mp-'+k;
+   const cur=cp?`<div class="prev" style="margin-bottom:8px"><b>Current:</b> ${esc(cp.label)}</div><label style="font-size:13px"><input type="checkbox" id="mKeep-${k}" checked> Keep current (untick to choose a different one)</label>`:`<label style="font-size:13px"><input type="checkbox" id="mUse-${k}"> Add a ${l.toLowerCase()} lesson</label>`;
+   return`<div class="src" style="display:block"><b>${l}</b>${cur}<div id="mPick-${k}" ${cur&&cp?'hidden':'hidden'}>${selectsHTML(px,psk,sel)}<label class="fl">Preview</label><div class="prev" id="${px}-prev">${esc(r.entry?r.entry.summary:'')}</div></div></div>`}).join('')}
+ else if(sk){const hasPlan=same&&b.plan&&b.plan.sk===sk&&b.plan.sel&&b.plan.sel.length,sel=hasPlan?b.plan.sel:[],r=resolve(SRC[sk],sel);
   const cur=same&&b.plan?`<div class="prev" style="margin-bottom:8px"><b>Current plan:</b> ${esc(b.plan.label)}</div><label style="font-size:13px"><input type="checkbox" id="mKeep" checked> Keep current lesson plan (untick to choose a different one)</label>`:'';
   h=`<label class="fl">Lesson plan</label>${cur}<div id="mPick" ${cur?'hidden':''}>${selectsHTML('mp',sk,sel)}<label class="fl">Preview</label><div class="prev" id="mp-prev">${esc(r.entry?r.entry.summary:'')}</div></div>`}
  else if(topic==='Homework'){const v=verses().find(x=>x.number===(same&&b.verse?b.verse.number:0))||verses()[0],w=wonders().find(x=>x.number===(same&&b.wonder?b.wonder.number:0))||wonders()[0];
@@ -448,9 +472,10 @@ function editorSave(){const s=$('#mS').value,e=$('#mE').value,topic=$('#mT').val
  if(tm(e)<=tm(s))return toast('End time must be after the start time.');
  const day=ensureDay(M.d);let b=M.id?day.blocks.find(x=>x.id===M.id):null;const sameTopic=b&&b.t===topic;
  if(!b){b={id:uid(),s,e,t:topic,plan:null,verse:null,wonder:null,note:'',links:[]};day.blocks.push(b)}
- b.s=s;b.e=e;if(!sameTopic){b.plan=null;b.verse=null;b.wonder=null}b.t=topic;
+ b.s=s;b.e=e;if(!sameTopic){b.plan=null;b.parts=null;b.verse=null;b.wonder=null}b.t=topic;
  const sk=SKEY[topic];
- if(sk){const keep=$('#mKeep');if(!(keep&&keep.checked&&b.plan)){const p=readPick('mp',sk);if(p)b.plan=planFrom(sk,p)}}
+ if(topic==='Writing'){b.parts=b.parts||{};WPARTS.forEach(([k,l,psk])=>{const cur=k==='focus'?b.plan:b.parts[k],keep=$('#mKeep-'+k),use=$('#mUse-'+k);const want=cur?!(keep&&keep.checked):!!(use&&use.checked);if(!want)return;const p=readPick('mp-'+k,psk);if(p){const pl=planFrom(psk,p);if(k==='focus')b.plan=pl;else b.parts[k]=pl}})}
+ else if(sk){const keep=$('#mKeep');if(!(keep&&keep.checked&&b.plan)){const p=readPick('mp',sk);if(p)b.plan=planFrom(sk,p)}}
  if(topic==='Homework'){b.verse=verseObj(verses().find(x=>x.number===+$('#mV').value));b.wonder=wonderObj(wonders().find(x=>x.number===+$('#mW').value))}
  b.note=$('#mNote').value;b.links=$('#mLinks').value.split('\n').map(x=>x.trim()).filter(Boolean);
  sortBlocks(day.blocks);closeModal();save();render()}
@@ -461,22 +486,23 @@ const closeModal=()=>{$('#modal').hidden=true;$('#modal').innerHTML='';M=null};
 function defaultSrc(t){const n=+((t.name.match(/Term\s*(\d)/i)||[])[1]||1),yr=P(t.start).getFullYear(),y27=yr>=2027;
  const find=(arr,fn)=>(arr||[]).find(fn)||(arr||[])[0];
  const W=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('Writing Process')),
+  VC=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n+' — Vocabulary Focus')),WU=WRITING_LESSON_DATA.terms.find(x=>x.name==='Term '+n)||WRITING_LESSON_DATA.terms[0],
   SP=find(SPELLING_LESSON_DATA.terms,x=>x.name.startsWith('Year 5 charts — Term '+n)),
   DV=find(DEVOTIONS_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('2027')),
   RD=y27&&n===1?(READING_LESSON_DATA.topics.find(x=>/^Boy/.test(x.name))||READING_LESSON_DATA.topics[0]):READING_LESSON_DATA.topics[0],
   areas=TOPIC_LESSON_DATA.areas,A27=areas.find(a=>a.name==='2027 Topics'),AA=areas.find(a=>a.name==='All'),REO=areas.find(a=>/Reo/.test(a.name)),PEA=areas.find(a=>a.name==='PE');
  const T1=A27?{a:A27,u:A27.units[Math.min(n-1,A27.units.length-1)]}:{a:areas[0],u:areas[0].units[0]};
  const T2u=REO&&(REO.units.find(u=>y27?u.name.includes('2027 — Term '+n):u.name.includes('Term '+n))||REO.units[0]);
- return{math:{sel:[MATH_LESSON_DATA.topics[0].name],start:1},writing:{sel:[W&&W.name],start:1},reading:{sel:[RD&&RD.name],start:1},spelling:{sel:[SP&&SP.name],start:1},devotion:{sel:[DV&&DV.name],start:1},
+ return{math:{sel:[MATH_LESSON_DATA.topics[0].name],start:1},writing:{sel:[W&&W.name],start:1},vocab:{sel:[VC&&VC.name],start:1},warmup:{sel:[WU&&WU.name],start:1},reading:{sel:[RD&&RD.name],start:1},spelling:{sel:[SP&&SP.name],start:1},devotion:{sel:[DV&&DV.name],start:1},
   topic1:{sel:[T1.a&&T1.a.name,T1.u&&T1.u.name],start:1},topic2:{sel:[REO&&REO.name,T2u&&T2u.name],start:1},pe:{sel:[PEA&&PEA.units.length?PEA.units[(n-1)%PEA.units.length].name:''],start:1},verse:{start:1},wonder:{start:1}}}
 function srcValid(c){try{return c.devotion.sel[0]&&SRC.devotion.data().terms.some(x=>x.name===c.devotion.sel[0])&&MATH_LESSON_DATA.topics.some(x=>x.name===c.math.sel[0])&&c.spelling&&SPELLING_LESSON_DATA.terms.some(x=>x.name===c.spelling.sel[0])}catch(e){return false}}
-function builderOpen(){const t=curTerm();if(!t.src||!srcValid(t.src))t.src=defaultSrc(t);const c=t.src;if(!c.pe)c.pe=defaultSrc(t).pe;
+function builderOpen(){const t=curTerm();if(!t.src||!srcValid(t.src))t.src=defaultSrc(t);const c=t.src;if(!c.pe)c.pe=defaultSrc(t).pe;if(!c.vocab||!c.warmup){const dd=defaultSrc(t);c.vocab=dd.vocab;c.warmup=dd.warmup}
  const peUnits=((TOPIC_LESSON_DATA.areas.find(a=>a.name==='PE')||{}).units||[]).map(u=>u.name);
  const row=(label,sk,key,pre)=>`<div class="src"><b>${label}</b><div>${selectsHTML('b-'+key,sk,c[key].sel,pre)}<div class="row small" style="margin-top:4px">Start at week <input type="number" min="1" max="60" value="${c[key].start}" id="b-${key}-w" style="width:62px"> of the lesson data</div></div></div>`;
  modal(`<h3>Build ${esc(t.name)}</h3><p class="small">Pick which lesson plans feed each subject. Week 1 of the term takes the lesson data’s starting week, week 2 takes the next, and so on, matched to the right weekday. Your own notes, links, and lesson times are kept.</p>
  ${row('Devotion<br><span class="small">Roll & Devotion</span>','devotion','devotion',1)}
  <div class="src"><b>Maths</b><div>${selectsHTML('b-math','math',[c.math.sel[0],''],1)}<div class="row small" style="margin-top:4px">Start at chapter <input type="number" min="1" max="30" value="${c.math.start}" id="b-math-w" style="width:62px"> of that topic. Each Maths lesson moves on one chapter, continuing into the next topic.</div></div></div>
- ${row('Writing','writing','writing',1)}${row('Reading','reading','reading',1)}${row('Spelling<br><span class="small">+ Friday testing</span>','spelling','spelling',1)}
+ ${row('Writing — Vocab<br><span class="small">5 min daily</span>','vocab','vocab',1)}${row('Writing — Warm-up','warmup','warmup',1)}${row('Writing — Focus<br><span class="small">writing process</span>','writing','writing',1)}${row('Reading','reading','reading',1)}${row('Spelling<br><span class="small">+ Friday testing</span>','spelling','spelling',1)}
  ${row('Topic 1','topic','topic1',2)}<div class="src"><b>Topic 2<br><span class="small">Te reo · Mon & Wed</span></b><div>${selectsHTML('b-topic2','topic',c.topic2.sel,2)}<div class="row small" style="margin-top:4px">Start at te reo lesson <input type="number" min="1" max="400" value="${c.topic2.start}" id="b-topic2-w" style="width:62px"> (one lesson per session, in order, carrying on into the next unit. Keep the number from where the last term finished.)</div></div></div>
  <div class="src"><b>PE<br><span class="small">Topic 2 · Tue & Fri</span></b><div><select id="b-pe-0">${peUnits.map(n=>'<option'+(n===c.pe.sel[0]?' selected':'')+'>'+esc(n)+'</option>').join('')}</select><div class="row small" style="margin-top:4px">Start at PE lesson <input type="number" min="1" max="240" value="${c.pe.start}" id="b-pe-w" style="width:62px"> (two a week, Tue then Fri; carries on into the next sport)</div></div></div>
  <div class="src"><b>Homework</b><div class="row small">Memory verse starts at # <input type="number" min="1" max="100" value="${c.verse.start}" id="b-verse-w" style="width:62px"> Weekly wonder starts at # <input type="number" min="1" max="100" value="${c.wonder.start}" id="b-wonder-w" style="width:62px"> (advances each week)</div></div>
@@ -485,7 +511,7 @@ function builderOpen(){const t=curTerm();if(!t.src||!srcValid(t.src))t.src=defau
 function readSrc(key,sk,pre){const s=SRC[sk],vals=[];for(let i=0;i<pre;i++){const e=$('#b-'+key+'-'+i);vals.push(e?e.value:'')}return vals}
 function doBuild(){const t=curTerm(),c=t.src,mode=document.querySelector('input[name=bmode]:checked').value;
  const W=k=>Math.max(1,+$('#b-'+k+'-w').value||1);
- c.devotion={sel:readSrc('devotion','devotion',1),start:W('devotion')};c.writing={sel:readSrc('writing','writing',1),start:W('writing')};c.reading={sel:readSrc('reading','reading',1),start:W('reading')};c.spelling={sel:readSrc('spelling','spelling',1),start:W('spelling')};
+ c.devotion={sel:readSrc('devotion','devotion',1),start:W('devotion')};c.writing={sel:readSrc('writing','writing',1),start:W('writing')};c.vocab={sel:readSrc('vocab','vocab',1),start:W('vocab')};c.warmup={sel:readSrc('warmup','warmup',1),start:W('warmup')};c.reading={sel:readSrc('reading','reading',1),start:W('reading')};c.spelling={sel:readSrc('spelling','spelling',1),start:W('spelling')};
  c.topic1={sel:readSrc('topic1','topic',2),start:W('topic1')};c.topic2={sel:readSrc('topic2','topic',2),start:W('topic2')};c.pe={sel:readSrc('pe','topic',1),start:W('pe')};
  c.math={sel:readSrc('math','math',1),start:W('math')};c.verse={start:W('verse')};c.wonder={start:W('wonder')};
  // maths sequence
@@ -502,7 +528,8 @@ function doBuild(){const t=curTerm(),c=t.src,mode=document.querySelector('input[
  const reoIx={},peIx={};{let r=0,p=0;for(let w=0;w<t.weeks;w++)for(let i=0;i<5;i++){const d=addDays(t.start,7*w+i);if(S.off[d])continue;if(i===0||i===2)reoIx[d]=r++;if(i===1||i===4)peIx[d]=p++}}
  for(let w=0;w<t.weeks;w++)for(let i=0;i<5;i++){const d=addDays(t.start,7*w+i);if(S.off[d])continue;
   const day=ensureDay(d);
-  sortBlocks(day.blocks).forEach(b=>{const k=b.t,has=!!(b.plan||b.verse||b.wonder);if(mode==='empty'&&has)return;let p=null;
+  sortBlocks(day.blocks).forEach(b=>{const k=b.t;if(k==='Writing'&&(mode==='all'||!(b.parts&&(b.parts.vocab||b.parts.warmup)))){const pv=fromWeek('vocab',c.vocab.sel,w,c.vocab.start,WD[i]),pw=fromWeek('warmup',c.warmup.sel,w,c.warmup.start,WD[i]);b.parts={vocab:pv||null,warmup:pw||null};if(pv||pw)filled++}
+  const has=!!(b.plan||b.verse||b.wonder);if(mode==='empty'&&has)return;let p=null;
    if(k==='Math'){const e=seq[mi++];if(e)p={sk:'math',sel:[e[0],e[1].id],label:e[1].label,summary:e[1].summary||''}}
    else if(k==='Roll & Devotion')p=fromWeek('devotion',c.devotion.sel,w,c.devotion.start,WD[i]);
    else if(k==='Writing')p=fromWeek('writing',c.writing.sel,w,c.writing.start,WD[i]);
@@ -536,12 +563,23 @@ function reliefPrint(){const d=$('#rD').value;S.relief[d]=$('#rN').value;save();
  document.body.classList.add('printing-relief');window.print();setTimeout(()=>document.body.classList.remove('printing-relief'),500)}
 
 /* ---------- copy / image ---------- */
+
+/* full 'Lesson Summary' paragraphs for the OneNote paste */
+function oneNoteBody(b){const flat=p=>String(p.summary||'').split('\n').map(x=>x.trim()).filter(Boolean).join(' ').replace(/\s+/g,' ');
+ const D=t=>`<div style="font-size:11px;margin-top:4px">${t}</div>`,o=[];
+ partsOf(b).forEach(x=>{if(!x.p)return;const lab=String(x.p.label||'').replace(/^\w+day: /,''),txt=flat(x.p);
+  o.push(D(`<b>${x.l?esc(x.l)+' — ':''}Lesson Summary:</b> ${esc(lab)}${lab&&txt?'. ':''}${esc(txt)}`))});
+ if(b.verse)o.push(D(`<b>Memory Verse (${esc(b.verse.reference)}):</b> ${esc(b.verse.text)}`));
+ if(b.wonder)o.push(D(`<b>Weekly Wonder:</b><br>Clue: ${esc(b.wonder.question)}<br>Answer: ${esc(b.wonder.answer)}<br>Facts: ${(b.wonder.facts||[]).map((f,i)=>`${i+1}. ${esc(f)}`).join(' | ')}`));
+ if(b.note&&b.note.trim())o.push(D(`<b>Notes:</b> ${esc(b.note)}`));
+ if(b.links&&b.links.length)o.push(D(`<b>Links:</b> `+b.links.map(x=>{const q=parseLink(x);return`<a href="${esc(q.href)}">${esc(q.label)}</a>`}).join(' · ')));
+ return o.join('')}
 function copyTable(){const m=selWeek(),days=WD.map((_,i)=>addDays(m,i));
  let h=`<table style="border-collapse:collapse;width:100%;font-family:Calibri,sans-serif;font-size:13px" border="1" cellpadding="5"><thead><tr style="background:#f3f4f6"><th>Time</th>${days.map((d,i)=>`<th style="text-align:left">${WD[i]} ${fmtShort(d)}</th>`).join('')}</tr></thead><tbody>`;
  const bs=new Set();days.forEach(d=>blocksFor(d).forEach(b=>{bs.add(tm(b.s))}));const rows=[...bs].sort((a,b)=>a-b);
  const hex={devotion:'#fff0a8',math:'#d8d2fb',homework:'#ffdcbd',spelling:'#ffd0e6',reading:'#ffd0d0',silent:'#ffe3e3',writing:'#c9f0d3',topic:'#e0d3ff',break:'#e6f1f3',assembly:'#ffe7a8',pack:'#e1e5f5',other:'#cdf3ea'};
  rows.forEach(r=>{h+=`<tr><td style="color:#777;font-size:11px;vertical-align:top">${t12f(pad(Math.floor(r/60))+':'+pad(r%60))}</td>`+days.map(d=>{const b=blocksFor(d).find(x=>tm(x.s)===r);if(!b)return'<td></td>';
-  const sm=NOBODY.includes(b.t)?null:summaryHTML(b);return`<td style="background:${hex[keyOf(b.t)]};vertical-align:top"><b>${esc(b.t)}</b><br>${esc(labelOf(b))}${sm?`<div style="font-size:11px;margin-top:3px">${sm}</div>`:''}</td>`}).join('')+'</tr>'});
+  return`<td style="background:${hex[keyOf(b.t)]};vertical-align:top"><b>${esc(b.t)}</b><br><span style="font-size:10px">${t12f(b.s)} - ${t12f(b.e)}</span>${NOBODY.includes(b.t)?'':oneNoteBody(b)}</td>`}).join('')+'</tr>'});
  h+='</tbody></table>';const t=document.createElement('div');t.innerHTML=h;t.style.cssText='position:absolute;left:-9999px';document.body.appendChild(t);
  const r=document.createRange();r.selectNodeContents(t);const sl=getSelection();sl.removeAllRanges();sl.addRange(r);
  try{document.execCommand('copy');toast('Copied. Paste it straight into OneNote.')}catch(e){toast('Could not copy.')}finally{sl.removeAllRanges();t.remove()}}
@@ -551,7 +589,7 @@ function download(name,text){const a=document.createElement('a');a.href=URL.crea
 
 /* ---------- actions ---------- */
 const A={
- go:e=>setView(e.dataset.v),fullplan:e=>{const b=blocksFor(e.dataset.d).find(x=>x.id===e.dataset.id);if(b)openFull(b)},lpsk:e=>{V.lp={sk:e.dataset.v,sel:[],day:0};render()},lpprev:()=>{lpStep(-1)},lpnext:()=>{lpStep(1)},lpday:e=>{V.lp.day=+e.dataset.v;render()},subj:e=>setView('subject',{subj:e.dataset.v}),theme:e=>{S.theme=e.dataset.v;save();render()},
+ go:e=>setView(e.dataset.v),fullplan:e=>{const b=blocksFor(e.dataset.d).find(x=>x.id===e.dataset.id);if(b)openFull(b,e.dataset.part)},lpsk:e=>{V.lp={sk:e.dataset.v,sel:[],day:0};render()},lpprev:()=>{lpStep(-1)},lpnext:()=>{lpStep(1)},lpday:e=>{V.lp.day=+e.dataset.v;render()},subj:e=>setView('subject',{subj:e.dataset.v}),theme:e=>{S.theme=e.dataset.v;save();render()},
  open:e=>{const k=e.dataset.d+'|'+e.dataset.id;V.open=V.open===k?null:k;render()},
  edit:e=>{ev&&ev.stopPropagation;editorOpen(e.dataset.d,e.dataset.id)},add:e=>editorOpen(e.dataset.d),
  goday:e=>{V.date=e.dataset.d;setView('today')},goweek:e=>{V.wk=mondayOf(e.dataset.d);setView('week')},
@@ -594,11 +632,12 @@ document.addEventListener('click',e=>{ev=e;const b=e.target.closest('[data-a]');
  if(b.matches('input[type=checkbox]'))return;A[b.dataset.a]?.(b)});
 document.addEventListener('change',e=>{const t=e.target,c=t.dataset&&t.dataset.ch;
  if(t.matches('input[type=checkbox][data-a]'))return A[t.dataset.a]?.(t);
+ if(t.id&&/^m(Keep|Use)-/.test(t.id)){const kk=t.id.replace(/^m(Keep|Use)-/,''),el=$('#mPick-'+kk);if(el)el.hidden=/^mKeep/.test(t.id)?t.checked:!t.checked;return}
  if(t.id==='mKeep'){$('#mPick').hidden=t.checked;return}
  if(!c)return;
  if(c==='pick')pickChange(t);else if(c==='mtopic')planPane(t.value,M&&M.id?ensureDay(M.d).blocks.find(x=>x.id===M.id):null);
  else if(c==='mhw')hwPrev();else if(c==='datepick'){if(t.value){V.date=nextSchoolDay(t.value);render()}}
- else if(c==='hwtype'){V.lp.hw=t.value;V.lp.day=0;render()}else if(c==='lpsel'){const l=+t.dataset.l;V.lp.sel=V.lp.sel.slice(0,l);V.lp.sel[l]=t.value;V.lp.day=0;render()}
+ else if(c==='wpart'){V.lp={sk:t.value,sel:[],day:0};render()}else if(c==='hwtype'){V.lp.hw=t.value;V.lp.day=0;render()}else if(c==='lpsel'){const l=+t.dataset.l;V.lp.sel=V.lp.sel.slice(0,l);V.lp.sel[l]=t.value;V.lp.day=0;render()}
   else if(c==='termsel'){S.termId=t.value;save();render()}
  else if(c==='reliefdate'){const d=t.value;$('#rN').value=S.relief[d]||''}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();
