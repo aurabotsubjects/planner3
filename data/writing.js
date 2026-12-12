@@ -1032,27 +1032,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Moment That Stuck",
-       "summary": "WALT: We are learning that a small moment — a few minutes of real life — can make a whole story.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Tier 2 vocabulary: descriptive adjectives\nLength: ~28 minutes\nLesson flow: Launch: The Moment That Stuck → Warm-Up Bridge → Process Check → Process Spotlight — Introduce the whole process → I Do — Watch Me Tell a Ninety-Second Story → We Do — Find the Heart Together → You Do — Jotter Launch: Moment Seeds → Close"
+       "summary": "WALT: We are learning that a small moment — a few minutes of real life — can make a whole story.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Tier 2 vocabulary: descriptive adjectives\nLength: ~28 minutes\nLesson flow: Launch: The Moment That Stuck → Warm-Up Bridge → Process (2 min) → I Do — Watch Me Tell a Ninety-Second Story → We Do — Find the Heart Together → You Do — Jotter Launch: Moment Seeds → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: What Makes a Story Worth Telling",
-       "summary": "WALT: We are learning to judge which ideas are worth writing about, using criteria we build ourselves.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Nouns & proper nouns\nLength: ~24 minutes\nLesson flow: Build Together: What Makes a Story Worth Telling → Warm-Up Bridge → Process Check → I Do — Vague vs Specific → We Do — Build the \"Worth Telling\" Chart → You Do — Test Your Seeds → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge which ideas are worth writing about, using criteria we build ourselves.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Nouns & proper nouns\nLength: ~24 minutes\nLesson flow: Build Together: What Makes a Story Worth Telling → Warm-Up Bridge → Process (1 min) → I Do — Vague vs Specific → We Do — Build the \"Worth Telling\" Chart → You Do — Test Your Seeds → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Jotter Habit",
-       "summary": "WALT: We are learning to collect raw material like writers do — noticing, wondering and recording without worrying about being perfect.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Simple sentence structure: subject + verb + object\nLength: ~24 minutes\nLesson flow: Stretch: The Jotter Habit → Warm-Up Bridge → Process Check → I Do — My Real Jotter → We Do — Noticing Walk → You Do — Noticings · Wonderings · Feelings → Close → Learning Objectives"
+       "summary": "WALT: We are learning to collect raw material like writers do — noticing, wondering and recording without worrying about being perfect.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Simple sentence structure: subject + verb + object\nLength: ~24 minutes\nLesson flow: Stretch: The Jotter Habit → Warm-Up Bridge → Process (1 min) → I Do — My Real Jotter → We Do — Noticing Walk → You Do — Noticings · Wonderings · Feelings → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Reading Like a Writer",
-       "summary": "WALT: We are learning to read a text as a writer — asking why the author made each choice, not just what happened.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Proofreading: capitals & full stops\nLength: ~24 minutes\nLesson flow: Write: Reading Like a Writer → Warm-Up Bridge → Process Check → I Do — Why Did She Start HERE? → We Do — Three Level Guide (6 min) → You Do — Your First Telling → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read a text as a writer — asking why the author made each choice, not just what happened.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Proofreading: capitals & full stops\nLength: ~24 minutes\nLesson flow: Write: Reading Like a Writer → Warm-Up Bridge → Process (1 min) → I Do — Why Did She Start HERE? → We Do — Three Level Guide (6 min) → You Do — Your First Telling → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Story Circle",
-       "summary": "WALT: We are learning to tell a story out loud to a listener — and to listen in a way that helps the teller.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~25 minutes\nLesson flow: Share & Reflect: Story Circle → Warm-Up Bridge → Process Check → Process Spotlight — First recall — all four, from memory → I Do — How to Listen → We Do — Diagnose a Dull Story → You Do — Story Circle → Close"
+       "summary": "WALT: We are learning to tell a story out loud to a listener — and to listen in a way that helps the teller.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~25 minutes\nLesson flow: Share & Reflect: Story Circle → Warm-Up Bridge → Process (2 min) → I Do — How to Listen → We Do — Diagnose a Dull Story → You Do — Story Circle → Close"
       }
      ]
     },
@@ -1062,27 +1062,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Imaging",
-       "summary": "WALT: We are learning to go back inside a memory and collect what our senses recorded.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Commas in lists\nLength: ~27 minutes\nLesson flow: Launch: Imaging → Warm-Up Bridge → Process Check → Process Spotlight — Deep dive — Stage 1: FILL → I Do — Guided Visualisation → We Do — Five Senses Map → You Do — Your Sensory Map → Close"
+       "summary": "WALT: We are learning to go back inside a memory and collect what our senses recorded.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Commas in lists\nLength: ~27 minutes\nLesson flow: Launch: Imaging → Warm-Up Bridge → Process (2 min) → I Do — Guided Visualisation → We Do — Five Senses Map → You Do — Your Sensory Map → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Show, Don't Tell",
-       "summary": "WALT: We are learning to show a feeling through action, body and speech instead of naming it.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Verbs: action vs state\nLength: ~23 minutes\nLesson flow: Build Together: Show, Don't Tell → Warm-Up Bridge → Process Check → I Do — Watch Me Swap a Feeling for a Picture → We Do — Show-Don't-Tell Relay → You Do — Fix Your Own Telling → Close → Learning Objectives"
+       "summary": "WALT: We are learning to show a feeling through action, body and speech instead of naming it.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Verbs: action vs state\nLength: ~23 minutes\nLesson flow: Build Together: Show, Don't Tell → Warm-Up Bridge → Process (1 min) → I Do — Watch Me Swap a Feeling for a Picture → We Do — Show-Don't-Tell Relay → You Do — Fix Your Own Telling → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Stories We Inherit",
-       "summary": "WALT: We are learning that stories are handed down, and that our own stories sit inside bigger ones.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Expanding sentences with adjectives\nLength: ~24 minutes\nLesson flow: Stretch: Stories We Inherit → Warm-Up Bridge → Process Check → I Do — A Story That Was Told to Me → We Do — Why Do Some Stories Survive? → You Do — My Whānau, My Place → Close → Learning Objectives"
+       "summary": "WALT: We are learning that stories are handed down, and that our own stories sit inside bigger ones.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Expanding sentences with adjectives\nLength: ~24 minutes\nLesson flow: Stretch: Stories We Inherit → Warm-Up Bridge → Process (1 min) → I Do — A Story That Was Told to Me → We Do — Why Do Some Stories Survive? → You Do — My Whānau, My Place → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Freewrite the Feeling",
-       "summary": "WALT: We are learning to write fast and without stopping, to get past our own editor.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Editing: fixing run-on sentences\nLength: ~23 minutes\nLesson flow: Write: Freewrite the Feeling → Warm-Up Bridge → Process Check → I Do — Watch Me Write Badly → We Do — Set the Rules Together → You Do — Eight-Minute Freewrite → Close → Learning Objectives"
+       "summary": "WALT: We are learning to write fast and without stopping, to get past our own editor.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Editing: fixing run-on sentences\nLength: ~23 minutes\nLesson flow: Write: Freewrite the Feeling → Warm-Up Bridge → Process (1 min) → I Do — Watch Me Write Badly → We Do — Set the Rules Together → You Do — Eight-Minute Freewrite → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Choosing the Moment",
-       "summary": "WALT: We are learning to choose one idea and let the others go, and to say why.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Choosing the Moment → Warm-Up Bridge → Process Check → Process Spotlight — Handover — FILL to FIND → I Do — Choosing, Out Loud → We Do — Two-Minute Pitches → You Do — Commit → Close"
+       "summary": "WALT: We are learning to choose one idea and let the others go, and to say why.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Choosing the Moment → Warm-Up Bridge → Process (2 min) → I Do — Choosing, Out Loud → We Do — Two-Minute Pitches → You Do — Commit → Close"
       }
      ]
     },
@@ -1092,27 +1092,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Story Arc",
-       "summary": "WALT: We are learning the shape a narrative takes, and where our own moment sits on it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Synonyms: choosing stronger words\nLength: ~28 minutes\nLesson flow: Launch: The Story Arc → Warm-Up Bridge → Process Check → Process Spotlight — Deep dive — Stage 2: FIND → I Do — One Arc, Two Names → We Do — Map a Story We All Know → You Do — Your Moment on the Arc → Close"
+       "summary": "WALT: We are learning the shape a narrative takes, and where our own moment sits on it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Synonyms: choosing stronger words\nLength: ~28 minutes\nLesson flow: Launch: The Story Arc → Warm-Up Bridge → Process (2 min) → I Do — One Arc, Two Names → We Do — Map a Story We All Know → You Do — Your Moment on the Arc → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Building the Plan",
-       "summary": "WALT: We are learning to turn a story shape into a working plan in key words.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Subject–verb agreement\nLength: ~24 minutes\nLesson flow: Build Together: Building the Plan → Warm-Up Bridge → Process Check → I Do — Arc to Organiser → We Do — Build a Real Plan, Together → You Do — Your Organiser → Close → Learning Objectives"
+       "summary": "WALT: We are learning to turn a story shape into a working plan in key words.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Subject–verb agreement\nLength: ~24 minutes\nLesson flow: Build Together: Building the Plan → Warm-Up Bridge → Process (1 min) → I Do — Arc to Organiser → We Do — Build a Real Plan, Together → You Do — Your Organiser → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Who Am I Writing For?",
-       "summary": "WALT: We are learning that the audience changes the words, the detail and the tone.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Compound sentences (and / but / so)\nLength: ~24 minutes\nLesson flow: Stretch: Who Am I Writing For? → Warm-Up Bridge → Process Check → I Do — One Moment, Three Audiences → We Do — Choose Our Real Audience → You Do — The Audience Card → Close → Learning Objectives"
+       "summary": "WALT: We are learning that the audience changes the words, the detail and the tone.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Compound sentences (and / but / so)\nLength: ~24 minutes\nLesson flow: Stretch: Who Am I Writing For? → Warm-Up Bridge → Process (1 min) → I Do — One Moment, Three Audiences → We Do — Choose Our Real Audience → You Do — The Audience Card → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Oral Rehearsal",
-       "summary": "WALT: We are learning to tell our whole story aloud before we write it, and to fix what we hear.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing: upgrading vague words\nLength: ~23 minutes\nLesson flow: Write: Oral Rehearsal → Warm-Up Bridge → Process Check → I Do — Telling It From the Plan → We Do — Rehearsal Rules → You Do — Oral Rehearsal in Pairs → Close → Learning Objectives"
+       "summary": "WALT: We are learning to tell our whole story aloud before we write it, and to fix what we hear.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing: upgrading vague words\nLength: ~23 minutes\nLesson flow: Write: Oral Rehearsal → Warm-Up Bridge → Process (1 min) → I Do — Telling It From the Plan → We Do — Rehearsal Rules → You Do — Oral Rehearsal in Pairs → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Plan Gallery",
-       "summary": "WALT: We are learning to give useful feedback on a plan before any of the writing happens.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Plan Gallery → Warm-Up Bridge → Process Check → I Do — The Three Plan Questions → We Do — Model on One Plan → You Do — Gallery Walk → Close → Learning Objectives"
+       "summary": "WALT: We are learning to give useful feedback on a plan before any of the writing happens.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Plan Gallery → Warm-Up Bridge → Process (1 min) → I Do — The Three Plan Questions → We Do — Model on One Plan → You Do — Gallery Walk → Close → Learning Objectives"
       }
      ]
     },
@@ -1122,27 +1122,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Four Ways to Open",
-       "summary": "WALT: We are learning that a narrative can open in several ways, and that the choice is deliberate.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Apostrophes for possession\nLength: ~24 minutes\nLesson flow: Launch: Four Ways to Open → Warm-Up Bridge → Process Check → I Do — Four Openings, One Moment → We Do — Rescue a Weak Opening → You Do — Write Three Openings → Close → Learning Objectives"
+       "summary": "WALT: We are learning that a narrative can open in several ways, and that the choice is deliberate.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Apostrophes for possession\nLength: ~24 minutes\nLesson flow: Launch: Four Ways to Open → Warm-Up Bridge → Process (1 min) → I Do — Four Openings, One Moment → We Do — Rescue a Weak Opening → You Do — Write Three Openings → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Setting That Works",
-       "summary": "WALT: We are learning to build a setting from three specific details rather than a long description.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Pronouns: personal & possessive\nLength: ~24 minutes\nLesson flow: Build Together: Setting That Works → Warm-Up Bridge → Process Check → I Do — The Three-Detail Rule → We Do — Build It, Then Cut It → You Do — Your Setting → Close → Learning Objectives"
+       "summary": "WALT: We are learning to build a setting from three specific details rather than a long description.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Pronouns: personal & possessive\nLength: ~24 minutes\nLesson flow: Build Together: Setting That Works → Warm-Up Bridge → Process (1 min) → I Do — The Three-Detail Rule → We Do — Build It, Then Cut It → You Do — Your Setting → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Drafting Fast & Furious",
-       "summary": "WALT: We are learning to draft at speed, keeping the words moving instead of perfecting as we go.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Writing topic sentences\nLength: ~26 minutes\nLesson flow: Stretch: Drafting Fast & Furious → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall — quick-fire → I Do — The Fast-Draft Rule → We Do — Agree the Signals → You Do — Sustained Drafting → Close"
+       "summary": "WALT: We are learning to draft at speed, keeping the words moving instead of perfecting as we go.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Writing topic sentences\nLength: ~26 minutes\nLesson flow: Stretch: Drafting Fast & Furious → Warm-Up Bridge → Process (2 min) → I Do — The Fast-Draft Rule → We Do — Agree the Signals → You Do — Sustained Drafting → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Drafting + First Conferences",
-       "summary": "WALT: We are learning to keep a draft moving by rereading our last paragraph before writing the next.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Pronoun–antecedent agreement\nLength: ~24 minutes\nLesson flow: Write: Drafting + First Conferences → Warm-Up Bridge → Process Check → I Do — Reread Before You Write → We Do — Name Your Box → You Do — Independent Drafting → Close → Learning Objectives"
+       "summary": "WALT: We are learning to keep a draft moving by rereading our last paragraph before writing the next.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Pronoun–antecedent agreement\nLength: ~24 minutes\nLesson flow: Write: Drafting + First Conferences → Warm-Up Bridge → Process (1 min) → I Do — Reread Before You Write → We Do — Name Your Box → You Do — Independent Drafting → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Author's Chair (Openings)",
-       "summary": "WALT: We are learning to read our own writing aloud to an audience, and to give specific praise.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Author's Chair → Warm-Up Bridge → Process Check → I Do — Author's Chair Rules → We Do — Practise on Me → You Do — Openings-Only Author's Chair → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read our own writing aloud to an audience, and to give specific praise.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Author's Chair → Warm-Up Bridge → Process (1 min) → I Do — Author's Chair Rules → We Do — Practise on Me → You Do — Openings-Only Author's Chair → Close → Learning Objectives"
       }
      ]
     },
@@ -1152,27 +1152,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Slow Motion",
-       "summary": "WALT: We are learning to stretch the most important seconds of a story across many sentences.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Exclamation & question marks\nLength: ~24 minutes\nLesson flow: Launch: Slow Motion → Warm-Up Bridge → Process Check → I Do — Zooming In → We Do — Stretch a Fast Sentence → You Do — Stretch Your Ten Seconds → Close → Learning Objectives"
+       "summary": "WALT: We are learning to stretch the most important seconds of a story across many sentences.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Exclamation & question marks\nLength: ~24 minutes\nLesson flow: Launch: Slow Motion → Warm-Up Bridge → Process (1 min) → I Do — Zooming In → We Do — Stretch a Fast Sentence → You Do — Stretch Your Ten Seconds → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Dialogue That Does a Job",
-       "summary": "WALT: We are learning to write and punctuate dialogue that reveals character, not just fills space.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Degrees of comparison\nLength: ~24 minutes\nLesson flow: Build Together: Dialogue That Does a Job → Warm-Up Bridge → Process Check → I Do — Punctuate It, Then Choose It → We Do — Four Lines, One Argument → You Do — One Real Exchange → Close → Learning Objectives"
+       "summary": "WALT: We are learning to write and punctuate dialogue that reveals character, not just fills space.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Degrees of comparison\nLength: ~24 minutes\nLesson flow: Build Together: Dialogue That Does a Job → Warm-Up Bridge → Process (1 min) → I Do — Punctuate It, Then Choose It → We Do — Four Lines, One Argument → You Do — One Real Exchange → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Sentence Length as a Tool",
-       "summary": "WALT: We are learning to control pace by varying sentence length on purpose.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Sentence variety: short vs long\nLength: ~24 minutes\nLesson flow: Stretch: Sentence Length as a Tool → Warm-Up Bridge → Process Check → I Do — Hear It Hit → We Do — Long, Long, Short → You Do — Place One Short Sentence → Close → Learning Objectives"
+       "summary": "WALT: We are learning to control pace by varying sentence length on purpose.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Sentence variety: short vs long\nLength: ~24 minutes\nLesson flow: Stretch: Sentence Length as a Tool → Warm-Up Bridge → Process (1 min) → I Do — Hear It Hit → We Do — Long, Long, Short → You Do — Place One Short Sentence → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Independent Drafting",
-       "summary": "WALT: We are learning to sustain a piece of writing and get ourselves unstuck without help.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Peer-checking capitals & punctuation\nLength: ~24 minutes\nLesson flow: Write: Independent Drafting → Warm-Up Bridge → Process Check → I Do — Getting Unstuck → We Do — Name Your Box → You Do — Sustained Drafting + Small-Group Workshop → Close → Learning Objectives"
+       "summary": "WALT: We are learning to sustain a piece of writing and get ourselves unstuck without help.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Peer-checking capitals & punctuation\nLength: ~24 minutes\nLesson flow: Write: Independent Drafting → Warm-Up Bridge → Process (1 min) → I Do — Getting Unstuck → We Do — Name Your Box → You Do — Sustained Drafting + Small-Group Workshop → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Trios",
-       "summary": "WALT: We are learning to listen to a piece of writing and describe what we saw and what we wondered.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Trios → Warm-Up Bridge → Process Check → Process Spotlight — Elaboration — explain it in your own words → I Do — The Trio Protocol → We Do — Practise Once, Together → You Do — Trios → Close"
+       "summary": "WALT: We are learning to listen to a piece of writing and describe what we saw and what we wondered.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Trios → Warm-Up Bridge → Process (2 min) → I Do — The Trio Protocol → We Do — Practise Once, Together → You Do — Trios → Close"
       }
      ]
     },
@@ -1182,27 +1182,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Four Ways to End",
-       "summary": "WALT: We are learning that endings are chosen, and that a story can land instead of stopping.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Word families: roots, prefixes, suffixes\nLength: ~24 minutes\nLesson flow: Launch: Four Ways to End → Warm-Up Bridge → Process Check → I Do — Four Endings, One Story → We Do — Spot the Real One → You Do — Draft Two Endings → Close → Learning Objectives"
+       "summary": "WALT: We are learning that endings are chosen, and that a story can land instead of stopping.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Word families: roots, prefixes, suffixes\nLength: ~24 minutes\nLesson flow: Launch: Four Ways to End → Warm-Up Bridge → Process (1 min) → I Do — Four Endings, One Story → We Do — Spot the Real One → You Do — Draft Two Endings → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Reflective Line",
-       "summary": "WALT: We are learning to write a final line that says why the moment mattered — in as few words as possible.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Adverbs: how, when, where\nLength: ~24 minutes\nLesson flow: Build Together: The Reflective Line → Warm-Up Bridge → Process Check → I Do — Cut It in Half, Twice → We Do — Five Candidates → You Do — Your Final Line → Close → Learning Objectives"
+       "summary": "WALT: We are learning to write a final line that says why the moment mattered — in as few words as possible.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Adverbs: how, when, where\nLength: ~24 minutes\nLesson flow: Build Together: The Reflective Line → Warm-Up Bridge → Process (1 min) → I Do — Cut It in Half, Twice → We Do — Five Candidates → You Do — Your Final Line → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Paragraphing the Whole Piece",
-       "summary": "WALT: We are learning when a new paragraph is needed, and why.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Adding detail with who / where / when phrases\nLength: ~27 minutes\nLesson flow: Stretch: Paragraphing the Whole Piece → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall + move the peg → I Do — The Four Triggers → We Do — Paragraph a Block → You Do — Mark Your ¶ → Close"
+       "summary": "WALT: We are learning when a new paragraph is needed, and why.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Adding detail with who / where / when phrases\nLength: ~27 minutes\nLesson flow: Stretch: Paragraphing the Whole Piece → Warm-Up Bridge → Process (2 min) → I Do — The Four Triggers → We Do — Paragraph a Block → You Do — Mark Your ¶ → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Finish the Draft",
-       "summary": "WALT: We are learning to finish a whole piece of writing — finished, not perfect.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing: tightening wordy sentences\nLength: ~25 minutes\nLesson flow: Write: Finish the Draft → Warm-Up Bridge → Process Check → I Do — The Goal, Plainly → We Do — Boxes Remaining → You Do — The Long Write → Close → Learning Objectives"
+       "summary": "WALT: We are learning to finish a whole piece of writing — finished, not perfect.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing: tightening wordy sentences\nLength: ~25 minutes\nLesson flow: Write: Finish the Draft → Warm-Up Bridge → Process (1 min) → I Do — The Goal, Plainly → We Do — Boxes Remaining → You Do — The Long Write → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Draft Day Celebration",
-       "summary": "WALT: We are learning to build the success criteria we will be judged against.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Draft Day Celebration → Warm-Up Bridge → Process Check → I Do — Name What's Next → We Do — Build \"What Makes a Strong Narrative\" → You Do — Best-Bit Share → Close → Learning Objectives"
+       "summary": "WALT: We are learning to build the success criteria we will be judged against.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Draft Day Celebration → Warm-Up Bridge → Process (1 min) → I Do — Name What's Next → We Do — Build \"What Makes a Strong Narrative\" → You Do — Best-Bit Share → Close → Learning Objectives"
       }
      ]
     },
@@ -1212,27 +1212,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Deconstructing a Model",
-       "summary": "WALT: We are learning to take a text apart and name the techniques the writer used.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Colons & semicolons\nLength: ~28 minutes\nLesson flow: Launch: Deconstructing a Model → Warm-Up Bridge → Process Check → Process Spotlight — Deep dive — Stage 3: SHAPE → I Do — Annotate the Mentor Text → We Do — Diagnose the Weak Exemplar → You Do — Annotate the Strong One → Close"
+       "summary": "WALT: We are learning to take a text apart and name the techniques the writer used.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Colons & semicolons\nLength: ~28 minutes\nLesson flow: Launch: Deconstructing a Model → Warm-Up Bridge → Process (2 min) → I Do — Annotate the Mentor Text → We Do — Diagnose the Weak Exemplar → You Do — Annotate the Strong One → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Criteria Become a Tool",
-       "summary": "WALT: We are learning to judge our own writing honestly against shared success criteria.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Tense consistency\nLength: ~24 minutes\nLesson flow: Build Together: The Criteria Become a Tool → Warm-Up Bridge → Process Check → I Do — Marking Up My Own Writing → We Do — Glow and Grow Together → You Do — Begin Your Self-Analysis → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge our own writing honestly against shared success criteria.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Tense consistency\nLength: ~24 minutes\nLesson flow: Build Together: The Criteria Become a Tool → Warm-Up Bridge → Process (1 min) → I Do — Marking Up My Own Writing → We Do — Glow and Grow Together → You Do — Begin Your Self-Analysis → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Word Choice & Sentence Audit",
-       "summary": "WALT: We are learning to audit our own writing for weak verbs, repeated openers and vague nouns.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Complex sentences: main + subordinate\nLength: ~24 minutes\nLesson flow: Stretch: Word Choice & Sentence Audit → Warm-Up Bridge → Process Check → I Do — The Three-Colour Audit → We Do — Audit and Fix, Live → You Do — Audit Two Paragraphs → Close → Learning Objectives"
+       "summary": "WALT: We are learning to audit our own writing for weak verbs, repeated openers and vague nouns.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Complex sentences: main + subordinate\nLength: ~24 minutes\nLesson flow: Stretch: Word Choice & Sentence Audit → Warm-Up Bridge → Process (1 min) → I Do — The Three-Colour Audit → We Do — Audit and Fix, Live → You Do — Audit Two Paragraphs → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Setting Personal Goals",
-       "summary": "WALT: We are learning to choose the two changes that will improve our writing most, and ignore the rest.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Checking tense consistency in a passage\nLength: ~24 minutes\nLesson flow: Write: Setting Personal Goals → Warm-Up Bridge → Process Check → I Do — Choose Two, Ignore the Rest → We Do — What Are We All Finding? → You Do — Two Goals, Written Down → Close → Learning Objectives"
+       "summary": "WALT: We are learning to choose the two changes that will improve our writing most, and ignore the rest.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Checking tense consistency in a passage\nLength: ~24 minutes\nLesson flow: Write: Setting Personal Goals → Warm-Up Bridge → Process (1 min) → I Do — Choose Two, Ignore the Rest → We Do — What Are We All Finding? → You Do — Two Goals, Written Down → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Preparing for the Helping Circle",
-       "summary": "WALT: We are learning how to receive feedback well, and how to ask for the feedback we actually need.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process Check → Process Spotlight — Handover — SHAPE into SHARE → I Do — Teach the Protocol → We Do — Fishbowl (7 min) → You Do — Choose Your Section and Your Question → Close"
+       "summary": "WALT: We are learning how to receive feedback well, and how to ask for the feedback we actually need.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process (2 min) → I Do — Teach the Protocol → We Do — Fishbowl (7 min) → You Do — Choose Your Section and Your Question → Close"
       }
      ]
     },
@@ -1242,27 +1242,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Helping Circle, Day 1",
-       "summary": "WALT: We are learning to give specific praise and one useful next step to a fellow writer.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Homophones & commonly confused words\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process Check → Process Spotlight — Deep dive — Stage 4: SHARE → I Do — Restate the Protocol → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
+       "summary": "WALT: We are learning to give specific praise and one useful next step to a fellow writer.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Homophones & commonly confused words\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process (2 min) → I Do — Restate the Protocol → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
       },
       {
        "day": "Tuesday",
        "title": "Helping Circle, Day 2",
-       "summary": "WALT: We are learning to make our feedback actionable — something a writer could actually do tomorrow.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Prepositional phrases\nLength: ~24 minutes\nLesson flow: Helping Circle, Day 2 → Warm-Up Bridge → Process Check → I Do — Make the Wish Actionable → We Do — Regroup → You Do — Helping Circle, Round 2 → Close → Learning Objectives"
+       "summary": "WALT: We are learning to make our feedback actionable — something a writer could actually do tomorrow.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Prepositional phrases\nLength: ~24 minutes\nLesson flow: Helping Circle, Day 2 → Warm-Up Bridge → Process (1 min) → I Do — Make the Wish Actionable → We Do — Regroup → You Do — Helping Circle, Round 2 → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Turning Feedback Into a Plan",
-       "summary": "WALT: We are learning to sort feedback and decide, as the author, what to act on.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Fronted adverbials\nLength: ~24 minutes\nLesson flow: Stretch: Turning Feedback Into a Plan → Warm-Up Bridge → Process Check → I Do — Triage → We Do — Sort a Sample Set → You Do — Your Revision Plan → Close → Learning Objectives"
+       "summary": "WALT: We are learning to sort feedback and decide, as the author, what to act on.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Fronted adverbials\nLength: ~24 minutes\nLesson flow: Stretch: Turning Feedback Into a Plan → Warm-Up Bridge → Process (1 min) → I Do — Triage → We Do — Sort a Sample Set → You Do — Your Revision Plan → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Targeted Revision Workshops",
-       "summary": "WALT: We are learning the four revision moves: add, cut, reorder and replace.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Adding missing detail to bare sentences\nLength: ~24 minutes\nLesson flow: Write: Targeted Revision Workshops → Warm-Up Bridge → Process Check → I Do — Four Moves, Four Hand Signals → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
+       "summary": "WALT: We are learning the four revision moves: add, cut, reorder and replace.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Adding missing detail to bare sentences\nLength: ~24 minutes\nLesson flow: Write: Targeted Revision Workshops → Warm-Up Bridge → Process (1 min) → I Do — Four Moves, Four Hand Signals → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Before and After",
-       "summary": "WALT: We are learning to see and describe the difference our revision made.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Before and After → Warm-Up Bridge → Process Check → I Do — Model a Before and After → We Do — What Changed? → You Do — Before/After Share → Close → Learning Objectives"
+       "summary": "WALT: We are learning to see and describe the difference our revision made.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Before and After → Warm-Up Bridge → Process (1 min) → I Do — Model a Before and After → We Do — What Changed? → You Do — Before/After Share → Close → Learning Objectives"
       }
      ]
     },
@@ -1272,27 +1272,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Real Second Draft",
-       "summary": "WALT: We are learning that recrafting means rewriting a section, not just patching words in the old one.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Onomatopoeia & sound words\nLength: ~24 minutes\nLesson flow: Launch: The Real Second Draft → Warm-Up Bridge → Process Check → I Do — Rewrite, Don't Tinker → We Do — Which Is Stronger, and Why? → You Do — Begin the Second Draft → Close → Learning Objectives"
+       "summary": "WALT: We are learning that recrafting means rewriting a section, not just patching words in the old one.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Onomatopoeia & sound words\nLength: ~24 minutes\nLesson flow: Launch: The Real Second Draft → Warm-Up Bridge → Process (1 min) → I Do — Rewrite, Don't Tinker → We Do — Which Is Stronger, and Why? → You Do — Begin the Second Draft → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Cohesion & Flow",
-       "summary": "WALT: We are learning to test our writing by ear and smooth the places a reader would stumble.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Coordinating vs subordinating conjunctions\nLength: ~24 minutes\nLesson flow: Build Together: Cohesion & Flow → Warm-Up Bridge → Process Check → I Do — Test It By Ear → We Do — Smooth a Choppy Paragraph → You Do — Changes 2 and 3, Then Read Aloud → Close → Learning Objectives"
+       "summary": "WALT: We are learning to test our writing by ear and smooth the places a reader would stumble.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Coordinating vs subordinating conjunctions\nLength: ~24 minutes\nLesson flow: Build Together: Cohesion & Flow → Warm-Up Bridge → Process (1 min) → I Do — Test It By Ear → We Do — Smooth a Choppy Paragraph → You Do — Changes 2 and 3, Then Read Aloud → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Edit (GPS)",
-       "summary": "WALT: We are learning to edit in separate passes — one thing at a time.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Paragraph cohesion\nLength: ~28 minutes\nLesson flow: Stretch: The Edit → Warm-Up Bridge → Process Check → Process Spotlight — The cycle — it's a loop, not a line → I Do — One Pass Per Thing → We Do — Four Passes Together → You Do — Edit Your Own, Four Passes → Close"
+       "summary": "WALT: We are learning to edit in separate passes — one thing at a time.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Paragraph cohesion\nLength: ~28 minutes\nLesson flow: Stretch: The Edit → Warm-Up Bridge → Process (2 min) → I Do — One Pass Per Thing → We Do — Four Passes Together → You Do — Edit Your Own, Four Passes → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Best Copy in Books",
-       "summary": "WALT: We are learning to present finished writing carefully, in our best handwriting.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Identifying and removing repetition\nLength: ~26 minutes\nLesson flow: Write: Best Copy in Books → Warm-Up Bridge → Process Check → I Do — The Presentation Standard → We Do — Agree the Checklist → You Do — Best Copy Into Writing Books → Close → Learning Objectives"
+       "summary": "WALT: We are learning to present finished writing carefully, in our best handwriting.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Identifying and removing repetition\nLength: ~26 minutes\nLesson flow: Write: Best Copy in Books → Warm-Up Bridge → Process (1 min) → I Do — The Presentation Standard → We Do — Agree the Checklist → You Do — Best Copy Into Writing Books → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Finishing & Reading Aloud",
-       "summary": "WALT: We are learning to read our writing aloud well — with pace, pauses and eye contact.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Finishing & Reading Aloud → Warm-Up Bridge → Process Check → I Do — The Reading Voice → We Do — Practise Together → You Do — Finish and Rehearse → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read our writing aloud well — with pace, pauses and eye contact.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Finishing & Reading Aloud → Warm-Up Bridge → Process (1 min) → I Do — The Reading Voice → We Do — Practise Together → You Do — Finish and Rehearse → Close → Learning Objectives"
       }
      ]
     },
@@ -1302,27 +1302,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Typing as a Publishing Skill",
-       "summary": "WALT: We are learning to type and save our published writing properly.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Review: Term 1 punctuation\nLength: ~24 minutes\nLesson flow: Launch: Typing as a Publishing Skill → Warm-Up Bridge → Process Check → I Do — Watch Me Publish → We Do — Filename and Location → You Do — Start Typing → Close → Learning Objectives"
+       "summary": "WALT: We are learning to type and save our published writing properly.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Review: Term 1 punctuation\nLength: ~24 minutes\nLesson flow: Launch: Typing as a Publishing Skill → Warm-Up Bridge → Process (1 min) → I Do — Watch Me Publish → We Do — Filename and Location → You Do — Start Typing → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Presentation & Proofing",
-       "summary": "WALT: We are learning to format a document for a reader and to use a spell-checker critically.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Review: Term 1 grammar\nLength: ~24 minutes\nLesson flow: Build Together: Presentation & Proofing → Warm-Up Bridge → Process Check → I Do — Font, Title, and Being the Boss of the Spell-Checker → We Do — Agree the Standard → You Do — Type and Format → Close → Learning Objectives"
+       "summary": "WALT: We are learning to format a document for a reader and to use a spell-checker critically.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Review: Term 1 grammar\nLength: ~24 minutes\nLesson flow: Build Together: Presentation & Proofing → Warm-Up Bridge → Process (1 min) → I Do — Font, Title, and Being the Boss of the Spell-Checker → We Do — Agree the Standard → You Do — Type and Format → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Final Proof & Print",
-       "summary": "WALT: We are learning to proofread a finished piece using a technique that catches what our eyes skip.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Review: Term 1 sentence types\nLength: ~24 minutes\nLesson flow: Stretch: Final Proof & Print → Warm-Up Bridge → Process Check → I Do — Read It Backwards → We Do — Partner Proof Protocol → You Do — Proof, Check, Print → Close → Learning Objectives"
+       "summary": "WALT: We are learning to proofread a finished piece using a technique that catches what our eyes skip.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Review: Term 1 sentence types\nLength: ~24 minutes\nLesson flow: Stretch: Final Proof & Print → Warm-Up Bridge → Process (1 min) → I Do — Read It Backwards → We Do — Partner Proof Protocol → You Do — Proof, Check, Print → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "The Celebration: Author's Chair",
-       "summary": "WALT: We are learning to give our writing to a real audience.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Full-passage edit using the Term 1 checklist\nLength: ~25 minutes\nLesson flow: The Celebration: Author's Chair → Warm-Up Bridge → Process Check → I Do — Set the Tone → We Do — The Audience's Job → You Do — Author's Chair Celebration → Close → Learning Objectives"
+       "summary": "WALT: We are learning to give our writing to a real audience.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Full-passage edit using the Term 1 checklist\nLength: ~25 minutes\nLesson flow: The Celebration: Author's Chair → Warm-Up Bridge → Process (1 min) → I Do — Set the Tone → We Do — The Audience's Job → You Do — Author's Chair Celebration → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Reflect: What Kind of Writer Am I Becoming?",
-       "summary": "WALT: We are learning to explain our writing process and to reflect on how we have grown as writers.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: What Kind of Writer Am I Becoming? → Warm-Up Bridge → Process Check → Process Spotlight — Assessment — can they explain it? → I Do — Reflect Honestly → We Do — What We Know About Narrative Now → You Do — The Writer's Reflection → Close"
+       "summary": "WALT: We are learning to explain our writing process and to reflect on how we have grown as writers.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: What Kind of Writer Am I Becoming? → Warm-Up Bridge → Process (6 min) → Process assessment — Assessment — can they explain it?→ I Do — Reflect Honestly → We Do — What We Know About Narrative Now → You Do — The Writer's Reflection → Close"
       }
      ]
     }
@@ -1337,27 +1337,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Story or Explanation?",
-       "summary": "WALT: We are learning what makes an explanation different from a story, and why the difference matters.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Tier 2 vocabulary: words for movement & action\nLength: ~24 minutes\nLesson flow: Launch: Story or Explanation? → Warm-Up Bridge → Process Check → I Do — Two Texts, One Topic → We Do — Build the Difference Chart → You Do — Wonder Bank, page one → Close → Learning Objectives"
+       "summary": "WALT: We are learning what makes an explanation different from a story, and why the difference matters.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Tier 2 vocabulary: words for movement & action\nLength: ~24 minutes\nLesson flow: Launch: Story or Explanation? → Warm-Up Bridge → Process (1 min) → I Do — Two Texts, One Topic → We Do — Build the Difference Chart → You Do — Wonder Bank, page one → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: How an Explanation Is Built",
-       "summary": "WALT: We are learning the shape of an explanation text: definition, sequence, and why it matters.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Nouns: collective & abstract\nLength: ~24 minutes\nLesson flow: Build Together: How an Explanation Is Built → Warm-Up Bridge → Process Check → I Do — Take a Text Apart → We Do — Label a Second Text Together → You Do — Label Your Own Copy → Close → Learning Objectives"
+       "summary": "WALT: We are learning the shape of an explanation text: definition, sequence, and why it matters.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Nouns: collective & abstract\nLength: ~24 minutes\nLesson flow: Build Together: How an Explanation Is Built → Warm-Up Bridge → Process (1 min) → I Do — Take a Text Apart → We Do — Label a Second Text Together → You Do — Label Your Own Copy → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Questions Worth Answering",
-       "summary": "WALT: We are learning to tell a thin question from a question worth explaining.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Simple sentences: action-verb focus\nLength: ~28 minutes\nLesson flow: Stretch: Questions Worth Answering → Warm-Up Bridge → Process Check → Process Spotlight — Cold recall — what survived the holidays → I Do — Thin, Fat, and Just Right → We Do — Sort the Wonder Bank → You Do — Audit and Grow Your Bank → Close"
+       "summary": "WALT: We are learning to tell a thin question from a question worth explaining.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Simple sentences: action-verb focus\nLength: ~28 minutes\nLesson flow: Stretch: Questions Worth Answering → Warm-Up Bridge → Process (2 min) → I Do — Thin, Fat, and Just Right → We Do — Sort the Wonder Bank → You Do — Audit and Grow Your Bank → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: The Explain-a-thon",
-       "summary": "WALT: We are learning that explaining something out loud shows us exactly which bits we don't understand yet.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Proofreading: capitals for proper nouns\nLength: ~24 minutes\nLesson flow: Write: The Explain-a-thon → Warm-Up Bridge → Process Check → I Do — Watch Me Fall Over → We Do — Agree the Listening Job → You Do — Explain-a-thon → Close → Learning Objectives"
+       "summary": "WALT: We are learning that explaining something out loud shows us exactly which bits we don't understand yet.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Proofreading: capitals for proper nouns\nLength: ~24 minutes\nLesson flow: Write: The Explain-a-thon → Warm-Up Bridge → Process (1 min) → I Do — Watch Me Fall Over → We Do — Agree the Listening Job → You Do — Explain-a-thon → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Meet the Audience",
-       "summary": "WALT: We are learning who we are writing for this term, and what they will need from us.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Meet the Audience → Warm-Up Bridge → Process Check → I Do — Announce the Audience → We Do — What Does a Year 3 Reader Need? → You Do — The Buddy Test on Someone Else's Writing → Close → Learning Objectives"
+       "summary": "WALT: We are learning who we are writing for this term, and what they will need from us.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Meet the Audience → Warm-Up Bridge → Process (1 min) → I Do — Announce the Audience → We Do — What Does a Year 3 Reader Need? → You Do — The Buddy Test on Someone Else's Writing → Close → Learning Objectives"
       }
      ]
     },
@@ -1367,27 +1367,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Where Facts Come From",
-       "summary": "WALT: We are learning to find information and to judge whether a source can be trusted.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Commas after fronted adverbials\nLength: ~28 minutes\nLesson flow: Launch: Where Facts Come From → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — what FILL means in a new genre → I Do — Three Sources, One Question → We Do — Build the Fact File Frame → You Do — Start the Fact File → Close"
+       "summary": "WALT: We are learning to find information and to judge whether a source can be trusted.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Commas after fronted adverbials\nLength: ~28 minutes\nLesson flow: Launch: Where Facts Come From → Warm-Up Bridge → Process (2 min) → I Do — Three Sources, One Question → We Do — Build the Fact File Frame → You Do — Start the Fact File → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Notes in Key Words",
-       "summary": "WALT: We are learning to reduce a paragraph of information down to a few key words.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Future tense: will & going to\nLength: ~24 minutes\nLesson flow: Build Together: Notes in Key Words → Warm-Up Bridge → Process Check → I Do — Six Words From a Paragraph → We Do — Reduce It Together → You Do — Reduce Your First Source → Close → Learning Objectives"
+       "summary": "WALT: We are learning to reduce a paragraph of information down to a few key words.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Future tense: will & going to\nLength: ~24 minutes\nLesson flow: Build Together: Notes in Key Words → Warm-Up Bridge → Process (1 min) → I Do — Six Words From a Paragraph → We Do — Reduce It Together → You Do — Reduce Your First Source → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Cover It and Say It",
-       "summary": "WALT: We are learning to put information into our own words, which proves we understand it.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Compound sentences: new contexts & conjunctions\nLength: ~24 minutes\nLesson flow: Stretch: Cover It and Say It → Warm-Up Bridge → Process Check → I Do — Cover It and Say It → We Do — Spot the Copying → You Do — Own-Words Pass → Close → Learning Objectives"
+       "summary": "WALT: We are learning to put information into our own words, which proves we understand it.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Compound sentences: new contexts & conjunctions\nLength: ~24 minutes\nLesson flow: Stretch: Cover It and Say It → Warm-Up Bridge → Process (1 min) → I Do — Cover It and Say It → We Do — Spot the Copying → You Do — Own-Words Pass → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Research Time",
-       "summary": "WALT: We are learning to work through our own research list independently.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Editing: fixing comma splices\nLength: ~23 minutes\nLesson flow: Write: Research Time → Warm-Up Bridge → Process Check → I Do — Working the List → We Do — Name Your First Hole → You Do — Independent Research → Close → Learning Objectives"
+       "summary": "WALT: We are learning to work through our own research list independently.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Editing: fixing comma splices\nLength: ~23 minutes\nLesson flow: Write: Research Time → Warm-Up Bridge → Process (1 min) → I Do — Working the List → We Do — Name Your First Hole → You Do — Independent Research → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Teach It in Sixty Seconds",
-       "summary": "WALT: We are learning to test our own understanding by teaching it to someone else.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~22 minutes\nLesson flow: Share & Reflect: Teach It in Sixty Seconds → Warm-Up Bridge → Process Check → I Do — The Sixty-Second Teach → We Do — Agree the Listener's Job → You Do — The Explain-a-thon, Round 2 → Close → Learning Objectives"
+       "summary": "WALT: We are learning to test our own understanding by teaching it to someone else.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~22 minutes\nLesson flow: Share & Reflect: Teach It in Sixty Seconds → Warm-Up Bridge → Process (1 min) → I Do — The Sixty-Second Teach → We Do — Agree the Listener's Job → You Do — The Explain-a-thon, Round 2 → Close → Learning Objectives"
       }
      ]
     },
@@ -1397,27 +1397,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Flow Chart",
-       "summary": "WALT: We are learning to sequence an explanation so each step causes the next.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Antonyms & shades of meaning\nLength: ~27 minutes\nLesson flow: Launch: The Flow Chart → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — what FIND means in a new genre → I Do — Arrows, Not a Story Arc → We Do — Fix a Scrambled Sequence → You Do — Build Your Flow Chart → Close"
+       "summary": "WALT: We are learning to sequence an explanation so each step causes the next.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Antonyms & shades of meaning\nLength: ~27 minutes\nLesson flow: Launch: The Flow Chart → Warm-Up Bridge → Process (2 min) → I Do — Arrows, Not a Story Arc → We Do — Fix a Scrambled Sequence → You Do — Build Your Flow Chart → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Definition Sentence",
-       "summary": "WALT: We are learning to open an explanation with one sentence that tells the reader exactly what we're explaining.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Subject–verb agreement: tricky cases\nLength: ~24 minutes\nLesson flow: Build Together: The Definition Sentence → Warm-Up Bridge → Process Check → I Do — Three Openings, One Winner → We Do — Write Definition Sentences Together → You Do — Your Definition Sentence → Close → Learning Objectives"
+       "summary": "WALT: We are learning to open an explanation with one sentence that tells the reader exactly what we're explaining.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Subject–verb agreement: tricky cases\nLength: ~24 minutes\nLesson flow: Build Together: The Definition Sentence → Warm-Up Bridge → Process (1 min) → I Do — Three Openings, One Winner → We Do — Write Definition Sentences Together → You Do — Your Definition Sentence → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Meet Your Buddy",
-       "summary": "WALT: We are learning what our real reader already knows, and what they will need us to explain.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Expanding sentences using \"when\" and \"because\"\nLength: ~24 minutes\nLesson flow: Stretch: Meet Your Buddy → Warm-Up Bridge → Process Check → I Do — Interview the Reader → We Do — Set Up the Interview → You Do — Interview and Audience Card → Close → Learning Objectives"
+       "summary": "WALT: We are learning what our real reader already knows, and what they will need us to explain.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Expanding sentences using \"when\" and \"because\"\nLength: ~24 minutes\nLesson flow: Stretch: Meet Your Buddy → Warm-Up Bridge → Process (1 min) → I Do — Interview the Reader → We Do — Set Up the Interview → You Do — Interview and Audience Card → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Rehearse the Sequence",
-       "summary": "WALT: We are learning to say our whole explanation aloud from our flow chart, and to fix what we hear.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing: upgrading bland verbs\nLength: ~24 minutes\nLesson flow: Write: Rehearse the Sequence → Warm-Up Bridge → Process Check → I Do — Rehearse and Catch Myself → We Do — The Listener Holds the Chart → You Do — Oral Rehearsal in Pairs → Close → Learning Objectives"
+       "summary": "WALT: We are learning to say our whole explanation aloud from our flow chart, and to fix what we hear.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing: upgrading bland verbs\nLength: ~24 minutes\nLesson flow: Write: Rehearse the Sequence → Warm-Up Bridge → Process (1 min) → I Do — Rehearse and Catch Myself → We Do — The Listener Holds the Chart → You Do — Oral Rehearsal in Pairs → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Spot the Missing Step",
-       "summary": "WALT: We are learning to find the gaps in someone else's plan before they write it up.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Spot the Missing Step → Warm-Up Bridge → Process Check → I Do — The Three Gallery Questions → We Do — Model on One Chart → You Do — Gallery Walk → Close → Learning Objectives"
+       "summary": "WALT: We are learning to find the gaps in someone else's plan before they write it up.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Spot the Missing Step → Warm-Up Bridge → Process (1 min) → I Do — The Three Gallery Questions → We Do — Model on One Chart → You Do — Gallery Walk → Close → Learning Objectives"
       }
      ]
     },
@@ -1427,27 +1427,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Title, Definition, and the Set-Up",
-       "summary": "WALT: We are learning to write an opening paragraph that defines the topic and sets the reader up.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Apostrophes for contraction\nLength: ~24 minutes\nLesson flow: Launch: Title, Definition, and the Set-Up → Warm-Up Bridge → Process Check → I Do — Build the Opening Paragraph → We Do — Title It → You Do — Title and Opening Paragraph → Close → Learning Objectives"
+       "summary": "WALT: We are learning to write an opening paragraph that defines the topic and sets the reader up.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Apostrophes for contraction\nLength: ~24 minutes\nLesson flow: Launch: Title, Definition, and the Set-Up → Warm-Up Bridge → Process (1 min) → I Do — Build the Opening Paragraph → We Do — Title It → You Do — Title and Opening Paragraph → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Non-Fiction Paragraphs",
-       "summary": "WALT: We are learning to build a paragraph with a topic sentence, detail sentences and a linking end.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Relative pronouns: who, which, that\nLength: ~24 minutes\nLesson flow: Build Together: Non-Fiction Paragraphs → Warm-Up Bridge → Process Check → I Do — One Step, One Paragraph → We Do — Build a Paragraph Together → You Do — Draft Two Paragraphs → Close → Learning Objectives"
+       "summary": "WALT: We are learning to build a paragraph with a topic sentence, detail sentences and a linking end.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Relative pronouns: who, which, that\nLength: ~24 minutes\nLesson flow: Build Together: Non-Fiction Paragraphs → Warm-Up Bridge → Process (1 min) → I Do — One Step, One Paragraph → We Do — Build a Paragraph Together → You Do — Draft Two Paragraphs → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The \"Every Time\" Voice",
-       "summary": "WALT: We are learning to write in the present tense with general nouns, so our explanation is true every time.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Topic sentences\nLength: ~26 minutes\nLesson flow: Stretch: The \"Every Time\" Voice → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall — quick-fire → I Do — Story Voice vs Explanation Voice → We Do — Convert It → You Do — The Every-Time Check → Close"
+       "summary": "WALT: We are learning to write in the present tense with general nouns, so our explanation is true every time.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Topic sentences\nLength: ~26 minutes\nLesson flow: Stretch: The \"Every Time\" Voice → Warm-Up Bridge → Process (2 min) → I Do — Story Voice vs Explanation Voice → We Do — Convert It → You Do — The Every-Time Check → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Drafting the Sequence",
-       "summary": "WALT: We are learning to keep a draft moving by working box by box through our plan.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing: removing unnecessary apostrophes\nLength: ~23 minutes\nLesson flow: Write: Drafting the Sequence → Warm-Up Bridge → Process Check → I Do — Reread the Last Paragraph First → We Do — Name Your Box → You Do — Independent Drafting + Conferences → Close → Learning Objectives"
+       "summary": "WALT: We are learning to keep a draft moving by working box by box through our plan.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing: removing unnecessary apostrophes\nLength: ~23 minutes\nLesson flow: Write: Drafting the Sequence → Warm-Up Bridge → Process (1 min) → I Do — Reread the Last Paragraph First → We Do — Name Your Box → You Do — Independent Drafting + Conferences → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Does It Follow?",
-       "summary": "WALT: We are learning to listen to an explanation and tell the writer exactly where we got lost.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Does It Follow? → Warm-Up Bridge → Process Check → I Do — \"I Got Lost\" Is a Gift → We Do — Practise on Me → You Do — Trios: Where Did You Get Lost? → Close → Learning Objectives"
+       "summary": "WALT: We are learning to listen to an explanation and tell the writer exactly where we got lost.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Does It Follow? → Warm-Up Bridge → Process (1 min) → I Do — \"I Got Lost\" Is a Gift → We Do — Practise on Me → You Do — Trios: Where Did You Get Lost? → Close → Learning Objectives"
       }
      ]
     },
@@ -1457,27 +1457,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Cause Words",
-       "summary": "WALT: We are learning to link steps with cause words instead of just listing them.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Brackets & dashes for extra information\nLength: ~25 minutes\nLesson flow: Launch: The Cause Words → Warm-Up Bridge → Process Check → I Do — \"And Then\" vs \"Because\" → We Do — Choose the Right Connective → You Do — Hunt Your \"And Thens\" → Close → Learning Objectives"
+       "summary": "WALT: We are learning to link steps with cause words instead of just listing them.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Brackets & dashes for extra information\nLength: ~25 minutes\nLesson flow: Launch: The Cause Words → Warm-Up Bridge → Process (1 min) → I Do — \"And Then\" vs \"Because\" → We Do — Choose the Right Connective → You Do — Hunt Your \"And Thens\" → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Explaining the Hard Words",
-       "summary": "WALT: We are learning to use the proper technical word AND explain it in the same sentence.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Comparative & superlative adjectives\nLength: ~24 minutes\nLesson flow: Build Together: Explaining the Hard Words → Warm-Up Bridge → Process Check → I Do — Three Ways to Define on the Move → We Do — Define These Live → You Do — Define Your Words → Close → Learning Objectives"
+       "summary": "WALT: We are learning to use the proper technical word AND explain it in the same sentence.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Comparative & superlative adjectives\nLength: ~24 minutes\nLesson flow: Build Together: Explaining the Hard Words → Warm-Up Bridge → Process (1 min) → I Do — Three Ways to Define on the Move → We Do — Define These Live → You Do — Define Your Words → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Sentences That Don't All Sound the Same",
-       "summary": "WALT: We are learning to combine and vary our sentences so an explanation doesn't become a list.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Combining short sentences for variety\nLength: ~25 minutes\nLesson flow: Stretch: Sentences That Don't All Sound the Same → Warm-Up Bridge → Process Check → I Do — Same Length, Same Shape, Same Boredom → We Do — Combine These → You Do — Vary Your Own → Close → Learning Objectives"
+       "summary": "WALT: We are learning to combine and vary our sentences so an explanation doesn't become a list.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Combining short sentences for variety\nLength: ~25 minutes\nLesson flow: Stretch: Sentences That Don't All Sound the Same → Warm-Up Bridge → Process (1 min) → I Do — Same Length, Same Shape, Same Boredom → We Do — Combine These → You Do — Vary Your Own → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: The Hard Middle",
-       "summary": "WALT: We are learning to keep going through the most difficult part of our explanation.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Peer editing: punctuation variety\nLength: ~24 minutes\nLesson flow: Write: The Hard Middle → Warm-Up Bridge → Process Check → I Do — Write the Hard Bit Badly First → We Do — Name Your Hardest Box → You Do — Sustained Drafting → Close → Learning Objectives"
+       "summary": "WALT: We are learning to keep going through the most difficult part of our explanation.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Peer editing: punctuation variety\nLength: ~24 minutes\nLesson flow: Write: The Hard Middle → Warm-Up Bridge → Process (1 min) → I Do — Write the Hard Bit Badly First → We Do — Name Your Hardest Box → You Do — Sustained Drafting → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Teach It to Your Buddy",
-       "summary": "WALT: We are learning that teaching something to a younger reader shows us exactly how clear our explanation is.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~25 minutes\nLesson flow: Share & Reflect: Teach It to Your Buddy → Warm-Up Bridge → Process Check → Process Spotlight — Teach the process to your buddy → I Do — Explaining to a Younger Listener → We Do — Agree the Buddy Protocol → You Do — Buddy Teaching → Close"
+       "summary": "WALT: We are learning that teaching something to a younger reader shows us exactly how clear our explanation is.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~25 minutes\nLesson flow: Share & Reflect: Teach It to Your Buddy → Warm-Up Bridge → Process (2 min) → I Do — Explaining to a Younger Listener → We Do — Agree the Buddy Protocol → You Do — Buddy Teaching → Close"
       }
      ]
     },
@@ -1487,27 +1487,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Diagrams That Do a Job",
-       "summary": "WALT: We are learning to draw a diagram that adds information our words cannot carry.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Greek & Latin roots in everyday words\nLength: ~24 minutes\nLesson flow: Launch: Diagrams That Do a Job → Warm-Up Bridge → Process Check → I Do — Decoration vs Diagram → We Do — What Would We Draw? → You Do — Draft Your Diagram → Close → Learning Objectives"
+       "summary": "WALT: We are learning to draw a diagram that adds information our words cannot carry.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Greek & Latin roots in everyday words\nLength: ~24 minutes\nLesson flow: Launch: Diagrams That Do a Job → Warm-Up Bridge → Process (1 min) → I Do — Decoration vs Diagram → We Do — What Would We Draw? → You Do — Draft Your Diagram → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Captions and Cross-References",
-       "summary": "WALT: We are learning to connect our diagram to our writing so they work as one text.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Adverbial phrases for time & manner\nLength: ~24 minutes\nLesson flow: Build Together: Captions and Cross-References → Warm-Up Bridge → Process Check → I Do — A Caption Is a Sentence With a Job → We Do — Write and Place → You Do — Caption and Cross-Reference → Close → Learning Objectives"
+       "summary": "WALT: We are learning to connect our diagram to our writing so they work as one text.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Adverbial phrases for time & manner\nLength: ~24 minutes\nLesson flow: Build Together: Captions and Cross-References → Warm-Up Bridge → Process (1 min) → I Do — A Caption Is a Sentence With a Job → We Do — Write and Place → You Do — Caption and Cross-Reference → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Why Does This Matter?",
-       "summary": "WALT: We are learning to finish an explanation with a statement that gives the reader something to keep.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Who / where / when phrases\nLength: ~27 minutes\nLesson flow: Stretch: Why Does This Matter? → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall + move the peg → I Do — Four Endings, One Winner → We Do — Write Three Endings → You Do — Your Closing Statement → Close"
+       "summary": "WALT: We are learning to finish an explanation with a statement that gives the reader something to keep.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Who / where / when phrases\nLength: ~27 minutes\nLesson flow: Stretch: Why Does This Matter? → Warm-Up Bridge → Process (2 min) → I Do — Four Endings, One Winner → We Do — Write Three Endings → You Do — Your Closing Statement → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Finish the Draft",
-       "summary": "WALT: We are learning to complete a whole explanation — finished, not perfect.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing: replacing overused words\nLength: ~25 minutes\nLesson flow: Write: Finish the Draft → Warm-Up Bridge → Process Check → I Do — The Goal, Plainly → We Do — What's Left? → You Do — The Long Write → Close → Learning Objectives"
+       "summary": "WALT: We are learning to complete a whole explanation — finished, not perfect.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing: replacing overused words\nLength: ~25 minutes\nLesson flow: Write: Finish the Draft → Warm-Up Bridge → Process (1 min) → I Do — The Goal, Plainly → We Do — What's Left? → You Do — The Long Write → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Build the Criteria",
-       "summary": "WALT: We are learning to decide what makes an explanation strong, and to judge our own against it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Build the Criteria → Warm-Up Bridge → Process Check → I Do — Name What's Next → We Do — Build \"What Makes a Strong Explanation\" → You Do — Best-Bit Share → Close → Learning Objectives"
+       "summary": "WALT: We are learning to decide what makes an explanation strong, and to judge our own against it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Build the Criteria → Warm-Up Bridge → Process (1 min) → I Do — Name What's Next → We Do — Build \"What Makes a Strong Explanation\" → You Do — Best-Bit Share → Close → Learning Objectives"
       }
      ]
     },
@@ -1517,27 +1517,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Strong Model, Weak Model",
-       "summary": "WALT: We are learning to judge an explanation against criteria, and to name exactly what is wrong with a weak one.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Colons to introduce lists\nLength: ~28 minutes\nLesson flow: Launch: Strong Model, Weak Model → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — what SHAPE means in a new genre → I Do — Annotate the Strong One → We Do — Diagnose the Weak One → You Do — Annotate the Strong Model → Close"
+       "summary": "WALT: We are learning to judge an explanation against criteria, and to name exactly what is wrong with a weak one.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Colons to introduce lists\nLength: ~28 minutes\nLesson flow: Launch: Strong Model, Weak Model → Warm-Up Bridge → Process (2 min) → I Do — Annotate the Strong One → We Do — Diagnose the Weak One → You Do — Annotate the Strong Model → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Marking Up Against the Criteria",
-       "summary": "WALT: We are learning to judge our own explanation honestly against the rubric.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Progressive tenses: past & present continuous\nLength: ~24 minutes\nLesson flow: Build Together: Marking Up Against the Criteria → Warm-Up Bridge → Process Check → I Do — Find a Fault in My Own Work → We Do — Glow and Grow the Weak Exemplar → You Do — Self-Analysis → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge our own explanation honestly against the rubric.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Progressive tenses: past & present continuous\nLength: ~24 minutes\nLesson flow: Build Together: Marking Up Against the Criteria → Warm-Up Bridge → Process (1 min) → I Do — Find a Fault in My Own Work → We Do — Glow and Grow the Weak Exemplar → You Do — Self-Analysis → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Clarity Audit",
-       "summary": "WALT: We are learning to audit our writing for unexplained words, missing steps and weak links.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Complex sentences: although, unless, while\nLength: ~24 minutes\nLesson flow: Stretch: The Clarity Audit → Warm-Up Bridge → Process Check → I Do — Three Colours, Three Passes → We Do — Audit a Shared Paragraph → You Do — Audit Two Paragraphs → Close → Learning Objectives"
+       "summary": "WALT: We are learning to audit our writing for unexplained words, missing steps and weak links.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Complex sentences: although, unless, while\nLength: ~24 minutes\nLesson flow: Stretch: The Clarity Audit → Warm-Up Bridge → Process (1 min) → I Do — Three Colours, Three Passes → We Do — Audit a Shared Paragraph → You Do — Audit Two Paragraphs → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Setting Two Goals",
-       "summary": "WALT: We are learning to choose the two changes that will help our reader most.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Editing: checking tense consistency\nLength: ~24 minutes\nLesson flow: Write: Setting Two Goals → Warm-Up Bridge → Process Check → I Do — Two Goals, Not Nine → We Do — What Are We All Finding? → You Do — Write Your Two Goals → Close → Learning Objectives"
+       "summary": "WALT: We are learning to choose the two changes that will help our reader most.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Editing: checking tense consistency\nLength: ~24 minutes\nLesson flow: Write: Setting Two Goals → Warm-Up Bridge → Process (1 min) → I Do — Two Goals, Not Nine → We Do — What Are We All Finding? → You Do — Write Your Two Goals → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Preparing for the Helping Circle",
-       "summary": "WALT: We are learning to ask for the feedback we actually need, and to receive it without defending.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process Check → Process Spotlight — Handover — SHAPE into SHARE → I Do — The One Sentence You Must Not Say → We Do — Fishbowl (7 min) → You Do — Choose Your Section and Your Question → Close"
+       "summary": "WALT: We are learning to ask for the feedback we actually need, and to receive it without defending.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process (2 min) → I Do — The One Sentence You Must Not Say → We Do — Fishbowl (7 min) → You Do — Choose Your Section and Your Question → Close"
       }
      ]
     },
@@ -1547,27 +1547,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Helping Circle, Day 1",
-       "summary": "WALT: We are learning to tell a writer clearly where we got lost, and what made sense.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Spelling: tricky high-frequency words\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — what SHARE means in a new genre → I Do — The Protocol, With the Genre Lens → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
+       "summary": "WALT: We are learning to tell a writer clearly where we got lost, and what made sense.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Spelling: tricky high-frequency words\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process (2 min) → I Do — The Protocol, With the Genre Lens → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
       },
       {
        "day": "Tuesday",
        "title": "Circle Day 2 + The No-Paper Test",
-       "summary": "WALT: We are learning that if we can explain it without our paper, we understand it — and if we can't, we don't.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Prepositions of direction & movement\nLength: ~24 minutes\nLesson flow: Circle Day 2 + The No-Paper Test → Warm-Up Bridge → Process Check → I Do — The No-Paper Test → We Do — Regroup → You Do — Circle Round 2, then the No-Paper Test → Close → Learning Objectives"
+       "summary": "WALT: We are learning that if we can explain it without our paper, we understand it — and if we can't, we don't.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Prepositions of direction & movement\nLength: ~24 minutes\nLesson flow: Circle Day 2 + The No-Paper Test → Warm-Up Bridge → Process (1 min) → I Do — The No-Paper Test → We Do — Regroup → You Do — Circle Round 2, then the No-Paper Test → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Turning Feedback Into a Plan",
-       "summary": "WALT: We are learning to sort feedback and decide, as the author, what to act on.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Making vague sentences specific\nLength: ~24 minutes\nLesson flow: Stretch: Turning Feedback Into a Plan → Warm-Up Bridge → Process Check → I Do — Triage → We Do — Sort a Sample Set → You Do — Your Revision Plan → Close → Learning Objectives"
+       "summary": "WALT: We are learning to sort feedback and decide, as the author, what to act on.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Making vague sentences specific\nLength: ~24 minutes\nLesson flow: Stretch: Turning Feedback Into a Plan → Warm-Up Bridge → Process (1 min) → I Do — Triage → We Do — Sort a Sample Set → You Do — Your Revision Plan → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Targeted Revision Workshops",
-       "summary": "WALT: We are learning the four revision moves: add, cut, reorder and replace.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Editing: strengthening openings\nLength: ~24 minutes\nLesson flow: Write: Targeted Revision Workshops → Warm-Up Bridge → Process Check → I Do — Four Moves, Four Signals → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
+       "summary": "WALT: We are learning the four revision moves: add, cut, reorder and replace.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Editing: strengthening openings\nLength: ~24 minutes\nLesson flow: Write: Targeted Revision Workshops → Warm-Up Bridge → Process (1 min) → I Do — Four Moves, Four Signals → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Before and After",
-       "summary": "WALT: We are learning to see and describe the difference our revision made to a reader.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Before and After → Warm-Up Bridge → Process Check → I Do — Before, After, Move → We Do — What Changed? → You Do — Before/After Share → Close → Learning Objectives"
+       "summary": "WALT: We are learning to see and describe the difference our revision made to a reader.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Before and After → Warm-Up Bridge → Process (1 min) → I Do — Before, After, Move → We Do — What Changed? → You Do — Before/After Share → Close → Learning Objectives"
       }
      ]
     },
@@ -1577,27 +1577,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Real Second Draft",
-       "summary": "WALT: We are learning to rewrite a section for our reader rather than patching words in the old one.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Alliteration & assonance\nLength: ~24 minutes\nLesson flow: Launch: The Real Second Draft → Warm-Up Bridge → Process Check → I Do — Cover It and Write It Again → We Do — Which Is Clearer, and Why? → You Do — Second Draft Begins → Close → Learning Objectives"
+       "summary": "WALT: We are learning to rewrite a section for our reader rather than patching words in the old one.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Alliteration & assonance\nLength: ~24 minutes\nLesson flow: Launch: The Real Second Draft → Warm-Up Bridge → Process (1 min) → I Do — Cover It and Write It Again → We Do — Which Is Clearer, and Why? → You Do — Second Draft Begins → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Flow and the Dangerous \"It\"",
-       "summary": "WALT: We are learning to link paragraphs smoothly and to make sure every pronoun points at something clear.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Coordinating vs subordinating conjunctions: review\nLength: ~24 minutes\nLesson flow: Build Together: Flow and the Dangerous \"It\" → Warm-Up Bridge → Process Check → I Do — Hunt the Homeless \"It\" → We Do — Smooth a Choppy Passage → You Do — Changes 2 and 3, then the Whisper Read → Close → Learning Objectives"
+       "summary": "WALT: We are learning to link paragraphs smoothly and to make sure every pronoun points at something clear.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Coordinating vs subordinating conjunctions: review\nLength: ~24 minutes\nLesson flow: Build Together: Flow and the Dangerous \"It\" → Warm-Up Bridge → Process (1 min) → I Do — Hunt the Homeless \"It\" → We Do — Smooth a Choppy Passage → You Do — Changes 2 and 3, then the Whisper Read → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Four-Pass Edit",
-       "summary": "WALT: We are learning to edit in separate passes — one thing at a time.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Paragraph cohesion: pronouns as linking devices\nLength: ~27 minutes\nLesson flow: Stretch: The Four-Pass Edit → Warm-Up Bridge → Process Check → Process Spotlight — The cycle — and where a confused reader sends you → I Do — One Pass Per Thing → We Do — Four Passes Together → You Do — Edit Your Own → Close"
+       "summary": "WALT: We are learning to edit in separate passes — one thing at a time.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Paragraph cohesion: pronouns as linking devices\nLength: ~27 minutes\nLesson flow: Stretch: The Four-Pass Edit → Warm-Up Bridge → Process (2 min) → I Do — One Pass Per Thing → We Do — Four Passes Together → You Do — Edit Your Own → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Best Copy and Final Diagram",
-       "summary": "WALT: We are learning to present finished information writing carefully, including a clear labelled diagram.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Editing: identifying weak sentence openings\nLength: ~26 minutes\nLesson flow: Write: Best Copy and Final Diagram → Warm-Up Bridge → Process Check → I Do — The Presentation Standard → We Do — Agree the Checklist → You Do — Best Copy Into Writing Books → Close → Learning Objectives"
+       "summary": "WALT: We are learning to present finished information writing carefully, including a clear labelled diagram.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Editing: identifying weak sentence openings\nLength: ~26 minutes\nLesson flow: Write: Best Copy and Final Diagram → Warm-Up Bridge → Process (1 min) → I Do — The Presentation Standard → We Do — Agree the Checklist → You Do — Best Copy Into Writing Books → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Rehearse for Your Buddy",
-       "summary": "WALT: We are learning to read an explanation aloud so a younger listener can follow it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Rehearse for Your Buddy → Warm-Up Bridge → Process Check → I Do — Reading to a Younger Listener → We Do — Practise the Pauses → You Do — Finish and Rehearse → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read an explanation aloud so a younger listener can follow it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Rehearse for Your Buddy → Warm-Up Bridge → Process (1 min) → I Do — Reading to a Younger Listener → We Do — Practise the Pauses → You Do — Finish and Rehearse → Close → Learning Objectives"
       }
      ]
     },
@@ -1607,27 +1607,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Typing and Saving",
-       "summary": "WALT: We are learning to type and save our published explanation properly.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Review: Term 2 punctuation\nLength: ~24 minutes\nLesson flow: Launch: Typing and Saving → Warm-Up Bridge → Process Check → I Do — Title, Save, Type → We Do — Filename and Folder → You Do — Start Typing → Close → Learning Objectives"
+       "summary": "WALT: We are learning to type and save our published explanation properly.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Review: Term 2 punctuation\nLength: ~24 minutes\nLesson flow: Launch: Typing and Saving → Warm-Up Bridge → Process (1 min) → I Do — Title, Save, Type → We Do — Filename and Folder → You Do — Start Typing → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Presentation and the Diagram",
-       "summary": "WALT: We are learning to format an information text so a reader can navigate it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Review: Term 2 grammar\nLength: ~24 minutes\nLesson flow: Build Together: Presentation and the Diagram → Warm-Up Bridge → Process Check → I Do — Format, and Overrule the Computer → We Do — Agree the Standard → You Do — Type and Format → Close → Learning Objectives"
+       "summary": "WALT: We are learning to format an information text so a reader can navigate it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Review: Term 2 grammar\nLength: ~24 minutes\nLesson flow: Build Together: Presentation and the Diagram → Warm-Up Bridge → Process (1 min) → I Do — Format, and Overrule the Computer → We Do — Agree the Standard → You Do — Type and Format → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Final Proof and Rehearsal",
-       "summary": "WALT: We are learning to proofread a finished text and to prepare to present it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Review: Term 2 sentence structures\nLength: ~24 minutes\nLesson flow: Stretch: Final Proof and Rehearsal → Warm-Up Bridge → Process Check → I Do — Read It Backwards → We Do — Partner Proof and Pause Plan → You Do — Proof, Check, Print, Rehearse → Close → Learning Objectives"
+       "summary": "WALT: We are learning to proofread a finished text and to prepare to present it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Review: Term 2 sentence structures\nLength: ~24 minutes\nLesson flow: Stretch: Final Proof and Rehearsal → Warm-Up Bridge → Process (1 min) → I Do — Read It Backwards → We Do — Partner Proof and Pause Plan → You Do — Proof, Check, Print, Rehearse → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "The Celebration: Reading to Your Buddy",
-       "summary": "WALT: We are learning to present our explanation to a real reader and find out whether it worked.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Full-passage edit: Term 2 checklist\nLength: ~25 minutes\nLesson flow: The Celebration: Reading to Your Buddy → Warm-Up Bridge → Process Check → I Do — Set It Up as an Event → We Do — The Presenter's Job → You Do — Present to Your Buddy → Close → Learning Objectives"
+       "summary": "WALT: We are learning to present our explanation to a real reader and find out whether it worked.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Full-passage edit: Term 2 checklist\nLength: ~25 minutes\nLesson flow: The Celebration: Reading to Your Buddy → Warm-Up Bridge → Process (1 min) → I Do — Set It Up as an Event → We Do — The Presenter's Job → You Do — Present to Your Buddy → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Reflect: Same Process, New Genre",
-       "summary": "WALT: We are learning to explain our writing process and how it changed between a story and an explanation.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: Same Process, New Genre → Warm-Up Bridge → Process Check → Process Spotlight — Assessment — explain it, and explain what changed → I Do — What Was Different This Term → We Do — Two Charts, Side by Side → You Do — The Writer's Reflection → Close"
+       "summary": "WALT: We are learning to explain our writing process and how it changed between a story and an explanation.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: Same Process, New Genre → Warm-Up Bridge → Process (6 min) → Process assessment — Assessment — explain it, and explain what changed→ I Do — What Was Different This Term → We Do — Two Charts, Side by Side → You Do — The Writer's Reflection → Close"
       }
      ]
     }
@@ -1642,27 +1642,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Persuasion Is Everywhere",
-       "summary": "WALT: We are learning to recognise when a text is trying to change our minds, and how it is doing it.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Similes for vivid comparison\nLength: ~24 minutes\nLesson flow: Launch: Persuasion Is Everywhere → Warm-Up Bridge → Process Check → I Do — Three Texts, One Question → We Do — Build the \"How Persuasion Works\" Chart → You Do — The Issue Bank → Close → Learning Objectives"
+       "summary": "WALT: We are learning to recognise when a text is trying to change our minds, and how it is doing it.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Similes for vivid comparison\nLength: ~24 minutes\nLesson flow: Launch: Persuasion Is Everywhere → Warm-Up Bridge → Process (1 min) → I Do — Three Texts, One Question → We Do — Build the \"How Persuasion Works\" Chart → You Do — The Issue Bank → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: How a Speech Works",
-       "summary": "WALT: We are learning how a spoken argument is built, and how it is different from a written one.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Punctuating direct speech\nLength: ~24 minutes\nLesson flow: Build Together: How a Speech Works → Warm-Up Bridge → Process Check → I Do — Watch It Twice → We Do — Speech vs Written Argument → You Do — Grow the Issue Bank → Close → Learning Objectives"
+       "summary": "WALT: We are learning how a spoken argument is built, and how it is different from a written one.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Punctuating direct speech\nLength: ~24 minutes\nLesson flow: Build Together: How a Speech Works → Warm-Up Bridge → Process (1 min) → I Do — Watch It Twice → We Do — Speech vs Written Argument → You Do — Grow the Issue Bank → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Complaint or Argument?",
-       "summary": "WALT: We are learning the difference between complaining about something and arguing for a change.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Sentence openers: -ing clauses\nLength: ~28 minutes\nLesson flow: Stretch: Complaint or Argument? → Warm-Up Bridge → Process Check → Process Spotlight — Cold recall — third time, no warning → I Do — Same Feeling, Two Versions → We Do — Upgrade the Complaints → You Do — Upgrade Your Own → Close"
+       "summary": "WALT: We are learning the difference between complaining about something and arguing for a change.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Sentence openers: -ing clauses\nLength: ~28 minutes\nLesson flow: Stretch: Complaint or Argument? → Warm-Up Bridge → Process (2 min) → I Do — Same Feeling, Two Versions → We Do — Upgrade the Complaints → You Do — Upgrade Your Own → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: The 30-Second Case",
-       "summary": "WALT: We are learning to state a case out loud, briefly, and to hear where it is weak.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Editing: show, don't tell\nLength: ~24 minutes\nLesson flow: Write: The 30-Second Case → Warm-Up Bridge → Process Check → I Do — Thirty Seconds, Standing Up → We Do — The Listener's Job → You Do — Stand and State It → Close → Learning Objectives"
+       "summary": "WALT: We are learning to state a case out loud, briefly, and to hear where it is weak.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Editing: show, don't tell\nLength: ~24 minutes\nLesson flow: Write: The 30-Second Case → Warm-Up Bridge → Process (1 min) → I Do — Thirty Seconds, Standing Up → We Do — The Listener's Job → You Do — Stand and State It → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Whose Voice, and For Whom?",
-       "summary": "WALT: We are learning that persuasive writing is a way of serving people, not just winning.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Whose Voice, and For Whom? → Warm-Up Bridge → Process Check → I Do — Speaking Up for Someone Else → We Do — Who Does This Serve? → You Do — Shortlist and Reflect → Close → Learning Objectives"
+       "summary": "WALT: We are learning that persuasive writing is a way of serving people, not just winning.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Whose Voice, and For Whom? → Warm-Up Bridge → Process (1 min) → I Do — Speaking Up for Someone Else → We Do — Who Does This Serve? → You Do — Shortlist and Reflect → Close → Learning Objectives"
       }
      ]
     },
@@ -1672,27 +1672,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Opinion, Reason, Evidence",
-       "summary": "WALT: We are learning to tell the difference between an opinion, a reason and evidence.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Personification\nLength: ~28 minutes\nLesson flow: Launch: Opinion, Reason, Evidence → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — FILL when you're arguing → I Do — The Three-Layer Test → We Do — Sort and Supply → You Do — Start the Case File → Close"
+       "summary": "WALT: We are learning to tell the difference between an opinion, a reason and evidence.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Personification\nLength: ~28 minutes\nLesson flow: Launch: Opinion, Reason, Evidence → Warm-Up Bridge → Process (2 min) → I Do — The Three-Layer Test → We Do — Sort and Supply → You Do — Start the Case File → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Four Kinds of Evidence",
-       "summary": "WALT: We are learning the four kinds of evidence and which one suits our argument.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Active and passive voice\nLength: ~24 minutes\nLesson flow: Build Together: Four Kinds of Evidence → Warm-Up Bridge → Process Check → I Do — Number, Example, Expert, Story → We Do — Find Four for One Reason → You Do — Plan Your Evidence Hunt → Close → Learning Objectives"
+       "summary": "WALT: We are learning the four kinds of evidence and which one suits our argument.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Active and passive voice\nLength: ~24 minutes\nLesson flow: Build Together: Four Kinds of Evidence → Warm-Up Bridge → Process (1 min) → I Do — Number, Example, Expert, Story → We Do — Find Four for One Reason → You Do — Plan Your Evidence Hunt → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Other Side",
-       "summary": "WALT: We are learning to find the strongest argument against us, and to take it seriously.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Joining ideas with semicolons\nLength: ~25 minutes\nLesson flow: Stretch: The Other Side → Warm-Up Bridge → Process Check → I Do — Argue Against Myself → We Do — Steelman It → You Do — The Opposition Page → Close → Learning Objectives"
+       "summary": "WALT: We are learning to find the strongest argument against us, and to take it seriously.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Joining ideas with semicolons\nLength: ~25 minutes\nLesson flow: Stretch: The Other Side → Warm-Up Bridge → Process (1 min) → I Do — Argue Against Myself → We Do — Steelman It → You Do — The Opposition Page → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Evidence Hunt",
-       "summary": "WALT: We are learning to gather our own evidence and record where it came from.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Editing dialogue punctuation\nLength: ~25 minutes\nLesson flow: Write: Evidence Hunt → Warm-Up Bridge → Process Check → I Do — Count It Yourself → We Do — Name Your Job → You Do — Gather → Close → Learning Objectives"
+       "summary": "WALT: We are learning to gather our own evidence and record where it came from.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Editing dialogue punctuation\nLength: ~25 minutes\nLesson flow: Write: Evidence Hunt → Warm-Up Bridge → Process (1 min) → I Do — Count It Yourself → We Do — Name Your Job → You Do — Gather → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: The Case Test",
-       "summary": "WALT: We are learning to test whether our case would stand up to someone who disagrees.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The Case Test → Warm-Up Bridge → Process Check → I Do — Polite and Relentless → We Do — Practise on Me → You Do — The Case Test, in Trios → Close → Learning Objectives"
+       "summary": "WALT: We are learning to test whether our case would stand up to someone who disagrees.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The Case Test → Warm-Up Bridge → Process (1 min) → I Do — Polite and Relentless → We Do — Practise on Me → You Do — The Case Test, in Trios → Close → Learning Objectives"
       }
      ]
     },
@@ -1702,27 +1702,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Yes-Test",
-       "summary": "WALT: We are learning to choose an audience who could actually grant what we are asking for.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Metaphors\nLength: ~28 minutes\nLesson flow: Launch: The Yes-Test → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — FIND when you're arguing → I Do — Three Audiences, Three Versions → We Do — Run the Yes-Test → You Do — Choose and Commit → Close"
+       "summary": "WALT: We are learning to choose an audience who could actually grant what we are asking for.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Metaphors\nLength: ~28 minutes\nLesson flow: Launch: The Yes-Test → Warm-Up Bridge → Process (2 min) → I Do — Three Audiences, Three Versions → We Do — Run the Yes-Test → You Do — Choose and Commit → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Claim Sentence",
-       "summary": "WALT: We are learning to write one clear sentence that states our position and our request.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Modal verbs\nLength: ~24 minutes\nLesson flow: Build Together: The Claim Sentence → Warm-Up Bridge → Process Check → I Do — How Hard Should I Push? → We Do — Write Claims Together → You Do — Your Claim Sentence → Close → Learning Objectives"
+       "summary": "WALT: We are learning to write one clear sentence that states our position and our request.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Modal verbs\nLength: ~24 minutes\nLesson flow: Build Together: The Claim Sentence → Warm-Up Bridge → Process (1 min) → I Do — How Hard Should I Push? → We Do — Write Claims Together → You Do — Your Claim Sentence → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Building the Plan",
-       "summary": "WALT: We are learning to order our reasons so the argument gets stronger as it goes.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Sentence openers: -ed clauses\nLength: ~24 minutes\nLesson flow: Stretch: Building the Plan → Warm-Up Bridge → Process Check → I Do — Save the Best for Last → We Do — Order Someone's Reasons → You Do — The Four-Box Plan → Close → Learning Objectives"
+       "summary": "WALT: We are learning to order our reasons so the argument gets stronger as it goes.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Sentence openers: -ed clauses\nLength: ~24 minutes\nLesson flow: Stretch: Building the Plan → Warm-Up Bridge → Process (1 min) → I Do — Save the Best for Last → We Do — Order Someone's Reasons → You Do — The Four-Box Plan → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Rehearse It on a Real \"No\"",
-       "summary": "WALT: We are learning to test our argument aloud on someone playing the person who could refuse.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing for active voice\nLength: ~24 minutes\nLesson flow: Write: Rehearse It on a Real \"No\" → Warm-Up Bridge → Process Check → I Do — Get Told No → We Do — How to Play the Audience → You Do — Rehearse and Revise → Close → Learning Objectives"
+       "summary": "WALT: We are learning to test our argument aloud on someone playing the person who could refuse.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing for active voice\nLength: ~24 minutes\nLesson flow: Write: Rehearse It on a Real \"No\" → Warm-Up Bridge → Process (1 min) → I Do — Get Told No → We Do — How to Play the Audience → You Do — Rehearse and Revise → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Would You Say Yes?",
-       "summary": "WALT: We are learning to judge whether an argument would actually persuade its audience.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Would You Say Yes? → Warm-Up Bridge → Process Check → I Do — The Three Gallery Questions → We Do — Model on One Plan → You Do — Gallery Walk → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge whether an argument would actually persuade its audience.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Would You Say Yes? → Warm-Up Bridge → Process (1 min) → I Do — The Three Gallery Questions → We Do — Model on One Plan → You Do — Gallery Walk → Close → Learning Objectives"
       }
      ]
     },
@@ -1732,27 +1732,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Four Ways to Open",
-       "summary": "WALT: We are learning to open a persuasive piece in a way that makes the audience want to keep listening.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Connectives for persuasive writing\nLength: ~24 minutes\nLesson flow: Launch: Four Ways to Open → Warm-Up Bridge → Process Check → I Do — Four Openings, One Argument → We Do — Rescue a Weak Opening → You Do — Write Three Openings → Close → Learning Objectives"
+       "summary": "WALT: We are learning to open a persuasive piece in a way that makes the audience want to keep listening.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Connectives for persuasive writing\nLength: ~24 minutes\nLesson flow: Launch: Four Ways to Open → Warm-Up Bridge → Process (1 min) → I Do — Four Openings, One Argument → We Do — Rescue a Weak Opening → You Do — Write Three Openings → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Signposting the Argument",
-       "summary": "WALT: We are learning to tell our audience where the argument is going, so they can follow it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Coordinating vs subordinating conjunctions\nLength: ~24 minutes\nLesson flow: Build Together: Signposting the Argument → Warm-Up Bridge → Process Check → I Do — Tell Them the Plan → We Do — Build the Signpost Bank → You Do — Signpost Your Argument → Close → Learning Objectives"
+       "summary": "WALT: We are learning to tell our audience where the argument is going, so they can follow it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Coordinating vs subordinating conjunctions\nLength: ~24 minutes\nLesson flow: Build Together: Signposting the Argument → Warm-Up Bridge → Process (1 min) → I Do — Tell Them the Plan → We Do — Build the Signpost Bank → You Do — Signpost Your Argument → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: PEEL",
-       "summary": "WALT: We are learning to build a paragraph that makes a point, proves it, explains it and links on.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: PEEL paragraphs for persuasive writing\nLength: ~26 minutes\nLesson flow: Stretch: PEEL → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall — quick-fire → I Do — All Four Jobs → We Do — Build a PEEL Together → You Do — Your First PEEL → Close"
+       "summary": "WALT: We are learning to build a paragraph that makes a point, proves it, explains it and links on.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: PEEL paragraphs for persuasive writing\nLength: ~26 minutes\nLesson flow: Stretch: PEEL → Warm-Up Bridge → Process (2 min) → I Do — All Four Jobs → We Do — Build a PEEL Together → You Do — Your First PEEL → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Drafting the Opening and Reason One",
-       "summary": "WALT: We are learning to draft steadily from a plan, keeping our audience in mind.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing PEEL paragraphs\nLength: ~23 minutes\nLesson flow: Write: Drafting the Opening and Reason One → Warm-Up Bridge → Process Check → I Do — Read Your Audience Card First → We Do — Name Your Box → You Do — Draft → Close → Learning Objectives"
+       "summary": "WALT: We are learning to draft steadily from a plan, keeping our audience in mind.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing PEEL paragraphs\nLength: ~23 minutes\nLesson flow: Write: Drafting the Opening and Reason One → Warm-Up Bridge → Process (1 min) → I Do — Read Your Audience Card First → We Do — Name Your Box → You Do — Draft → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Openings, Standing Up",
-       "summary": "WALT: We are learning to read our work aloud standing up, and to give specific feedback on what convinced us.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Openings, Standing Up → Warm-Up Bridge → Process Check → I Do — Stand, Breathe, Look Up → We Do — Specific Praise Only → You Do — Openings Author's Chair → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read our work aloud standing up, and to give specific feedback on what convinced us.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Openings, Standing Up → Warm-Up Bridge → Process (1 min) → I Do — Stand, Breathe, Look Up → We Do — Specific Praise Only → You Do — Openings Author's Chair → Close → Learning Objectives"
       }
      ]
     },
@@ -1762,27 +1762,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Words That Carry Weight",
-       "summary": "WALT: We are learning to choose words whose connotation supports our argument, without exaggerating.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Connotation: positive vs negative word choice\nLength: ~24 minutes\nLesson flow: Launch: Words That Carry Weight → Warm-Up Bridge → Process Check → I Do — Same Fact, Three Temperatures → We Do — Turn the Dial → You Do — Warm Up Your Draft → Close → Learning Objectives"
+       "summary": "WALT: We are learning to choose words whose connotation supports our argument, without exaggerating.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Connotation: positive vs negative word choice\nLength: ~24 minutes\nLesson flow: Launch: Words That Carry Weight → Warm-Up Bridge → Process (1 min) → I Do — Same Fact, Three Temperatures → We Do — Turn the Dial → You Do — Warm Up Your Draft → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Putting Evidence Into Sentences",
-       "summary": "WALT: We are learning to weave evidence into our writing so it reads as part of the argument.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Nominalisation\nLength: ~24 minutes\nLesson flow: Build Together: Putting Evidence Into Sentences → Warm-Up Bridge → Process Check → I Do — Dumped vs Woven → We Do — Weave These → You Do — Weave Your Own → Close → Learning Objectives"
+       "summary": "WALT: We are learning to weave evidence into our writing so it reads as part of the argument.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Nominalisation\nLength: ~24 minutes\nLesson flow: Build Together: Putting Evidence Into Sentences → Warm-Up Bridge → Process (1 min) → I Do — Dumped vs Woven → We Do — Weave These → You Do — Weave Your Own → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: So What?",
-       "summary": "WALT: We are learning to explain what our evidence means for the person we are trying to convince.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Cause and effect sentences\nLength: ~24 minutes\nLesson flow: Stretch: So What? → Warm-Up Bridge → Process Check → I Do — The So-What Ladder → We Do — Ladder Together → You Do — Ladder Your Reasons → Close → Learning Objectives"
+       "summary": "WALT: We are learning to explain what our evidence means for the person we are trying to convince.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Cause and effect sentences\nLength: ~24 minutes\nLesson flow: Stretch: So What? → Warm-Up Bridge → Process (1 min) → I Do — The So-What Ladder → We Do — Ladder Together → You Do — Ladder Your Reasons → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Reasons Two and Three",
-       "summary": "WALT: We are learning to sustain an argument across several well-built paragraphs.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing for formal register\nLength: ~24 minutes\nLesson flow: Write: Reasons Two and Three → Warm-Up Bridge → Process Check → I Do — Read the Card, Then the Last Paragraph → We Do — Name Your Reason → You Do — Sustained Drafting → Close → Learning Objectives"
+       "summary": "WALT: We are learning to sustain an argument across several well-built paragraphs.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing for formal register\nLength: ~24 minutes\nLesson flow: Write: Reasons Two and Three → Warm-Up Bridge → Process (1 min) → I Do — Read the Card, Then the Last Paragraph → We Do — Name Your Reason → You Do — Sustained Drafting → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Were You Convinced?",
-       "summary": "WALT: We are learning to listen to an argument and say honestly whether it moved us, and where it didn't.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~25 minutes\nLesson flow: Share & Reflect: Were You Convinced? → Warm-Up Bridge → Process Check → Process Spotlight — Three genres, one process → I Do — The Two Feedback Sentences → We Do — Practise on Me → You Do — Trios, Standing → Close"
+       "summary": "WALT: We are learning to listen to an argument and say honestly whether it moved us, and where it didn't.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~25 minutes\nLesson flow: Share & Reflect: Were You Convinced? → Warm-Up Bridge → Process (2 min) → I Do — The Two Feedback Sentences → We Do — Practise on Me → You Do — Trios, Standing → Close"
       }
      ]
     },
@@ -1792,27 +1792,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Concede and Turn",
-       "summary": "WALT: We are learning to name the strongest objection fairly and then answer it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Formal vs informal register\nLength: ~24 minutes\nLesson flow: Launch: Concede and Turn → Warm-Up Bridge → Process Check → I Do — Three Ways to Handle an Objection → We Do — Concede and Turn, Together → You Do — Your Counter-Argument Paragraph → Close → Learning Objectives"
+       "summary": "WALT: We are learning to name the strongest objection fairly and then answer it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Formal vs informal register\nLength: ~24 minutes\nLesson flow: Launch: Concede and Turn → Warm-Up Bridge → Process (1 min) → I Do — Three Ways to Handle an Objection → We Do — Concede and Turn, Together → You Do — Your Counter-Argument Paragraph → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Ask",
-       "summary": "WALT: We are learning to finish with a call to action that is specific, small and possible.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Reported (indirect) speech\nLength: ~24 minutes\nLesson flow: Build Together: The Ask → Warm-Up Bridge → Process Check → I Do — Four Endings, One Winner → We Do — Shrink the Ask → You Do — Write Your Call to Action → Close → Learning Objectives"
+       "summary": "WALT: We are learning to finish with a call to action that is specific, small and possible.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Reported (indirect) speech\nLength: ~24 minutes\nLesson flow: Build Together: The Ask → Warm-Up Bridge → Process (1 min) → I Do — Four Endings, One Winner → We Do — Shrink the Ask → You Do — Write Your Call to Action → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Rhythm and the Rule of Three",
-       "summary": "WALT: We are learning to use sentence rhythm and repetition so our words are remembered.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Balancing sentence rhythm\nLength: ~27 minutes\nLesson flow: Stretch: Rhythm and the Rule of Three → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall + move the peg → I Do — Three, and Then a Short One → We Do — Build Some Threes → You Do — One Memorable Line → Close"
+       "summary": "WALT: We are learning to use sentence rhythm and repetition so our words are remembered.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Balancing sentence rhythm\nLength: ~27 minutes\nLesson flow: Stretch: Rhythm and the Rule of Three → Warm-Up Bridge → Process (2 min) → I Do — Three, and Then a Short One → We Do — Build Some Threes → You Do — One Memorable Line → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Finish the Draft",
-       "summary": "WALT: We are learning to complete a whole argument — finished, not perfect.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing for cohesion\nLength: ~25 minutes\nLesson flow: Write: Finish the Draft → Warm-Up Bridge → Process Check → I Do — The Goal, Plainly → We Do — What's Missing? → You Do — The Long Write → Close → Learning Objectives"
+       "summary": "WALT: We are learning to complete a whole argument — finished, not perfect.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing for cohesion\nLength: ~25 minutes\nLesson flow: Write: Finish the Draft → Warm-Up Bridge → Process (1 min) → I Do — The Goal, Plainly → We Do — What's Missing? → You Do — The Long Write → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Build the Criteria",
-       "summary": "WALT: We are learning to decide what makes an argument strong, and to judge our own against it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Build the Criteria → Warm-Up Bridge → Process Check → I Do — Name What's Next → We Do — Build \"What Makes a Strong Argument\" → You Do — Best-Line Share → Close → Learning Objectives"
+       "summary": "WALT: We are learning to decide what makes an argument strong, and to judge our own against it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Build the Criteria → Warm-Up Bridge → Process (1 min) → I Do — Name What's Next → We Do — Build \"What Makes a Strong Argument\" → You Do — Best-Line Share → Close → Learning Objectives"
       }
      ]
     },
@@ -1822,27 +1822,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Strong Model, Weak Model",
-       "summary": "WALT: We are learning to judge a persuasive text against criteria and name exactly why a weak one fails.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Onomatopoeia\nLength: ~28 minutes\nLesson flow: Launch: Strong Model, Weak Model → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — SHAPE when you're arguing → I Do — Annotate the Strong One → We Do — Diagnose the Weak One → You Do — Annotate the Strong Model → Close"
+       "summary": "WALT: We are learning to judge a persuasive text against criteria and name exactly why a weak one fails.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Onomatopoeia\nLength: ~28 minutes\nLesson flow: Launch: Strong Model, Weak Model → Warm-Up Bridge → Process (2 min) → I Do — Annotate the Strong One → We Do — Diagnose the Weak One → You Do — Annotate the Strong Model → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Marking Up Against the Criteria",
-       "summary": "WALT: We are learning to judge our own argument honestly against the rubric.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Expanded noun phrases\nLength: ~24 minutes\nLesson flow: Build Together: Marking Up Against the Criteria → Warm-Up Bridge → Process Check → I Do — Find the Hole in My Own Case → We Do — Glow and Grow the Weak Exemplar → You Do — Self-Analysis → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge our own argument honestly against the rubric.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Expanded noun phrases\nLength: ~24 minutes\nLesson flow: Build Together: Marking Up Against the Criteria → Warm-Up Bridge → Process (1 min) → I Do — Find the Hole in My Own Case → We Do — Glow and Grow the Weak Exemplar → You Do — Self-Analysis → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Credibility Audit",
-       "summary": "WALT: We are learning to find the three things that make an audience stop believing us.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Rhetorical questions\nLength: ~24 minutes\nLesson flow: Stretch: The Credibility Audit → Warm-Up Bridge → Process Check → I Do — Three Colours, Three Passes → We Do — Audit the Weak Exemplar → You Do — Audit Your Own → Close → Learning Objectives"
+       "summary": "WALT: We are learning to find the three things that make an audience stop believing us.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Rhetorical questions\nLength: ~24 minutes\nLesson flow: Stretch: The Credibility Audit → Warm-Up Bridge → Process (1 min) → I Do — Three Colours, Three Passes → We Do — Audit the Weak Exemplar → You Do — Audit Your Own → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Setting Two Goals",
-       "summary": "WALT: We are learning to choose the two changes that will most improve our chance of a yes.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Editing repetitive sentence openers\nLength: ~24 minutes\nLesson flow: Write: Setting Two Goals → Warm-Up Bridge → Process Check → I Do — Choose Two → We Do — What Are We All Finding? → You Do — Two Goals, Written Down → Close → Learning Objectives"
+       "summary": "WALT: We are learning to choose the two changes that will most improve our chance of a yes.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Editing repetitive sentence openers\nLength: ~24 minutes\nLesson flow: Write: Setting Two Goals → Warm-Up Bridge → Process (1 min) → I Do — Choose Two → We Do — What Are We All Finding? → You Do — Two Goals, Written Down → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Preparing for the Helping Circle",
-       "summary": "WALT: We are learning to ask for the feedback we need and receive it without arguing.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process Check → Process Spotlight — Handover — SHAPE into SHARE, with a stage → I Do — The Irony Rule → We Do — Fishbowl (7 min) → You Do — Choose Your Section and Question → Close"
+       "summary": "WALT: We are learning to ask for the feedback we need and receive it without arguing.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process (2 min) → I Do — The Irony Rule → We Do — Fishbowl (7 min) → You Do — Choose Your Section and Question → Close"
       }
      ]
     },
@@ -1852,27 +1852,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Helping Circle, Day 1",
-       "summary": "WALT: We are learning to tell a writer honestly what convinced us and where we began to doubt.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Idioms and figurative expressions\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — SHARE when it ends on a stage → I Do — The Protocol, Persuasion Version → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
+       "summary": "WALT: We are learning to tell a writer honestly what convinced us and where we began to doubt.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Idioms and figurative expressions\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process (2 min) → I Do — The Protocol, Persuasion Version → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
       },
       {
        "day": "Tuesday",
        "title": "Circle Day 2 and Triage",
-       "summary": "WALT: We are learning to sort feedback and decide, as the author, what to act on.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Parenthesis review: commas, brackets, dashes\nLength: ~25 minutes\nLesson flow: Circle Day 2 and Triage → Warm-Up Bridge → Process Check → I Do — Triage, Persuasion Style → We Do — Regroup → You Do — Circle Round 2, then Triage → Close → Learning Objectives"
+       "summary": "WALT: We are learning to sort feedback and decide, as the author, what to act on.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Parenthesis review: commas, brackets, dashes\nLength: ~25 minutes\nLesson flow: Circle Day 2 and Triage → Warm-Up Bridge → Process (1 min) → I Do — Triage, Persuasion Style → We Do — Regroup → You Do — Circle Round 2, then Triage → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Revision Workshops",
-       "summary": "WALT: We are learning the four revision moves and using them on our own argument.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Embedding clauses for sophistication\nLength: ~26 minutes\nLesson flow: Stretch: Revision Workshops → Warm-Up Bridge → Process Check → I Do — Four Moves, One Paragraph → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
+       "summary": "WALT: We are learning the four revision moves and using them on our own argument.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Embedding clauses for sophistication\nLength: ~26 minutes\nLesson flow: Stretch: Revision Workshops → Warm-Up Bridge → Process (1 min) → I Do — Four Moves, One Paragraph → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: From Page to Stage",
-       "summary": "WALT: We are learning to turn a written argument into a script we can say out loud.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Self-editing with a full checklist\nLength: ~26 minutes\nLesson flow: Write: From Page to Stage → Warm-Up Bridge → Process Check → I Do — Cut a Third, Say the Rest → We Do — Convert One Paragraph → You Do — Write Your Script → Close → Learning Objectives"
+       "summary": "WALT: We are learning to turn a written argument into a script we can say out loud.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Self-editing with a full checklist\nLength: ~26 minutes\nLesson flow: Write: From Page to Stage → Warm-Up Bridge → Process (1 min) → I Do — Cut a Third, Say the Rest → We Do — Convert One Paragraph → You Do — Write Your Script → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: The First Run-Through",
-       "summary": "WALT: We are learning to say our argument aloud from a script and hear what needs to change.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The First Run-Through → Warm-Up Bridge → Process Check → I Do — Stumble and Mark → We Do — The Listener's Job → You Do — Full Run-Through in Trios → Close → Learning Objectives"
+       "summary": "WALT: We are learning to say our argument aloud from a script and hear what needs to change.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The First Run-Through → Warm-Up Bridge → Process (1 min) → I Do — Stumble and Mark → We Do — The Listener's Job → You Do — Full Run-Through in Trios → Close → Learning Objectives"
       }
      ]
     },
@@ -1882,27 +1882,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Real Second Draft",
-       "summary": "WALT: We are learning to rewrite a section rather than patching words in the old one.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Expanding noun phrases for detail\nLength: ~24 minutes\nLesson flow: Launch: The Real Second Draft → Warm-Up Bridge → Process Check → I Do — Cover It, Write It Again → We Do — Which Would Convince You? → You Do — Second Draft Begins → Close → Learning Objectives"
+       "summary": "WALT: We are learning to rewrite a section rather than patching words in the old one.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Expanding noun phrases for detail\nLength: ~24 minutes\nLesson flow: Launch: The Real Second Draft → Warm-Up Bridge → Process (1 min) → I Do — Cover It, Write It Again → We Do — Which Would Convince You? → You Do — Second Draft Begins → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Four-Pass Edit",
-       "summary": "WALT: We are learning to edit in separate passes — one thing at a time.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Passive voice\nLength: ~24 minutes\nLesson flow: Build Together: The Four-Pass Edit → Warm-Up Bridge → Process Check → I Do — One Pass Per Thing → We Do — Four Passes Together → You Do — Edit Your Own → Close → Learning Objectives"
+       "summary": "WALT: We are learning to edit in separate passes — one thing at a time.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Passive voice\nLength: ~24 minutes\nLesson flow: Build Together: The Four-Pass Edit → Warm-Up Bridge → Process (1 min) → I Do — One Pass Per Thing → We Do — Four Passes Together → You Do — Edit Your Own → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Best Copy",
-       "summary": "WALT: We are learning to present a finished argument carefully, in our best handwriting.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Sequencing sentences\nLength: ~27 minutes\nLesson flow: Stretch: Best Copy → Warm-Up Bridge → Process Check → Process Spotlight — The cycle — and the speaking loop → I Do — What a Finished Page Looks Like → We Do — Agree the Checklist → You Do — Best Copy Into Writing Books → Close"
+       "summary": "WALT: We are learning to present a finished argument carefully, in our best handwriting.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Sequencing sentences\nLength: ~27 minutes\nLesson flow: Stretch: Best Copy → Warm-Up Bridge → Process (2 min) → I Do — What a Finished Page Looks Like → We Do — Agree the Checklist → You Do — Best Copy Into Writing Books → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Cue Cards and the Speaking Voice",
-       "summary": "WALT: We are learning to speak from cue cards rather than reading a script.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Peer editing for text-type structure\nLength: ~25 minutes\nLesson flow: Write: Cue Cards and the Speaking Voice → Warm-Up Bridge → Process Check → I Do — Four Cards, Five Words Each → We Do — Voice, Pace, Pause, Eyes → You Do — Make Your Cards → Close → Learning Objectives"
+       "summary": "WALT: We are learning to speak from cue cards rather than reading a script.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Peer editing for text-type structure\nLength: ~25 minutes\nLesson flow: Write: Cue Cards and the Speaking Voice → Warm-Up Bridge → Process (1 min) → I Do — Four Cards, Five Words Each → We Do — Voice, Pace, Pause, Eyes → You Do — Make Your Cards → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Rehearsal With Feedback",
-       "summary": "WALT: We are learning to give and act on feedback about delivery, not just content.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Rehearsal With Feedback → Warm-Up Bridge → Process Check → I Do — Two Stars and a Pause → We Do — Practise on Me → You Do — Rehearse in Fours → Close → Learning Objectives"
+       "summary": "WALT: We are learning to give and act on feedback about delivery, not just content.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Rehearsal With Feedback → Warm-Up Bridge → Process (1 min) → I Do — Two Stars and a Pause → We Do — Practise on Me → You Do — Rehearse in Fours → Close → Learning Objectives"
       }
      ]
     },
@@ -1912,27 +1912,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Typing and Sending",
-       "summary": "WALT: We are learning to publish a persuasive text properly — and to consider actually sending it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Term review: choosing the best figurative device\nLength: ~24 minutes\nLesson flow: Launch: Typing and Sending → Warm-Up Bridge → Process Check → I Do — Type It Like It's Going Somewhere → We Do — Filename and Standard → You Do — Start Typing → Close → Learning Objectives"
+       "summary": "WALT: We are learning to publish a persuasive text properly — and to consider actually sending it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Term review: choosing the best figurative device\nLength: ~24 minutes\nLesson flow: Launch: Typing and Sending → Warm-Up Bridge → Process (1 min) → I Do — Type It Like It's Going Somewhere → We Do — Filename and Standard → You Do — Start Typing → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Final Proof",
-       "summary": "WALT: We are learning to proofread a finished text using a technique that catches what our eyes skip.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Term review: mixed grammar\nLength: ~24 minutes\nLesson flow: Build Together: Final Proof → Warm-Up Bridge → Process Check → I Do — Read It Backwards → We Do — Partner Proof Protocol → You Do — Proof, Check, Print → Close → Learning Objectives"
+       "summary": "WALT: We are learning to proofread a finished text using a technique that catches what our eyes skip.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Term review: mixed grammar\nLength: ~24 minutes\nLesson flow: Build Together: Final Proof → Warm-Up Bridge → Process (1 min) → I Do — Read It Backwards → We Do — Partner Proof Protocol → You Do — Proof, Check, Print → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Dress Rehearsal",
-       "summary": "WALT: We are learning to deliver a full speech to a real audience under real conditions.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Term review: constructing a flexible paragraph\nLength: ~25 minutes\nLesson flow: Stretch: Dress Rehearsal → Warm-Up Bridge → Process Check → I Do — The Full Thing, Properly → We Do — The Audience Contract → You Do — Dress Rehearsal in Halves → Close → Learning Objectives"
+       "summary": "WALT: We are learning to deliver a full speech to a real audience under real conditions.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Term review: constructing a flexible paragraph\nLength: ~25 minutes\nLesson flow: Stretch: Dress Rehearsal → Warm-Up Bridge → Process (1 min) → I Do — The Full Thing, Properly → We Do — The Audience Contract → You Do — Dress Rehearsal in Halves → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "The Celebration: Speech Day",
-       "summary": "WALT: We are learning to deliver our argument to a live audience and ask for what we want.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Whole-piece edit: applying the term's checklist\nLength: ~25 minutes\nLesson flow: The Celebration: Speech Day → Warm-Up Bridge → Process Check → I Do — Set It Up as an Event → We Do — The Audience's Job → You Do — Deliver → Close → Learning Objectives"
+       "summary": "WALT: We are learning to deliver our argument to a live audience and ask for what we want.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Whole-piece edit: applying the term's checklist\nLength: ~25 minutes\nLesson flow: The Celebration: Speech Day → Warm-Up Bridge → Process (1 min) → I Do — Set It Up as an Event → We Do — The Audience's Job → You Do — Deliver → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Reflect: Three Genres, One Process",
-       "summary": "WALT: We are learning to explain our writing process across three genres and say what never changes.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: Three Genres, One Process → Warm-Up Bridge → Process Check → Process Spotlight — Assessment — three genres, one process → I Do — What Never Changed → We Do — Three Charts, Side by Side → You Do — The Writer's Reflection → Close"
+       "summary": "WALT: We are learning to explain our writing process across three genres and say what never changes.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: Three Genres, One Process → Warm-Up Bridge → Process (6 min) → Process assessment — Assessment — three genres, one process→ I Do — What Never Changed → We Do — Three Charts, Side by Side → You Do — The Writer's Reflection → Close"
       }
      ]
     }
@@ -1947,27 +1947,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: What a Poem Actually Does",
-       "summary": "WALT: We are learning that a poem shows something real rather than describing something general.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Precise verb choice: replacing weak verbs\nLength: ~24 minutes\nLesson flow: Launch: What a Poem Actually Does → Warm-Up Bridge → Process Check → I Do — Two Poems, One Subject → We Do — Build the \"What a Poem Does\" Chart → You Do — The Noticing Jotter → Close → Learning Objectives"
+       "summary": "WALT: We are learning that a poem shows something real rather than describing something general.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Precise verb choice: replacing weak verbs\nLength: ~24 minutes\nLesson flow: Launch: What a Poem Actually Does → Warm-Up Bridge → Process (1 min) → I Do — Two Poems, One Subject → We Do — Build the \"What a Poem Does\" Chart → You Do — The Noticing Jotter → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Two Minutes of Looking",
-       "summary": "WALT: We are learning that looking for longer produces better writing than thinking harder.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Colons — introducing lists and elaboration\nLength: ~23 minutes\nLesson flow: Build Together: Two Minutes of Looking → Warm-Up Bridge → Process Check → I Do — Watch Me Look at a Leaf → We Do — Two Minutes on One Object → You Do — Your Own Two Minutes → Close → Learning Objectives"
+       "summary": "WALT: We are learning that looking for longer produces better writing than thinking harder.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Colons — introducing lists and elaboration\nLength: ~23 minutes\nLesson flow: Build Together: Two Minutes of Looking → Warm-Up Bridge → Process (1 min) → I Do — Watch Me Look at a Leaf → We Do — Two Minutes on One Object → You Do — Your Own Two Minutes → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Show Me, Don't Tell Me About It",
-       "summary": "WALT: We are learning to replace a statement about something with an image of it.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Using a colon to introduce and expand an idea\nLength: ~28 minutes\nLesson flow: Stretch: Show Me, Don't Tell Me About It → Warm-Up Bridge → Process Check → Process Spotlight — Cold recall — the fourth and final one → I Do — Statement into Image → We Do — Turn These Into Images → You Do — Swap Your Statements → Close"
+       "summary": "WALT: We are learning to replace a statement about something with an image of it.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Using a colon to introduce and expand an idea\nLength: ~28 minutes\nLesson flow: Stretch: Show Me, Don't Tell Me About It → Warm-Up Bridge → Process (2 min) → I Do — Statement into Image → We Do — Turn These Into Images → You Do — Swap Your Statements → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Noticings Into Lines",
-       "summary": "WALT: We are learning that a poem often begins as a few true lines with the boring parts removed.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Editing: upgrading weak verbs\nLength: ~24 minutes\nLesson flow: Write: Noticings Into Lines → Warm-Up Bridge → Process Check → I Do — Cross Out Until It's a Poem → We Do — Cross Out Together → You Do — Three Sets of Lines → Close → Learning Objectives"
+       "summary": "WALT: We are learning that a poem often begins as a few true lines with the boring parts removed.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Editing: upgrading weak verbs\nLength: ~24 minutes\nLesson flow: Write: Noticings Into Lines → Warm-Up Bridge → Process (1 min) → I Do — Cross Out Until It's a Poem → We Do — Cross Out Together → You Do — Three Sets of Lines → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Two Readings and a Silence",
-       "summary": "WALT: We are learning how to listen to a poem, and how to say what stayed with us.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~22 minutes\nLesson flow: Share & Reflect: Two Readings and a Silence → Warm-Up Bridge → Process Check → I Do — The Two-Readings Rule → We Do — Practise the Silence → You Do — Lines Circle → Close → Learning Objectives"
+       "summary": "WALT: We are learning how to listen to a poem, and how to say what stayed with us.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~22 minutes\nLesson flow: Share & Reflect: Two Readings and a Silence → Warm-Up Bridge → Process (1 min) → I Do — The Two-Readings Rule → We Do — Practise the Silence → You Do — Lines Circle → Close → Learning Objectives"
       }
      ]
     },
@@ -1977,27 +1977,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Borrowed vs True",
-       "summary": "WALT: We are learning to tell a worn-out comparison from a true one, and to make our own.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Pathetic fallacy: weather and setting reflecting mood\nLength: ~28 minutes\nLesson flow: Launch: Borrowed vs True → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — FILL for poetry → I Do — Five Comparisons, One Object → We Do — The Cliché Graveyard → You Do — Five Fast, Then Choose → Close"
+       "summary": "WALT: We are learning to tell a worn-out comparison from a true one, and to make our own.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Pathetic fallacy: weather and setting reflecting mood\nLength: ~28 minutes\nLesson flow: Launch: Borrowed vs True → Warm-Up Bridge → Process (2 min) → I Do — Five Comparisons, One Object → We Do — The Cliché Graveyard → You Do — Five Fast, Then Choose → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Making the Comparison Do a Job",
-       "summary": "WALT: We are learning that a good image says something true, not just something decorative.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Verb tense consistency\nLength: ~24 minutes\nLesson flow: Build Together: Making the Comparison Do a Job → Warm-Up Bridge → Process Check → I Do — Pretty vs True → We Do — Choose the Working Image → You Do — Make Yours Work → Close → Learning Objectives"
+       "summary": "WALT: We are learning that a good image says something true, not just something decorative.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Verb tense consistency\nLength: ~24 minutes\nLesson flow: Build Together: Making the Comparison Do a Job → Warm-Up Bridge → Process (1 min) → I Do — Pretty vs True → We Do — Choose the Working Image → You Do — Make Yours Work → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Nouns and Verbs Do the Work",
-       "summary": "WALT: We are learning that concrete nouns and precise verbs carry a poem, and most adjectives don't.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Past perfect for flashback\nLength: ~24 minutes\nLesson flow: Stretch: Nouns and Verbs Do the Work → Warm-Up Bridge → Process Check → I Do — Delete Every Adjective → We Do — Strip and Strengthen → You Do — Strip Your Own → Close → Learning Objectives"
+       "summary": "WALT: We are learning that concrete nouns and precise verbs carry a poem, and most adjectives don't.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Past perfect for flashback\nLength: ~24 minutes\nLesson flow: Stretch: Nouns and Verbs Do the Work → Warm-Up Bridge → Process (1 min) → I Do — Delete Every Adjective → We Do — Strip and Strengthen → You Do — Strip Your Own → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: The Image Bank",
-       "summary": "WALT: We are learning to build a bank of images we could turn into poems.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Editing for tense consistency\nLength: ~24 minutes\nLesson flow: Write: The Image Bank → Warm-Up Bridge → Process Check → I Do — More Than I Need → We Do — Where Images Come From → You Do — Fill the Bank → Close → Learning Objectives"
+       "summary": "WALT: We are learning to build a bank of images we could turn into poems.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Editing for tense consistency\nLength: ~24 minutes\nLesson flow: Write: The Image Bank → Warm-Up Bridge → Process (1 min) → I Do — More Than I Need → We Do — Where Images Come From → You Do — Fill the Bank → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: The Image Gallery",
-       "summary": "WALT: We are learning to judge which images are strong enough to build a poem on.\nStage: 🪣 Stage 1 — FILL: “What do I want to say?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The Image Gallery → Warm-Up Bridge → Process Check → I Do — Which Images Have a Poem In Them? → We Do — Test Three Images → You Do — Gallery Walk → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge which images are strong enough to build a poem on.\nStage: 🪣 Stage 1 — FILL: “What will I write about?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The Image Gallery → Warm-Up Bridge → Process (1 min) → I Do — Which Images Have a Poem In Them? → We Do — Test Three Images → You Do — Gallery Walk → Close → Learning Objectives"
       }
      ]
     },
@@ -2007,27 +2007,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Where the Line Breaks",
-       "summary": "WALT: We are learning that a line break is a choice, and that it changes how a poem is read.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Emotive language\nLength: ~27 minutes\nLesson flow: Launch: Where the Line Breaks → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — FIND for poetry → I Do — Same Words, Three Shapes → We Do — Break It Together → You Do — Three Shapes → Close"
+       "summary": "WALT: We are learning that a line break is a choice, and that it changes how a poem is read.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Emotive language\nLength: ~27 minutes\nLesson flow: Launch: Where the Line Breaks → Warm-Up Bridge → Process (2 min) → I Do — Same Words, Three Shapes → We Do — Break It Together → You Do — Three Shapes → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Stanzas and Silence",
-       "summary": "WALT: We are learning that the white space between stanzas does a job.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Conditional sentences\nLength: ~24 minutes\nLesson flow: Build Together: Stanzas and Silence → Warm-Up Bridge → Process Check → I Do — What the Gap Does → We Do — Move the Gap → You Do — Find Your Gap → Close → Learning Objectives"
+       "summary": "WALT: We are learning that the white space between stanzas does a job.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Conditional sentences\nLength: ~24 minutes\nLesson flow: Build Together: Stanzas and Silence → Warm-Up Bridge → Process (1 min) → I Do — What the Gap Does → We Do — Move the Gap → You Do — Find Your Gap → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Choosing a Form",
-       "summary": "WALT: We are learning that different poem shapes suit different subjects.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Counter-argument and rebuttal structure\nLength: ~24 minutes\nLesson flow: Stretch: Choosing a Form → Warm-Up Bridge → Process Check → I Do — Four Shapes a Poem Can Take → We Do — Match Subject to Form → You Do — Try Two Forms → Close → Learning Objectives"
+       "summary": "WALT: We are learning that different poem shapes suit different subjects.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Counter-argument and rebuttal structure\nLength: ~24 minutes\nLesson flow: Stretch: Choosing a Form → Warm-Up Bridge → Process (1 min) → I Do — Four Shapes a Poem Can Take → We Do — Match Subject to Form → You Do — Try Two Forms → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: The Audience Card, and a First Poem",
-       "summary": "WALT: We are learning who our poems are for, and drafting freely towards them.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing: strengthening a weak argument\nLength: ~24 minutes\nLesson flow: Write: The Audience Card, and a First Poem → Warm-Up Bridge → Process Check → I Do — The Audience Card, Poetry Version → We Do — What Does a Listener Need? → You Do — Draft Freely → Close → Learning Objectives"
+       "summary": "WALT: We are learning who our poems are for, and drafting freely towards them.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing: strengthening a weak argument\nLength: ~24 minutes\nLesson flow: Write: The Audience Card, and a First Poem → Warm-Up Bridge → Process (1 min) → I Do — The Audience Card, Poetry Version → We Do — What Does a Listener Need? → You Do — Draft Freely → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: The Line-Break Test",
-       "summary": "WALT: We are learning to test our line breaks by reading aloud to a listener.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The Line-Break Test → Warm-Up Bridge → Process Check → I Do — Mark Where I Breathe → We Do — Practise the Marking → You Do — The Line-Break Test → Close → Learning Objectives"
+       "summary": "WALT: We are learning to test our line breaks by reading aloud to a listener.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: The Line-Break Test → Warm-Up Bridge → Process (1 min) → I Do — Mark Where I Breathe → We Do — Practise the Marking → You Do — The Line-Break Test → Close → Learning Objectives"
       }
      ]
     },
@@ -2037,27 +2037,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Titles and First Lines",
-       "summary": "WALT: We are learning that a title and a first line do different jobs in a poem.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Technical vocabulary\nLength: ~24 minutes\nLesson flow: Launch: Titles and First Lines → Warm-Up Bridge → Process Check → I Do — Three Titles, Three Poems → We Do — Title These → You Do — Title and Open → Close → Learning Objectives"
+       "summary": "WALT: We are learning that a title and a first line do different jobs in a poem.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Technical vocabulary\nLength: ~24 minutes\nLesson flow: Launch: Titles and First Lines → Warm-Up Bridge → Process (1 min) → I Do — Three Titles, Three Poems → We Do — Title These → You Do — Title and Open → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Endings That Land",
-       "summary": "WALT: We are learning to end a poem without explaining it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Present tense conventions\nLength: ~24 minutes\nLesson flow: Build Together: Endings That Land → Warm-Up Bridge → Process Check → I Do — Cut the Last Line → We Do — Where Should It Stop? → You Do — Test Your Ending → Close → Learning Objectives"
+       "summary": "WALT: We are learning to end a poem without explaining it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Present tense conventions\nLength: ~24 minutes\nLesson flow: Build Together: Endings That Land → Warm-Up Bridge → Process (1 min) → I Do — Cut the Last Line → We Do — Where Should It Stop? → You Do — Test Your Ending → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Poem One, Finished",
-       "summary": "WALT: We are learning to take a poem from rough draft to something we would read aloud.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Structuring a full paragraph\nLength: ~25 minutes\nLesson flow: Stretch: Poem One, Finished → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall — quick-fire → I Do — The Three Questions → We Do — Run the Questions on One Poem → You Do — Finish Poem One → Close"
+       "summary": "WALT: We are learning to take a poem from rough draft to something we would read aloud.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Structuring a full paragraph\nLength: ~25 minutes\nLesson flow: Stretch: Poem One, Finished → Warm-Up Bridge → Process (2 min) → I Do — The Three Questions → We Do — Run the Questions on One Poem → You Do — Finish Poem One → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Starting Poem Two",
-       "summary": "WALT: We are learning to begin a new poem from a different image, using what we learned from the first.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing for clarity and accuracy\nLength: ~24 minutes\nLesson flow: Write: Starting Poem Two → Warm-Up Bridge → Process Check → I Do — Choose Something Different → We Do — Name Your Difference → You Do — Draft Poem Two → Close → Learning Objectives"
+       "summary": "WALT: We are learning to begin a new poem from a different image, using what we learned from the first.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing for clarity and accuracy\nLength: ~24 minutes\nLesson flow: Write: Starting Poem Two → Warm-Up Bridge → Process (1 min) → I Do — Choose Something Different → We Do — Name Your Difference → You Do — Draft Poem Two → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Poem One Aloud",
-       "summary": "WALT: We are learning to read a finished poem aloud so that a listener can follow it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~22 minutes\nLesson flow: Share & Reflect: Poem One Aloud → Warm-Up Bridge → Process Check → I Do — Slow, and Then Stop → We Do — Practise the Ending Silence → You Do — Poem One Aloud, in Fours → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read a finished poem aloud so that a listener can follow it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~22 minutes\nLesson flow: Share & Reflect: Poem One Aloud → Warm-Up Bridge → Process (1 min) → I Do — Slow, and Then Stop → We Do — Practise the Ending Silence → You Do — Poem One Aloud, in Fours → Close → Learning Objectives"
       }
      ]
     },
@@ -2067,27 +2067,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Long Line, Short Line",
-       "summary": "WALT: We are learning to use line length to control how a poem sounds.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Synonyms for said — precise dialogue tags\nLength: ~24 minutes\nLesson flow: Launch: Long Line, Short Line → Warm-Up Bridge → Process Check → I Do — Where the Short Line Goes → We Do — Move the Short Line → You Do — Find Your Short Line → Close → Learning Objectives"
+       "summary": "WALT: We are learning to use line length to control how a poem sounds.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Synonyms for said — precise dialogue tags\nLength: ~24 minutes\nLesson flow: Launch: Long Line, Short Line → Warm-Up Bridge → Process (1 min) → I Do — Where the Short Line Goes → We Do — Move the Short Line → You Do — Find Your Short Line → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Repetition That Builds",
-       "summary": "WALT: We are learning to use repetition on purpose so a poem gathers force.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Concessive clauses\nLength: ~24 minutes\nLesson flow: Build Together: Repetition That Builds → Warm-Up Bridge → Process Check → I Do — Say It Three Times → We Do — Build a Three → You Do — Repetition in Poem Two → Close → Learning Objectives"
+       "summary": "WALT: We are learning to use repetition on purpose so a poem gathers force.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Concessive clauses\nLength: ~24 minutes\nLesson flow: Build Together: Repetition That Builds → Warm-Up Bridge → Process (1 min) → I Do — Say It Three Times → We Do — Build a Three → You Do — Repetition in Poem Two → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Sound Without Showing Off",
-       "summary": "WALT: We are learning to use sound patterns sparingly so they help the poem instead of taking it over.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Building tension with sentence length variation\nLength: ~24 minutes\nLesson flow: Stretch: Sound Without Showing Off → Warm-Up Bridge → Process Check → I Do — One Sound, Not Six → We Do — Turn It Down → You Do — One Sound Each → Close → Learning Objectives"
+       "summary": "WALT: We are learning to use sound patterns sparingly so they help the poem instead of taking it over.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Building tension with sentence length variation\nLength: ~24 minutes\nLesson flow: Stretch: Sound Without Showing Off → Warm-Up Bridge → Process (1 min) → I Do — One Sound, Not Six → We Do — Turn It Down → You Do — One Sound Each → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Finish Poem Two",
-       "summary": "WALT: We are learning to bring a second poem to a finished draft using the three questions.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Editing narrative pacing\nLength: ~24 minutes\nLesson flow: Write: Finish Poem Two → Warm-Up Bridge → Process Check → I Do — Three Questions Again → We Do — Name Your Gap → You Do — Finish Poem Two, Begin Poem Three → Close → Learning Objectives"
+       "summary": "WALT: We are learning to bring a second poem to a finished draft using the three questions.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Editing narrative pacing\nLength: ~24 minutes\nLesson flow: Write: Finish Poem Two → Warm-Up Bridge → Process (1 min) → I Do — Three Questions Again → We Do — Name Your Gap → You Do — Finish Poem Two, Begin Poem Three → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Four Genres, One Process",
-       "summary": "WALT: We are learning that the same four stages have carried us through four completely different kinds of writing.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Four Genres, One Process → Warm-Up Bridge → Process Check → Process Spotlight — Four genres, one process → I Do — The Same Question, Four Times → We Do — Report Back → You Do — Poem Two Aloud → Close"
+       "summary": "WALT: We are learning that the same four stages have carried us through four completely different kinds of writing.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~26 minutes\nLesson flow: Share & Reflect: Four Genres, One Process → Warm-Up Bridge → Process (2 min) → I Do — The Same Question, Four Times → We Do — Report Back → You Do — Poem Two Aloud → Close"
       }
      ]
     },
@@ -2097,27 +2097,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: People Are Their Habits",
-       "summary": "WALT: We are learning to show a person through what they do, not through adjectives about them.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Cohesive substitution — avoiding repetition\nLength: ~24 minutes\nLesson flow: Launch: People Are Their Habits → Warm-Up Bridge → Process Check → I Do — Adjectives vs Habits → We Do — Turn Adjectives Into Habits → You Do — Habit Hunt → Close → Learning Objectives"
+       "summary": "WALT: We are learning to show a person through what they do, not through adjectives about them.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Cohesive substitution — avoiding repetition\nLength: ~24 minutes\nLesson flow: Launch: People Are Their Habits → Warm-Up Bridge → Process (1 min) → I Do — Adjectives vs Habits → We Do — Turn Adjectives Into Habits → You Do — Habit Hunt → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Turn",
-       "summary": "WALT: We are learning to build a poem that changes direction near the end.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Relative clauses for embedded definitions\nLength: ~24 minutes\nLesson flow: Build Together: The Turn → Warm-Up Bridge → Process Check → I Do — Where the Poem Turns → We Do — Add a Turn → You Do — Draft Poem Three → Close → Learning Objectives"
+       "summary": "WALT: We are learning to build a poem that changes direction near the end.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Relative clauses for embedded definitions\nLength: ~24 minutes\nLesson flow: Build Together: The Turn → Warm-Up Bridge → Process (1 min) → I Do — Where the Poem Turns → We Do — Add a Turn → You Do — Draft Poem Three → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Set of Three",
-       "summary": "WALT: We are learning to choose and order three poems so they work as a set.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Topic sentences and paragraph-closing sentences\nLength: ~26 minutes\nLesson flow: Stretch: The Set of Three → Warm-Up Bridge → Process Check → Process Spotlight — Spaced recall + move the peg → I Do — Three That Belong Together → We Do — Test a Set → You Do — Choose and Order → Close"
+       "summary": "WALT: We are learning to choose and order three poems so they work as a set.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Topic sentences and paragraph-closing sentences\nLength: ~26 minutes\nLesson flow: Stretch: The Set of Three → Warm-Up Bridge → Process (2 min) → I Do — Three That Belong Together → We Do — Test a Set → You Do — Choose and Order → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: Finish the Set",
-       "summary": "WALT: We are learning to complete a set of three finished drafts.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Adapting a piece for a different audience\nLength: ~25 minutes\nLesson flow: Write: Finish the Set → Warm-Up Bridge → Process Check → I Do — The Goal, Plainly → We Do — What's Missing? → You Do — The Long Write → Close → Learning Objectives"
+       "summary": "WALT: We are learning to complete a set of three finished drafts.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Adapting a piece for a different audience\nLength: ~25 minutes\nLesson flow: Write: Finish the Set → Warm-Up Bridge → Process (1 min) → I Do — The Goal, Plainly → We Do — What's Missing? → You Do — The Long Write → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Build the Criteria",
-       "summary": "WALT: We are learning to decide what makes a poem strong, and to judge our own against it.\nStage: 🎯 Stage 2 — FIND: “Who do I want to say it to?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Build the Criteria → Warm-Up Bridge → Process Check → I Do — Name What's Next → We Do — Build \"What Makes a Strong Poem\" → You Do — Best-Line Share → Close → Learning Objectives"
+       "summary": "WALT: We are learning to decide what makes a poem strong, and to judge our own against it.\nStage: 🎯 Stage 2 — FIND: “Who am I writing for?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Build the Criteria → Warm-Up Bridge → Process (1 min) → I Do — Name What's Next → We Do — Build \"What Makes a Strong Poem\" → You Do — Best-Line Share → Close → Learning Objectives"
       }
      ]
     },
@@ -2127,27 +2127,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Strong Poem, Weak Poem",
-       "summary": "WALT: We are learning to judge a poem against criteria and name exactly why a weak one fails.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Hyperbole for effect\nLength: ~28 minutes\nLesson flow: Launch: Strong Poem, Weak Poem → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — SHAPE for poetry → I Do — Annotate the Strong One → We Do — Diagnose the Weak One → You Do — Find the Poem Inside It → Close"
+       "summary": "WALT: We are learning to judge a poem against criteria and name exactly why a weak one fails.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Hyperbole for effect\nLength: ~28 minutes\nLesson flow: Launch: Strong Poem, Weak Poem → Warm-Up Bridge → Process (2 min) → I Do — Annotate the Strong One → We Do — Diagnose the Weak One → You Do — Find the Poem Inside It → Close"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Marking Up Against the Criteria",
-       "summary": "WALT: We are learning to judge our own poems honestly against the rubric.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Sentence fragments for deliberate effect\nLength: ~24 minutes\nLesson flow: Build Together: Marking Up Against the Criteria → Warm-Up Bridge → Process Check → I Do — Find the Weak Line in My Own Poem → We Do — Glow and Grow the Weak Exemplar → You Do — Self-Analysis → Close → Learning Objectives"
+       "summary": "WALT: We are learning to judge our own poems honestly against the rubric.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Sentence fragments for deliberate effect\nLength: ~24 minutes\nLesson flow: Build Together: Marking Up Against the Criteria → Warm-Up Bridge → Process (1 min) → I Do — Find the Weak Line in My Own Poem → We Do — Glow and Grow the Weak Exemplar → You Do — Self-Analysis → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: The Cutting Pass",
-       "summary": "WALT: We are learning that cutting is the main way a poem gets better.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Opening hooks for different text types\nLength: ~24 minutes\nLesson flow: Stretch: The Cutting Pass → Warm-Up Bridge → Process Check → I Do — Delete a Third → We Do — Cut One Together → You Do — Cut All Three → Close → Learning Objectives"
+       "summary": "WALT: We are learning that cutting is the main way a poem gets better.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Opening hooks for different text types\nLength: ~24 minutes\nLesson flow: Stretch: The Cutting Pass → Warm-Up Bridge → Process (1 min) → I Do — Delete a Third → We Do — Cut One Together → You Do — Cut All Three → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: One Goal Per Poem",
-       "summary": "WALT: We are learning to choose one change per poem that will improve it most.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Structural edit — whole-text level\nLength: ~24 minutes\nLesson flow: Write: One Goal Per Poem → Warm-Up Bridge → Process Check → I Do — One Goal, Not Five → We Do — What Are We All Finding? → You Do — Goals, Then Act on Them → Close → Learning Objectives"
+       "summary": "WALT: We are learning to choose one change per poem that will improve it most.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Structural edit — whole-text level\nLength: ~24 minutes\nLesson flow: Write: One Goal Per Poem → Warm-Up Bridge → Process (1 min) → I Do — One Goal, Not Five → We Do — What Are We All Finding? → You Do — Goals, Then Act on Them → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Preparing for the Helping Circle",
-       "summary": "WALT: We are learning how to listen to a poem in a circle, and how to receive what people say about it.\nStage: 🔍 Stage 3 — SHAPE: “How do I want to say it?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process Check → Process Spotlight — Handover — SHAPE into SHARE → I Do — Two Readings, a Silence, and No Explaining → We Do — Fishbowl (7 min) → You Do — Choose and Prepare → Close"
+       "summary": "WALT: We are learning how to listen to a poem in a circle, and how to receive what people say about it.\nStage: 🔍 Stage 3 — SHAPE: “How can I make it better?”\nWarm-up: Friday — looks back across the whole week\nLength: ~24 minutes\nLesson flow: Share & Reflect: Preparing for the Helping Circle → Warm-Up Bridge → Process (2 min) → I Do — Two Readings, a Silence, and No Explaining → We Do — Fishbowl (7 min) → You Do — Choose and Prepare → Close"
       }
      ]
     },
@@ -2157,27 +2157,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Helping Circle, Day 1",
-       "summary": "WALT: We are learning to tell a poet which image stayed with us and where we lost the picture.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Vocabulary of concession\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process Check → Process Spotlight — Transfer — SHARE for poetry → I Do — The Protocol, One More Time → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
+       "summary": "WALT: We are learning to tell a poet which image stayed with us and where we lost the picture.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Vocabulary of concession\nLength: ~28 minutes\nLesson flow: Launch: Helping Circle, Day 1 → Warm-Up Bridge → Process (2 min) → I Do — The Protocol, One More Time → We Do — Form the Circles → You Do — Helping Circle, Round 1 → Close"
       },
       {
        "day": "Tuesday",
        "title": "Circle Day 2 and Triage",
-       "summary": "WALT: We are learning to decide, as the poet, what to change and what to keep.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Subordination vs coordination\nLength: ~25 minutes\nLesson flow: Circle Day 2 and Triage → Warm-Up Bridge → Process Check → I Do — Triage, Poetry Style → We Do — Regroup → You Do — Circle Round 2, then Triage → Close → Learning Objectives"
+       "summary": "WALT: We are learning to decide, as the poet, what to change and what to keep.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Subordination vs coordination\nLength: ~25 minutes\nLesson flow: Circle Day 2 and Triage → Warm-Up Bridge → Process (1 min) → I Do — Triage, Poetry Style → We Do — Regroup → You Do — Circle Round 2, then Triage → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Revision Workshops",
-       "summary": "WALT: We are learning to make the changes we chose, using the four moves.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Combining techniques — planning before drafting\nLength: ~26 minutes\nLesson flow: Stretch: Revision Workshops → Warm-Up Bridge → Process Check → I Do — Four Moves, One Poem → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
+       "summary": "WALT: We are learning to make the changes we chose, using the four moves.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Combining techniques — planning before drafting\nLength: ~26 minutes\nLesson flow: Stretch: Revision Workshops → Warm-Up Bridge → Process (1 min) → I Do — Four Moves, One Poem → We Do — Name Your Move → You Do — Revision Workshops → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "Write: Reading a Poem So It Lands",
-       "summary": "WALT: We are learning to read a poem aloud with pace, pause and silence.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Peer editing for voice and style\nLength: ~23 minutes\nLesson flow: Write: Reading a Poem So It Lands → Warm-Up Bridge → Process Check → I Do — Four Things, and the Fourth Is Silence → We Do — Mark the Script → You Do — Rehearse in Pairs → Close → Learning Objectives"
+       "summary": "WALT: We are learning to read a poem aloud with pace, pause and silence.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Peer editing for voice and style\nLength: ~23 minutes\nLesson flow: Write: Reading a Poem So It Lands → Warm-Up Bridge → Process (1 min) → I Do — Four Things, and the Fourth Is Silence → We Do — Mark the Script → You Do — Rehearse in Pairs → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Hearing It in Someone Else's Voice",
-       "summary": "WALT: We are learning what our poem sounds like when someone else reads it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Hearing It in Someone Else's Voice → Warm-Up Bridge → Process Check → I Do — Someone Else Reads Mine → We Do — Set the Swap → You Do — The Poem Swap → Close → Learning Objectives"
+       "summary": "WALT: We are learning what our poem sounds like when someone else reads it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Hearing It in Someone Else's Voice → Warm-Up Bridge → Process (1 min) → I Do — Someone Else Reads Mine → We Do — Set the Swap → You Do — The Poem Swap → Close → Learning Objectives"
       }
      ]
     },
@@ -2187,27 +2187,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: The Final Edit",
-       "summary": "WALT: We are learning to edit a poem without flattening it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Year vocabulary review — choosing your best tool\nLength: ~24 minutes\nLesson flow: Launch: The Final Edit → Warm-Up Bridge → Process Check → I Do — Editing a Poem Is Different → We Do — Error or Choice? → You Do — Three Passes → Close → Learning Objectives"
+       "summary": "WALT: We are learning to edit a poem without flattening it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Year vocabulary review — choosing your best tool\nLength: ~24 minutes\nLesson flow: Launch: The Final Edit → Warm-Up Bridge → Process (1 min) → I Do — Editing a Poem Is Different → We Do — Error or Choice? → You Do — Three Passes → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: The Anthology Page",
-       "summary": "WALT: We are learning to lay a poem out on a page so the white space works for it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Year grammar review\nLength: ~24 minutes\nLesson flow: Build Together: The Anthology Page → Warm-Up Bridge → Process Check → I Do — One Poem, One Page → We Do — Agree the Anthology Standard → You Do — Best Copies → Close → Learning Objectives"
+       "summary": "WALT: We are learning to lay a poem out on a page so the white space works for it.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Year grammar review\nLength: ~24 minutes\nLesson flow: Build Together: The Anthology Page → Warm-Up Bridge → Process (1 min) → I Do — One Poem, One Page → We Do — Agree the Anthology Standard → You Do — Best Copies → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Four Terms, One Writer",
-       "summary": "WALT: We are learning to look at a year of our own writing and see what changed.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Planning and drafting a chosen text type\nLength: ~26 minutes\nLesson flow: Stretch: Four Terms, One Writer → Warm-Up Bridge → Process Check → Process Spotlight — The whole year → I Do — Two Pieces, Side by Side → We Do — What Should a Reflection Do? → You Do — The Portfolio Spread → Close"
+       "summary": "WALT: We are learning to look at a year of our own writing and see what changed.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Planning and drafting a chosen text type\nLength: ~26 minutes\nLesson flow: Stretch: Four Terms, One Writer → Warm-Up Bridge → Process (2 min) → I Do — Two Pieces, Side by Side → We Do — What Should a Reflection Do? → You Do — The Portfolio Spread → Close"
       },
       {
        "day": "Thursday",
        "title": "Write: The Year-in-Review Reflection",
-       "summary": "WALT: We are learning to write an honest, evidenced reflection on our own growth as a writer.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Full publication-ready edit\nLength: ~25 minutes\nLesson flow: Write: The Year-in-Review Reflection → Warm-Up Bridge → Process Check → I Do — Honest Beats Impressive → We Do — The Five Questions → You Do — Write the Reflection → Close → Learning Objectives"
+       "summary": "WALT: We are learning to write an honest, evidenced reflection on our own growth as a writer.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Full publication-ready edit\nLength: ~25 minutes\nLesson flow: Write: The Year-in-Review Reflection → Warm-Up Bridge → Process (1 min) → I Do — Honest Beats Impressive → We Do — The Five Questions → You Do — Write the Reflection → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Share & Reflect: Rehearsal and Reading",
-       "summary": "WALT: We are learning to rehearse for a real audience and support each other's nerves.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Rehearsal and Reading → Warm-Up Bridge → Process Check → I Do — Announce, Read, Hold → We Do — Choose Your Celebration Poem → You Do — Full Rehearsal in Fours → Close → Learning Objectives"
+       "summary": "WALT: We are learning to rehearse for a real audience and support each other's nerves.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~23 minutes\nLesson flow: Share & Reflect: Rehearsal and Reading → Warm-Up Bridge → Process (1 min) → I Do — Announce, Read, Hold → We Do — Choose Your Celebration Poem → You Do — Full Rehearsal in Fours → Close → Learning Objectives"
       }
      ]
     },
@@ -2217,27 +2217,27 @@ window.WRITING_LESSON_DATA = {
       {
        "day": "Monday",
        "title": "Launch: Typing for the Anthology",
-       "summary": "WALT: We are learning to type a poem so its shape survives.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Year celebration — vocabulary Hall of Fame\nLength: ~24 minutes\nLesson flow: Launch: Typing for the Anthology → Warm-Up Bridge → Process Check → I Do — Where Poems Get Broken → We Do — Filename and Layout → You Do — Type Your Three → Close → Learning Objectives"
+       "summary": "WALT: We are learning to type a poem so its shape survives.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Year celebration — vocabulary Hall of Fame\nLength: ~24 minutes\nLesson flow: Launch: Typing for the Anthology → Warm-Up Bridge → Process (1 min) → I Do — Where Poems Get Broken → We Do — Filename and Layout → You Do — Type Your Three → Close → Learning Objectives"
       },
       {
        "day": "Tuesday",
        "title": "Build Together: Making the Anthology",
-       "summary": "WALT: We are learning to assemble a class publication that we are all part of.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Year celebration — grammar mastery challenge\nLength: ~24 minutes\nLesson flow: Build Together: Making the Anthology → Warm-Up Bridge → Process Check → I Do — What a Book Needs → We Do — Decide and Assign → You Do — Finish and Hand In → Close → Learning Objectives"
+       "summary": "WALT: We are learning to assemble a class publication that we are all part of.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Year celebration — grammar mastery challenge\nLength: ~24 minutes\nLesson flow: Build Together: Making the Anthology → Warm-Up Bridge → Process (1 min) → I Do — What a Book Needs → We Do — Decide and Assign → You Do — Finish and Hand In → Close → Learning Objectives"
       },
       {
        "day": "Wednesday",
        "title": "Stretch: Dress Rehearsal",
-       "summary": "WALT: We are learning to perform a reading under the conditions of the real event.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Year celebration — flexible writing showcase\nLength: ~25 minutes\nLesson flow: Stretch: Dress Rehearsal → Warm-Up Bridge → Process Check → I Do — The Whole Thing, Properly → We Do — The Running Order → You Do — Full Dress Rehearsal → Close → Learning Objectives"
+       "summary": "WALT: We are learning to perform a reading under the conditions of the real event.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Year celebration — flexible writing showcase\nLength: ~25 minutes\nLesson flow: Stretch: Dress Rehearsal → Warm-Up Bridge → Process (1 min) → I Do — The Whole Thing, Properly → We Do — The Running Order → You Do — Full Dress Rehearsal → Close → Learning Objectives"
       },
       {
        "day": "Thursday",
        "title": "The Celebration: The Anthology Launch",
-       "summary": "WALT: We are learning to give our writing away to a real audience.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Portfolio piece — the whole-year best edit\nLength: ~25 minutes\nLesson flow: The Celebration: The Anthology Launch → Warm-Up Bridge → Process Check → I Do — Open the Event → We Do — The Audience's Job → You Do — Read → Close → Learning Objectives"
+       "summary": "WALT: We are learning to give our writing away to a real audience.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Portfolio piece — the whole-year best edit\nLength: ~25 minutes\nLesson flow: The Celebration: The Anthology Launch → Warm-Up Bridge → Process (1 min) → I Do — Open the Event → We Do — The Audience's Job → You Do — Read → Close → Learning Objectives"
       },
       {
        "day": "Friday",
        "title": "Reflect: Four Genres, One Process — and Hand It On",
-       "summary": "WALT: We are learning to explain our writing process across four genres, and to pass it on to the writers who come next.\nStage: 🎁 Stage 4 — SHARE: “Is it ready to give away?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: Four Genres, One Process — and Hand It On → Warm-Up Bridge → Process Check → Process Spotlight — Assessment — four genres, and hand it on → I Do — What Never Changed → We Do — Four Charts, One Wall → You Do — Hand It On → Close"
+       "summary": "WALT: We are learning to explain our writing process across four genres, and to pass it on to the writers who come next.\nStage: 🎁 Stage 4 — SHARE: “Is it ready for my reader?”\nWarm-up: Friday — looks back across the whole week\nLength: ~28 minutes\nLesson flow: Reflect: Four Genres, One Process — and Hand It On → Warm-Up Bridge → Process (6 min) → Process assessment — Assessment — four genres, and hand it on→ I Do — What Never Changed → We Do — Four Charts, One Wall → You Do — Hand It On → Close"
       }
      ]
     }
