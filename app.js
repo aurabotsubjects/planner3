@@ -567,17 +567,13 @@ function reliefPrint(){const d=$('#rD').value;S.relief[d]=$('#rN').value;save();
 /* full 'Lesson Summary' paragraphs for the OneNote paste */
 /* compact Spelling paragraph: pattern, intention, a few words, what happens, practice activity */
 function spellCompact(p){const L=String(p.summary||'').split('\n').map(x=>x.trim()).filter(Boolean),get=re=>{const l=L.find(x=>re.test(x));return l?l.replace(/^[^:]+:\s*/,''):''};
- const cl=s=>s.replace(/\(meaning: ([^.)]*)[^)]*\)/,'(meaning: $1)').replace(/\s+/g,' ').trim(),o=[];
- const head=L[0]||'';o.push(head.replace(/\s*\(formative[^)]*\)/i,'')+'.');
- const li=get(/^Learning intention:/);if(li)o.push('Learning intention: '+cl(li));
- const cw=get(/^Chart words:/);if(cw){const w=cw.split(/,\s*/);o.push('Chart words: '+w.slice(0,6).join(', ')+(w.length>6?'…':'')+'.')}
- const y5=L.find(x=>/^Year 5:/.test(x)),y6=L.find(x=>/^Year 6:/.test(x));
- const ow=(x)=>x?x.replace(/^Year \d:\s*/,'').split(/\s*\(/)[0]:'';
- if(L.some(x=>/^Chart lesson/.test(x)))o.push('Chart lesson (25 min) then Our Words (15 min): Year 5 '+ow(y5)+', Year 6 '+ow(y6)+'.');
- else if(L.some(x=>/^Review lesson/.test(x)))o.push('Review lesson (25 min): reread the three charts, spell words aloud and review one word on the Word Grid. Our Words review (10 min): read and spell all eight words with a partner.');
- const fa=L.find(x=>/^Friday assessment/.test(x));if(fa)o.push('Friday assessment: a closed sort then an open sort of this week’s chart words, with the Our Words lists.');
- const pr=get(/^Practice activity:/);if(pr)o.push('Practice: '+pr+'.');
- const wb=L.find(x=>/^Whiteboard/.test(x));if(wb)o.push('Whiteboard: '+wb.replace(/^[^:]+:\s*/,'').replace(/\s*\(.*$/,'')+'.');
+ const o=[],head=(L[0]||'').replace(/\s*\(formative[^)]*\)/i,'').replace(/\.$/,'');o.push(head+'.');
+ const li=get(/^Learning intention:/);if(li)o.push('LI: '+li.replace(/^We are learning to /i,'To ').replace(/\s*\(meaning:[\s\S]*$/,'').replace(/\.$/,'')+'.');
+ const cw=get(/^Chart words:/);if(cw){const w=cw.split(/,\s*/);o.push('Words: '+w.slice(0,4).join(', ')+(w.length>4?'…':'')+'.')}
+ if(L.some(x=>/^Chart lesson/.test(x)))o.push('Chart lesson (25 min) + Our Words (15 min).');
+ else if(L.some(x=>/^Review lesson/.test(x)))o.push('Review lesson (25 min) + Our Words review (10 min).');
+ if(L.some(x=>/^Friday assessment/.test(x)))o.push('Friday assessment: closed and open sort.');
+ const pr=get(/^Practice activity:/);if(pr)o.push('Practice: '+((pr.match(/^[^(]*(\([^)]*\))?/)||[pr])[0]).trim()+'.');
  return o.join(' ')}
 function oneNoteBody(b){const flat=p=>p.sk==='spelling'?spellCompact(p):String(p.summary||'').split('\n').map(x=>x.trim()).filter(Boolean).join(' ').replace(/\s+/g,' ');
  const D=t=>`<div style="font-size:11px;margin-top:4px">${t}</div>`,o=[];
