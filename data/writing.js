@@ -2242,6 +2242,1226 @@ window.WRITING_LESSON_DATA = {
      ]
     }
    ]
+  },
+  {
+   "name": "Term 1 — Vocabulary Focus: Story words: people, feelings, places and action",
+   "weeks": [
+    {
+     "name": "Week 1: reminisce · anecdote · momentous · nostalgic",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "reminisce (verb)",
+       "summary": "WALT: We are learning what the verb “reminisce” means and how to use it in our own writing.\nWord: reminisce (verb) — say it: rem-ih-NISS\nMeaning: to think or talk happily about things that happened in the past\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "anecdote (noun)",
+       "summary": "WALT: We are learning what the noun “anecdote” means and how to use it in our own writing.\nWord: anecdote (noun) — say it: AN-ek-dote\nMeaning: a short, interesting story about something that really happened\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "momentous (adjective)",
+       "summary": "WALT: We are learning what the adjective “momentous” means and how to use it in our own writing.\nWord: momentous (adjective) — say it: moh-MEN-tus\nMeaning: very important, because it changes things or will be remembered for a long time\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "nostalgic (adjective)",
+       "summary": "WALT: We are learning what the adjective “nostalgic” means and how to use it in our own writing.\nWord: nostalgic (adjective) — say it: noss-TAL-jik\nMeaning: feeling a warm, slightly sad longing for happy times in the past\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: reminisce, anecdote, momentous, nostalgic.\nWords: reminisce, anecdote, momentous, nostalgic\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 2: pungent · cacophony · tantalising · gnarled",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "pungent (adjective)",
+       "summary": "WALT: We are learning what the adjective “pungent” means and how to use it in our own writing.\nWord: pungent (adjective) — say it: PUN-jent\nMeaning: having a very strong, sharp smell or taste\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "cacophony (noun)",
+       "summary": "WALT: We are learning what the noun “cacophony” means and how to use it in our own writing.\nWord: cacophony (noun) — say it: ka-KOFF-uh-nee\nMeaning: a loud, harsh mixture of sounds that don't go together\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "tantalising (adjective)",
+       "summary": "WALT: We are learning what the adjective “tantalising” means and how to use it in our own writing.\nWord: tantalising (adjective) — say it: TAN-tuh-ly-zing\nMeaning: making you really want something that you can't have yet\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "gnarled (adjective)",
+       "summary": "WALT: We are learning what the adjective “gnarled” means and how to use it in our own writing.\nWord: gnarled (adjective) — say it: NARLD\nMeaning: rough, twisted and knotted, usually because of being very old\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: pungent, cacophony, tantalising, gnarled.\nWords: pungent, cacophony, tantalising, gnarled\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 3: dilemma · predicament · anticipation · resolute",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "dilemma (noun)",
+       "summary": "WALT: We are learning what the noun “dilemma” means and how to use it in our own writing.\nWord: dilemma (noun) — say it: dih-LEM-uh\nMeaning: a hard choice between two things, where neither is perfect\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "predicament (noun)",
+       "summary": "WALT: We are learning what the noun “predicament” means and how to use it in our own writing.\nWord: predicament (noun) — say it: pre-DIK-uh-ment\nMeaning: a difficult, unpleasant or embarrassing situation that is hard to get out of\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "anticipation (noun)",
+       "summary": "WALT: We are learning what the noun “anticipation” means and how to use it in our own writing.\nWord: anticipation (noun) — say it: an-tiss-ih-PAY-shun\nMeaning: the excited feeling of waiting for something that is about to happen\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "resolute (adjective)",
+       "summary": "WALT: We are learning what the adjective “resolute” means and how to use it in our own writing.\nWord: resolute (adjective) — say it: REZ-uh-loot\nMeaning: very determined; not willing to give up or change your mind\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: dilemma, predicament, anticipation, resolute.\nWords: dilemma, predicament, anticipation, resolute\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 4: desolate · secluded · dilapidated · ominous",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "desolate (adjective)",
+       "summary": "WALT: We are learning what the adjective “desolate” means and how to use it in our own writing.\nWord: desolate (adjective) — say it: DES-oh-lit\nMeaning: empty, bare and lonely, with no people or life around\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "secluded (adjective)",
+       "summary": "WALT: We are learning what the adjective “secluded” means and how to use it in our own writing.\nWord: secluded (adjective) — say it: sih-KLOO-did\nMeaning: private and hidden away from other people\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "dilapidated (adjective)",
+       "summary": "WALT: We are learning what the adjective “dilapidated” means and how to use it in our own writing.\nWord: dilapidated (adjective) — say it: dih-LAP-ih-day-tid\nMeaning: old and falling to pieces because it hasn't been looked after\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "ominous (adjective)",
+       "summary": "WALT: We are learning what the adjective “ominous” means and how to use it in our own writing.\nWord: ominous (adjective) — say it: OM-ih-nus\nMeaning: giving the feeling that something bad is about to happen\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: desolate, secluded, dilapidated, ominous.\nWords: desolate, secluded, dilapidated, ominous\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 5: trepidation · exasperated · frantic · plummet",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "trepidation (noun)",
+       "summary": "WALT: We are learning what the noun “trepidation” means and how to use it in our own writing.\nWord: trepidation (noun) — say it: trep-ih-DAY-shun\nMeaning: a feeling of fear or worry about something that is about to happen\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "exasperated (adjective)",
+       "summary": "WALT: We are learning what the adjective “exasperated” means and how to use it in our own writing.\nWord: exasperated (adjective) — say it: ig-ZAS-per-ay-tid\nMeaning: very annoyed and frustrated because something keeps going wrong\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "frantic (adjective)",
+       "summary": "WALT: We are learning what the adjective “frantic” means and how to use it in our own writing.\nWord: frantic (adjective) — say it: FRAN-tik\nMeaning: wild and hurried because of worry or fear\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "plummet (verb)",
+       "summary": "WALT: We are learning what the verb “plummet” means and how to use it in our own writing.\nWord: plummet (verb) — say it: PLUM-it\nMeaning: to fall very quickly and suddenly a long way\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: trepidation, exasperated, frantic, plummet.\nWords: trepidation, exasperated, frantic, plummet\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 6: elated · rueful · bittersweet · solace",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "elated (adjective)",
+       "summary": "WALT: We are learning what the adjective “elated” means and how to use it in our own writing.\nWord: elated (adjective) — say it: ee-LAY-tid\nMeaning: extremely happy and excited\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "rueful (adjective)",
+       "summary": "WALT: We are learning what the adjective “rueful” means and how to use it in our own writing.\nWord: rueful (adjective) — say it: ROO-ful\nMeaning: showing that you feel a little sorry or regretful about something, often in a gentle way\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "bittersweet (adjective)",
+       "summary": "WALT: We are learning what the adjective “bittersweet” means and how to use it in our own writing.\nWord: bittersweet (adjective) — say it: BIT-er-sweet\nMeaning: happy and sad at the same time\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "solace (noun)",
+       "summary": "WALT: We are learning what the noun “solace” means and how to use it in our own writing.\nWord: solace (noun) — say it: SOL-iss\nMeaning: comfort when you are feeling sad or worried\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: elated, rueful, bittersweet, solace.\nWords: elated, rueful, bittersweet, solace\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 7: meticulous · scrutinise · concise · ambiguous",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "meticulous (adjective)",
+       "summary": "WALT: We are learning what the adjective “meticulous” means and how to use it in our own writing.\nWord: meticulous (adjective) — say it: meh-TIK-yoo-lus\nMeaning: taking great care to get every small detail right\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "scrutinise (verb)",
+       "summary": "WALT: We are learning what the verb “scrutinise” means and how to use it in our own writing.\nWord: scrutinise (verb) — say it: SKROO-tih-nize\nMeaning: to look at or examine something very closely and carefully\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "concise (adjective)",
+       "summary": "WALT: We are learning what the adjective “concise” means and how to use it in our own writing.\nWord: concise (adjective) — say it: kon-SICE\nMeaning: short and clear, using no unnecessary words\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "ambiguous (adjective)",
+       "summary": "WALT: We are learning what the adjective “ambiguous” means and how to use it in our own writing.\nWord: ambiguous (adjective) — say it: am-BIG-yoo-us\nMeaning: having more than one possible meaning, so it is unclear\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: meticulous, scrutinise, concise, ambiguous.\nWords: meticulous, scrutinise, concise, ambiguous\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 8: tactful · empathy · candid · insightful",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "tactful (adjective)",
+       "summary": "WALT: We are learning what the adjective “tactful” means and how to use it in our own writing.\nWord: tactful (adjective) — say it: TAKT-ful\nMeaning: careful not to upset or embarrass someone by what you say\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "empathy (noun)",
+       "summary": "WALT: We are learning what the noun “empathy” means and how to use it in our own writing.\nWord: empathy (noun) — say it: EM-path-ee\nMeaning: the ability to understand and share another person's feelings\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "candid (adjective)",
+       "summary": "WALT: We are learning what the adjective “candid” means and how to use it in our own writing.\nWord: candid (adjective) — say it: KAN-did\nMeaning: honest and open, saying what you really think\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "insightful (adjective)",
+       "summary": "WALT: We are learning what the adjective “insightful” means and how to use it in our own writing.\nWord: insightful (adjective) — say it: IN-site-ful\nMeaning: showing a clever and deep understanding of something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: tactful, empathy, candid, insightful.\nWords: tactful, empathy, candid, insightful\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 9: saunter · trudge · lurch · gingerly",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "saunter (verb)",
+       "summary": "WALT: We are learning what the verb “saunter” means and how to use it in our own writing.\nWord: saunter (verb) — say it: SAWN-ter\nMeaning: to walk in a slow, relaxed and confident way\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "trudge (verb)",
+       "summary": "WALT: We are learning what the verb “trudge” means and how to use it in our own writing.\nWord: trudge (verb) — say it: TRUJ\nMeaning: to walk slowly and heavily because you are tired or unhappy\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "lurch (verb)",
+       "summary": "WALT: We are learning what the verb “lurch” means and how to use it in our own writing.\nWord: lurch (verb) — say it: LERCH\nMeaning: to make a sudden, unsteady, jerky movement\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "gingerly (adverb)",
+       "summary": "WALT: We are learning what the adverb “gingerly” means and how to use it in our own writing.\nWord: gingerly (adverb) — say it: JIN-jer-lee\nMeaning: in a very careful and gentle way, so you don't cause hurt or damage\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: saunter, trudge, lurch, gingerly.\nWords: saunter, trudge, lurch, gingerly\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 10: jubilant · flabbergasted · captivated · exhilarated",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "jubilant (adjective)",
+       "summary": "WALT: We are learning what the adjective “jubilant” means and how to use it in our own writing.\nWord: jubilant (adjective) — say it: JOO-bih-lent\nMeaning: extremely happy, especially because of a success\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "flabbergasted (adjective)",
+       "summary": "WALT: We are learning what the adjective “flabbergasted” means and how to use it in our own writing.\nWord: flabbergasted (adjective) — say it: FLAB-er-gas-tid\nMeaning: so shocked and surprised that you can hardly speak\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "captivated (adjective)",
+       "summary": "WALT: We are learning what the adjective “captivated” means and how to use it in our own writing.\nWord: captivated (adjective) — say it: KAP-tih-vay-tid\nMeaning: so interested in something that you can't stop paying attention to it\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "exhilarated (adjective)",
+       "summary": "WALT: We are learning what the adjective “exhilarated” means and how to use it in our own writing.\nWord: exhilarated (adjective) — say it: ig-ZIL-uh-ray-tid\nMeaning: feeling very happy, excited and full of energy\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: jubilant, flabbergasted, captivated, exhilarated.\nWords: jubilant, flabbergasted, captivated, exhilarated\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Term 2 — Vocabulary Focus: Explaining words: wondering, finding out and how things work",
+   "weeks": [
+    {
+     "name": "Week 1: phenomenon · intriguing · perplexed · marvel",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "phenomenon (noun)",
+       "summary": "WALT: We are learning what the noun “phenomenon” means and how to use it in our own writing.\nWord: phenomenon (noun) — say it: feh-NOM-ih-non\nMeaning: something that happens or exists, especially something unusual that people want to explain\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "intriguing (adjective)",
+       "summary": "WALT: We are learning what the adjective “intriguing” means and how to use it in our own writing.\nWord: intriguing (adjective) — say it: in-TREE-ging\nMeaning: very interesting because it is unusual or mysterious\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "perplexed (adjective)",
+       "summary": "WALT: We are learning what the adjective “perplexed” means and how to use it in our own writing.\nWord: perplexed (adjective) — say it: per-PLEKST\nMeaning: confused and puzzled because you can't understand something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "marvel (verb)",
+       "summary": "WALT: We are learning what the verb “marvel” means and how to use it in our own writing.\nWord: marvel (verb) — say it: MAR-vul\nMeaning: to be filled with wonder and amazement at something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: phenomenon, intriguing, perplexed, marvel.\nWords: phenomenon, intriguing, perplexed, marvel\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 2: verify · credible · consult · thorough",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "verify (verb)",
+       "summary": "WALT: We are learning what the verb “verify” means and how to use it in our own writing.\nWord: verify (verb) — say it: VAIR-ih-fy\nMeaning: to check or prove that something is true or correct\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "credible (adjective)",
+       "summary": "WALT: We are learning what the adjective “credible” means and how to use it in our own writing.\nWord: credible (adjective) — say it: KRED-ih-bul\nMeaning: able to be believed or trusted\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "consult (verb)",
+       "summary": "WALT: We are learning what the verb “consult” means and how to use it in our own writing.\nWord: consult (verb) — say it: kon-SULT\nMeaning: to go to a person, book or website for information or advice\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "thorough (adjective)",
+       "summary": "WALT: We are learning what the adjective “thorough” means and how to use it in our own writing.\nWord: thorough (adjective) — say it: THUH-ruh\nMeaning: complete and careful, with nothing left out\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: verify, credible, consult, thorough.\nWords: verify, credible, consult, thorough\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 3: initially · subsequently · simultaneously · prior",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "initially (adverb)",
+       "summary": "WALT: We are learning what the adverb “initially” means and how to use it in our own writing.\nWord: initially (adverb) — say it: ih-NISH-uh-lee\nMeaning: at the beginning; first\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "subsequently (adverb)",
+       "summary": "WALT: We are learning what the adverb “subsequently” means and how to use it in our own writing.\nWord: subsequently (adverb) — say it: SUB-seh-kwent-lee\nMeaning: after that; later, as the next thing that happened\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "simultaneously (adverb)",
+       "summary": "WALT: We are learning what the adverb “simultaneously” means and how to use it in our own writing.\nWord: simultaneously (adverb) — say it: sim-ul-TAY-nee-us-lee\nMeaning: at exactly the same time\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "prior (adjective)",
+       "summary": "WALT: We are learning what the adjective “prior” means and how to use it in our own writing.\nWord: prior (adjective) — say it: PRY-er\nMeaning: happening before something else\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: initially, subsequently, simultaneously, prior.\nWords: initially, subsequently, simultaneously, prior\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 4: fundamental · transform · emerge · vital",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "fundamental (adjective)",
+       "summary": "WALT: We are learning what the adjective “fundamental” means and how to use it in our own writing.\nWord: fundamental (adjective) — say it: fun-duh-MEN-tul\nMeaning: the most basic and important part that everything else depends on\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "transform (verb)",
+       "summary": "WALT: We are learning what the verb “transform” means and how to use it in our own writing.\nWord: transform (verb) — say it: trans-FORM\nMeaning: to change something completely, usually into something better\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "emerge (verb)",
+       "summary": "WALT: We are learning what the verb “emerge” means and how to use it in our own writing.\nWord: emerge (verb) — say it: ih-MERJ\nMeaning: to come out from somewhere and become seen\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "vital (adjective)",
+       "summary": "WALT: We are learning what the adjective “vital” means and how to use it in our own writing.\nWord: vital (adjective) — say it: VY-tul\nMeaning: extremely important or necessary\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: fundamental, transform, emerge, vital.\nWords: fundamental, transform, emerge, vital\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 5: consequence · erode · accumulate · ignite",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "consequence (noun)",
+       "summary": "WALT: We are learning what the noun “consequence” means and how to use it in our own writing.\nWord: consequence (noun) — say it: KON-sih-kwens\nMeaning: a result or effect of an action\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "erode (verb)",
+       "summary": "WALT: We are learning what the verb “erode” means and how to use it in our own writing.\nWord: erode (verb) — say it: ih-RODE\nMeaning: to slowly wear away or destroy something, often by wind, water or ice\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "accumulate (verb)",
+       "summary": "WALT: We are learning what the verb “accumulate” means and how to use it in our own writing.\nWord: accumulate (verb) — say it: uh-KYOO-myoo-late\nMeaning: to gradually gather or pile up over time\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "ignite (verb)",
+       "summary": "WALT: We are learning what the verb “ignite” means and how to use it in our own writing.\nWord: ignite (verb) — say it: ig-NITE\nMeaning: to catch fire, or to make something start burning\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: consequence, erode, accumulate, ignite.\nWords: consequence, erode, accumulate, ignite\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 6: depict · annotate · conclude · significant",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "depict (verb)",
+       "summary": "WALT: We are learning what the verb “depict” means and how to use it in our own writing.\nWord: depict (verb) — say it: dih-PIKT\nMeaning: to show or represent something in a picture or words\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "annotate (verb)",
+       "summary": "WALT: We are learning what the verb “annotate” means and how to use it in our own writing.\nWord: annotate (verb) — say it: AN-oh-tate\nMeaning: to add notes, labels or comments to explain something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "conclude (verb)",
+       "summary": "WALT: We are learning what the verb “conclude” means and how to use it in our own writing.\nWord: conclude (verb) — say it: kon-KLOOD\nMeaning: to end something, or to decide something after thinking about the facts\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "significant (adjective)",
+       "summary": "WALT: We are learning what the adjective “significant” means and how to use it in our own writing.\nWord: significant (adjective) — say it: sig-NIF-ih-kunt\nMeaning: important or large enough to be noticed or to matter\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: depict, annotate, conclude, significant.\nWords: depict, annotate, conclude, significant\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 7: clarify · jargon · comprehend · convoluted",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "clarify (verb)",
+       "summary": "WALT: We are learning what the verb “clarify” means and how to use it in our own writing.\nWord: clarify (verb) — say it: KLAIR-ih-fy\nMeaning: to make something clearer and easier to understand\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "jargon (noun)",
+       "summary": "WALT: We are learning what the noun “jargon” means and how to use it in our own writing.\nWord: jargon (noun) — say it: JAR-gun\nMeaning: special words used by a particular group that other people may not understand\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "comprehend (verb)",
+       "summary": "WALT: We are learning what the verb “comprehend” means and how to use it in our own writing.\nWord: comprehend (verb) — say it: kom-pree-HEND\nMeaning: to understand something fully\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "convoluted (adjective)",
+       "summary": "WALT: We are learning what the adjective “convoluted” means and how to use it in our own writing.\nWord: convoluted (adjective) — say it: KON-voh-loo-tid\nMeaning: very complicated and hard to follow\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: clarify, jargon, comprehend, convoluted.\nWords: clarify, jargon, comprehend, convoluted\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 8: decipher · elaborate · demonstrate · enlighten",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "decipher (verb)",
+       "summary": "WALT: We are learning what the verb “decipher” means and how to use it in our own writing.\nWord: decipher (verb) — say it: dih-SY-fer\nMeaning: to work out the meaning of something that is hard to read or understand\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "elaborate (verb)",
+       "summary": "WALT: We are learning what the verb “elaborate” means and how to use it in our own writing.\nWord: elaborate (verb) — say it: ih-LAB-oh-rate\nMeaning: to add more detail or information to explain something further\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "demonstrate (verb)",
+       "summary": "WALT: We are learning what the verb “demonstrate” means and how to use it in our own writing.\nWord: demonstrate (verb) — say it: DEM-un-strate\nMeaning: to show how something works or is done\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "enlighten (verb)",
+       "summary": "WALT: We are learning what the verb “enlighten” means and how to use it in our own writing.\nWord: enlighten (verb) — say it: en-LY-ten\nMeaning: to give someone information so they understand something better\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: decipher, elaborate, demonstrate, enlighten.\nWords: decipher, elaborate, demonstrate, enlighten\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 9: precise · refine · eliminate · enhance",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "precise (adjective)",
+       "summary": "WALT: We are learning what the adjective “precise” means and how to use it in our own writing.\nWord: precise (adjective) — say it: pree-SICE\nMeaning: exact and accurate in every detail\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "refine (verb)",
+       "summary": "WALT: We are learning what the verb “refine” means and how to use it in our own writing.\nWord: refine (verb) — say it: rih-FINE\nMeaning: to improve something by making small changes\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "eliminate (verb)",
+       "summary": "WALT: We are learning what the verb “eliminate” means and how to use it in our own writing.\nWord: eliminate (verb) — say it: ih-LIM-ih-nate\nMeaning: to remove or get rid of something completely\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "enhance (verb)",
+       "summary": "WALT: We are learning what the verb “enhance” means and how to use it in our own writing.\nWord: enhance (verb) — say it: en-HANCE\nMeaning: to make something better, stronger or more attractive\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: precise, refine, eliminate, enhance.\nWords: precise, refine, eliminate, enhance\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 10: articulate · engrossed · enthral · expertise",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "articulate (adjective)",
+       "summary": "WALT: We are learning what the adjective “articulate” means and how to use it in our own writing.\nWord: articulate (adjective) — say it: ar-TIK-yoo-lit\nMeaning: able to express ideas clearly and well in words\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "engrossed (adjective)",
+       "summary": "WALT: We are learning what the adjective “engrossed” means and how to use it in our own writing.\nWord: engrossed (adjective) — say it: en-GROHST\nMeaning: so interested in something that you don't notice anything else\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "enthral (verb)",
+       "summary": "WALT: We are learning what the verb “enthral” means and how to use it in our own writing.\nWord: enthral (verb) — say it: en-THRAWL\nMeaning: to hold someone's attention completely, as if under a spell\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "expertise (noun)",
+       "summary": "WALT: We are learning what the noun “expertise” means and how to use it in our own writing.\nWord: expertise (noun) — say it: ek-sper-TEEZ\nMeaning: special skill or knowledge in a particular area\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: articulate, engrossed, enthral, expertise.\nWords: articulate, engrossed, enthral, expertise\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Term 3 — Vocabulary Focus: Persuading words: making a case and speaking up",
+   "weeks": [
+    {
+     "name": "Week 1: advocate · injustice · reform · pressing",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "advocate (verb)",
+       "summary": "WALT: We are learning what the verb “advocate” means and how to use it in our own writing.\nWord: advocate (verb) — say it: AD-voh-kate\nMeaning: to publicly support or speak up for something or someone\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "injustice (noun)",
+       "summary": "WALT: We are learning what the noun “injustice” means and how to use it in our own writing.\nWord: injustice (noun) — say it: in-JUS-tis\nMeaning: a situation that is unfair, where people are not treated equally or rightly\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "reform (noun)",
+       "summary": "WALT: We are learning what the noun “reform” means and how to use it in our own writing.\nWord: reform (noun) — say it: rih-FORM\nMeaning: a change made to improve something, especially a rule or system\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "pressing (adjective)",
+       "summary": "WALT: We are learning what the adjective “pressing” means and how to use it in our own writing.\nWord: pressing (adjective) — say it: PRESS-ing\nMeaning: needing to be dealt with immediately; urgent\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: advocate, injustice, reform, pressing.\nWords: advocate, injustice, reform, pressing\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 2: compelling · valid · justify · irrefutable",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "compelling (adjective)",
+       "summary": "WALT: We are learning what the adjective “compelling” means and how to use it in our own writing.\nWord: compelling (adjective) — say it: kom-PEL-ing\nMeaning: so strong or interesting that it makes you believe it or pay attention\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "valid (adjective)",
+       "summary": "WALT: We are learning what the adjective “valid” means and how to use it in our own writing.\nWord: valid (adjective) — say it: VAL-id\nMeaning: sensible and reasonable, based on good thinking; or officially acceptable\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "justify (verb)",
+       "summary": "WALT: We are learning what the verb “justify” means and how to use it in our own writing.\nWord: justify (verb) — say it: JUS-tih-fy\nMeaning: to give good reasons to show that something is right or fair\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "irrefutable (adjective)",
+       "summary": "WALT: We are learning what the adjective “irrefutable” means and how to use it in our own writing.\nWord: irrefutable (adjective) — say it: ih-reh-FYOO-tuh-bul\nMeaning: impossible to prove wrong\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: compelling, valid, justify, irrefutable.\nWords: compelling, valid, justify, irrefutable\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 3: influential · petition · appeal · unanimous",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "influential (adjective)",
+       "summary": "WALT: We are learning what the adjective “influential” means and how to use it in our own writing.\nWord: influential (adjective) — say it: in-floo-EN-shul\nMeaning: having the power to change what people think or do\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "petition (noun)",
+       "summary": "WALT: We are learning what the noun “petition” means and how to use it in our own writing.\nWord: petition (noun) — say it: peh-TISH-un\nMeaning: a written request signed by many people asking someone in power to do something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "appeal (verb)",
+       "summary": "WALT: We are learning what the verb “appeal” means and how to use it in our own writing.\nWord: appeal (verb) — say it: uh-PEEL\nMeaning: to make a serious request to someone, or to try to win their support\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "unanimous (adjective)",
+       "summary": "WALT: We are learning what the adjective “unanimous” means and how to use it in our own writing.\nWord: unanimous (adjective) — say it: yoo-NAN-ih-mus\nMeaning: agreed on by everyone, with no one disagreeing\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: influential, petition, appeal, unanimous.\nWords: influential, petition, appeal, unanimous\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 4: assert · adamant · propose · contend",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "assert (verb)",
+       "summary": "WALT: We are learning what the verb “assert” means and how to use it in our own writing.\nWord: assert (verb) — say it: uh-SERT\nMeaning: to state firmly and confidently that something is true\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "adamant (adjective)",
+       "summary": "WALT: We are learning what the adjective “adamant” means and how to use it in our own writing.\nWord: adamant (adjective) — say it: AD-uh-ment\nMeaning: completely sure and refusing to change your mind\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "propose (verb)",
+       "summary": "WALT: We are learning what the verb “propose” means and how to use it in our own writing.\nWord: propose (verb) — say it: proh-POZE\nMeaning: to suggest an idea or plan for people to think about\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "contend (verb)",
+       "summary": "WALT: We are learning what the verb “contend” means and how to use it in our own writing.\nWord: contend (verb) — say it: kon-TEND\nMeaning: to argue or state that something is true\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: assert, adamant, propose, contend.\nWords: assert, adamant, propose, contend\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 5: crucial · detrimental · beneficial · substantial",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "crucial (adjective)",
+       "summary": "WALT: We are learning what the adjective “crucial” means and how to use it in our own writing.\nWord: crucial (adjective) — say it: KROO-shul\nMeaning: extremely important, because other things depend on it\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "detrimental (adjective)",
+       "summary": "WALT: We are learning what the adjective “detrimental” means and how to use it in our own writing.\nWord: detrimental (adjective) — say it: det-rih-MEN-tul\nMeaning: causing harm or damage\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "beneficial (adjective)",
+       "summary": "WALT: We are learning what the adjective “beneficial” means and how to use it in our own writing.\nWord: beneficial (adjective) — say it: ben-eh-FISH-ul\nMeaning: helpful and good for you\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "substantial (adjective)",
+       "summary": "WALT: We are learning what the adjective “substantial” means and how to use it in our own writing.\nWord: substantial (adjective) — say it: sub-STAN-shul\nMeaning: large in amount, size or importance\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: crucial, detrimental, beneficial, substantial.\nWords: crucial, detrimental, beneficial, substantial\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 6: acknowledge · concede · compromise · feasible",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "acknowledge (verb)",
+       "summary": "WALT: We are learning what the verb “acknowledge” means and how to use it in our own writing.\nWord: acknowledge (verb) — say it: ak-NOL-ij\nMeaning: to accept or admit that something is true or exists\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "concede (verb)",
+       "summary": "WALT: We are learning what the verb “concede” means and how to use it in our own writing.\nWord: concede (verb) — say it: kon-SEED\nMeaning: to admit, often unwillingly, that something is true; or to allow the other side to win something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "compromise (noun)",
+       "summary": "WALT: We are learning what the noun “compromise” means and how to use it in our own writing.\nWord: compromise (noun) — say it: KOM-pruh-mize\nMeaning: an agreement where each side gives up something to settle an argument\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "feasible (adjective)",
+       "summary": "WALT: We are learning what the adjective “feasible” means and how to use it in our own writing.\nWord: feasible (adjective) — say it: FEE-zih-bul\nMeaning: possible and practical to do\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: acknowledge, concede, compromise, feasible.\nWords: acknowledge, concede, compromise, feasible\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 7: biased · dubious · rational · sceptical",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "biased (adjective)",
+       "summary": "WALT: We are learning what the adjective “biased” means and how to use it in our own writing.\nWord: biased (adjective) — say it: BY-ust\nMeaning: unfairly favouring one side over another\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "dubious (adjective)",
+       "summary": "WALT: We are learning what the adjective “dubious” means and how to use it in our own writing.\nWord: dubious (adjective) — say it: DYOO-bee-us\nMeaning: not sure whether something is true or good; doubtful\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "rational (adjective)",
+       "summary": "WALT: We are learning what the adjective “rational” means and how to use it in our own writing.\nWord: rational (adjective) — say it: RASH-uh-nul\nMeaning: based on clear, sensible thinking rather than feelings\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "sceptical (adjective)",
+       "summary": "WALT: We are learning what the adjective “sceptical” means and how to use it in our own writing.\nWord: sceptical (adjective) — say it: SKEP-tih-kul\nMeaning: not easily convinced; having doubts\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: biased, dubious, rational, sceptical.\nWords: biased, dubious, rational, sceptical\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 8: enunciate · emphasise · eloquent · composed",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "enunciate (verb)",
+       "summary": "WALT: We are learning what the verb “enunciate” means and how to use it in our own writing.\nWord: enunciate (verb) — say it: ih-NUN-see-ate\nMeaning: to say words clearly and carefully\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "emphasise (verb)",
+       "summary": "WALT: We are learning what the verb “emphasise” means and how to use it in our own writing.\nWord: emphasise (verb) — say it: EM-fuh-size\nMeaning: to give special importance to something so people notice it\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "eloquent (adjective)",
+       "summary": "WALT: We are learning what the adjective “eloquent” means and how to use it in our own writing.\nWord: eloquent (adjective) — say it: EL-oh-kwent\nMeaning: able to speak or write in a fluent, powerful and moving way\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "composed (adjective)",
+       "summary": "WALT: We are learning what the adjective “composed” means and how to use it in our own writing.\nWord: composed (adjective) — say it: kom-POHZD\nMeaning: calm and in control of your feelings\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: enunciate, emphasise, eloquent, composed.\nWords: enunciate, emphasise, eloquent, composed\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 9: poised · deliberate · fluent · persevere",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "poised (adjective)",
+       "summary": "WALT: We are learning what the adjective “poised” means and how to use it in our own writing.\nWord: poised (adjective) — say it: POYZD\nMeaning: calm, confident and in control; or ready to act\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "deliberate (adjective)",
+       "summary": "WALT: We are learning what the adjective “deliberate” means and how to use it in our own writing.\nWord: deliberate (adjective) — say it: dih-LIB-er-it\nMeaning: done on purpose, carefully and slowly\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "fluent (adjective)",
+       "summary": "WALT: We are learning what the adjective “fluent” means and how to use it in our own writing.\nWord: fluent (adjective) — say it: FLOO-ent\nMeaning: able to speak or read smoothly and easily, without stopping\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "persevere (verb)",
+       "summary": "WALT: We are learning what the verb “persevere” means and how to use it in our own writing.\nWord: persevere (verb) — say it: per-seh-VEER\nMeaning: to keep trying even when something is difficult\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: poised, deliberate, fluent, persevere.\nWords: poised, deliberate, fluent, persevere\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 10: rousing · ovation · resounding · galvanise",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "rousing (adjective)",
+       "summary": "WALT: We are learning what the adjective “rousing” means and how to use it in our own writing.\nWord: rousing (adjective) — say it: ROW-zing\nMeaning: exciting and full of energy, making people feel enthusiastic\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "ovation (noun)",
+       "summary": "WALT: We are learning what the noun “ovation” means and how to use it in our own writing.\nWord: ovation (noun) — say it: oh-VAY-shun\nMeaning: loud and long clapping from an audience to show great approval\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "resounding (adjective)",
+       "summary": "WALT: We are learning what the adjective “resounding” means and how to use it in our own writing.\nWord: resounding (adjective) — say it: rih-ZOWN-ding\nMeaning: very loud and echoing; or very clear and complete\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "galvanise (verb)",
+       "summary": "WALT: We are learning what the verb “galvanise” means and how to use it in our own writing.\nWord: galvanise (verb) — say it: GAL-vuh-nize\nMeaning: to shock or excite people into taking action\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: rousing, ovation, resounding, galvanise.\nWords: rousing, ovation, resounding, galvanise\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Term 4 — Vocabulary Focus: Poet's words: looking closely, light, sound and feeling",
+   "weeks": [
+    {
+     "name": "Week 1: intricate · minuscule · translucent · peer",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "intricate (adjective)",
+       "summary": "WALT: We are learning what the adjective “intricate” means and how to use it in our own writing.\nWord: intricate (adjective) — say it: IN-trih-kit\nMeaning: having lots of small parts or details that fit together in a complicated way\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "minuscule (adjective)",
+       "summary": "WALT: We are learning what the adjective “minuscule” means and how to use it in our own writing.\nWord: minuscule (adjective) — say it: MIN-ih-skyool\nMeaning: extremely small\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "translucent (adjective)",
+       "summary": "WALT: We are learning what the adjective “translucent” means and how to use it in our own writing.\nWord: translucent (adjective) — say it: trans-LOO-sent\nMeaning: letting some light through, but not completely clear\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "peer (verb)",
+       "summary": "WALT: We are learning what the verb “peer” means and how to use it in our own writing.\nWord: peer (verb) — say it: PEER\nMeaning: to look very closely or carefully, especially when it is hard to see\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: intricate, minuscule, translucent, peer.\nWords: intricate, minuscule, translucent, peer\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 2: luminous · gossamer · iridescent · dappled",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "luminous (adjective)",
+       "summary": "WALT: We are learning what the adjective “luminous” means and how to use it in our own writing.\nWord: luminous (adjective) — say it: LOO-mih-nus\nMeaning: giving off light; glowing brightly, especially in the dark\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "gossamer (adjective)",
+       "summary": "WALT: We are learning what the adjective “gossamer” means and how to use it in our own writing.\nWord: gossamer (adjective) — say it: GOSS-uh-mer\nMeaning: extremely light, thin and delicate, like a spider's web\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "iridescent (adjective)",
+       "summary": "WALT: We are learning what the adjective “iridescent” means and how to use it in our own writing.\nWord: iridescent (adjective) — say it: ih-rih-DESS-ent\nMeaning: showing bright colours that seem to change as you look from different angles\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "dappled (adjective)",
+       "summary": "WALT: We are learning what the adjective “dappled” means and how to use it in our own writing.\nWord: dappled (adjective) — say it: DAP-uld\nMeaning: marked with spots or patches of light and shade, or of colour\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: luminous, gossamer, iridescent, dappled.\nWords: luminous, gossamer, iridescent, dappled\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 3: cascade · meander · billow · sprawl",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "cascade (verb)",
+       "summary": "WALT: We are learning what the verb “cascade” means and how to use it in our own writing.\nWord: cascade (verb) — say it: kas-KADE\nMeaning: to fall or pour down quickly in large amounts, like a waterfall\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "meander (verb)",
+       "summary": "WALT: We are learning what the verb “meander” means and how to use it in our own writing.\nWord: meander (verb) — say it: mee-AN-der\nMeaning: to follow a winding, twisting path, or to wander slowly without hurrying\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "billow (verb)",
+       "summary": "WALT: We are learning what the verb “billow” means and how to use it in our own writing.\nWord: billow (verb) — say it: BIL-oh\nMeaning: to swell out and fill with air, or to rise and roll in large waves or clouds\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "sprawl (verb)",
+       "summary": "WALT: We are learning what the verb “sprawl” means and how to use it in our own writing.\nWord: sprawl (verb) — say it: SPRAWL\nMeaning: to lie or sit with arms and legs spread out; or to spread out untidily over a large area\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: cascade, meander, billow, sprawl.\nWords: cascade, meander, billow, sprawl\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 4: brittle · nestle · humble · quiver",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "brittle (adjective)",
+       "summary": "WALT: We are learning what the adjective “brittle” means and how to use it in our own writing.\nWord: brittle (adjective) — say it: BRIT-ul\nMeaning: hard but easily broken or snapped\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "nestle (verb)",
+       "summary": "WALT: We are learning what the verb “nestle” means and how to use it in our own writing.\nWord: nestle (verb) — say it: NESS-ul\nMeaning: to settle comfortably and snugly, or to be sheltered in a protected place\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "humble (adjective)",
+       "summary": "WALT: We are learning what the adjective “humble” means and how to use it in our own writing.\nWord: humble (adjective) — say it: HUM-bul\nMeaning: not proud or showing off; or simple and ordinary\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "quiver (verb)",
+       "summary": "WALT: We are learning what the verb “quiver” means and how to use it in our own writing.\nWord: quiver (verb) — say it: KWIV-er\nMeaning: to shake slightly with small, fast movements\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: brittle, nestle, humble, quiver.\nWords: brittle, nestle, humble, quiver\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 5: murmur · clamour · reverberate · lull",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "murmur (verb)",
+       "summary": "WALT: We are learning what the verb “murmur” means and how to use it in our own writing.\nWord: murmur (verb) — say it: MER-mer\nMeaning: to make a low, soft, continuous sound, or to speak very quietly\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "clamour (noun)",
+       "summary": "WALT: We are learning what the noun “clamour” means and how to use it in our own writing.\nWord: clamour (noun) — say it: KLAM-er\nMeaning: a loud, confused noise, especially of many people shouting\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "reverberate (verb)",
+       "summary": "WALT: We are learning what the verb “reverberate” means and how to use it in our own writing.\nWord: reverberate (verb) — say it: rih-VER-ber-ate\nMeaning: to echo again and again; to repeat as a sound\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "lull (noun)",
+       "summary": "WALT: We are learning what the noun “lull” means and how to use it in our own writing.\nWord: lull (noun) — say it: LUL\nMeaning: a short, quiet pause when things calm down\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: murmur, clamour, reverberate, lull.\nWords: murmur, clamour, reverberate, lull\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 6: steadfast · wistful · devoted · endearing",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "steadfast (adjective)",
+       "summary": "WALT: We are learning what the adjective “steadfast” means and how to use it in our own writing.\nWord: steadfast (adjective) — say it: STED-fast\nMeaning: loyal and firm; not changing or giving up\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "wistful (adjective)",
+       "summary": "WALT: We are learning what the adjective “wistful” means and how to use it in our own writing.\nWord: wistful (adjective) — say it: WIST-ful\nMeaning: a little sad, longing for something you can't have or that is in the past\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "devoted (adjective)",
+       "summary": "WALT: We are learning what the adjective “devoted” means and how to use it in our own writing.\nWord: devoted (adjective) — say it: dih-VOH-tid\nMeaning: very loving, loyal and caring towards someone or something\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "endearing (adjective)",
+       "summary": "WALT: We are learning what the adjective “endearing” means and how to use it in our own writing.\nWord: endearing (adjective) — say it: en-DEER-ing\nMeaning: making people feel love or fondness\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: steadfast, wistful, devoted, endearing.\nWords: steadfast, wistful, devoted, endearing\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 7: essence · superfluous · succinct · distil",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "essence (noun)",
+       "summary": "WALT: We are learning what the noun “essence” means and how to use it in our own writing.\nWord: essence (noun) — say it: ESS-ens\nMeaning: the most important part or quality of something that makes it what it is\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "superfluous (adjective)",
+       "summary": "WALT: We are learning what the adjective “superfluous” means and how to use it in our own writing.\nWord: superfluous (adjective) — say it: soo-PER-floo-us\nMeaning: more than is needed; unnecessary\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "succinct (adjective)",
+       "summary": "WALT: We are learning what the adjective “succinct” means and how to use it in our own writing.\nWord: succinct (adjective) — say it: suk-SINKT\nMeaning: expressed clearly in only a few words\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "distil (verb)",
+       "summary": "WALT: We are learning what the verb “distil” means and how to use it in our own writing.\nWord: distil (verb) — say it: dis-TIL\nMeaning: to take only the most important part of something; or to purify a liquid\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: essence, superfluous, succinct, distil.\nWords: essence, superfluous, succinct, distil\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 8: cadence · resonate · lilt · solemn",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "cadence (noun)",
+       "summary": "WALT: We are learning what the noun “cadence” means and how to use it in our own writing.\nWord: cadence (noun) — say it: KAY-dens\nMeaning: the rhythm and rise and fall of a voice or of words\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "resonate (verb)",
+       "summary": "WALT: We are learning what the verb “resonate” means and how to use it in our own writing.\nWord: resonate (verb) — say it: REZ-oh-nate\nMeaning: to feel meaningful to someone; or to make a deep sound that lasts\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "lilt (noun)",
+       "summary": "WALT: We are learning what the noun “lilt” means and how to use it in our own writing.\nWord: lilt (noun) — say it: LILT\nMeaning: a pleasant rising and falling in the sound of a voice or music\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "solemn (adjective)",
+       "summary": "WALT: We are learning what the adjective “solemn” means and how to use it in our own writing.\nWord: solemn (adjective) — say it: SOL-um\nMeaning: serious and respectful, without any jokes\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: cadence, resonate, lilt, solemn.\nWords: cadence, resonate, lilt, solemn\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 9: milestone · flourish · ponder · evolve",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "milestone (noun)",
+       "summary": "WALT: We are learning what the noun “milestone” means and how to use it in our own writing.\nWord: milestone (noun) — say it: MILE-stone\nMeaning: an important event or achievement that marks progress\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "flourish (verb)",
+       "summary": "WALT: We are learning what the verb “flourish” means and how to use it in our own writing.\nWord: flourish (verb) — say it: FLUR-ish\nMeaning: to grow strongly and well; to be very successful\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "ponder (verb)",
+       "summary": "WALT: We are learning what the verb “ponder” means and how to use it in our own writing.\nWord: ponder (verb) — say it: PON-der\nMeaning: to think about something carefully for a long time\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "evolve (verb)",
+       "summary": "WALT: We are learning what the verb “evolve” means and how to use it in our own writing.\nWord: evolve (verb) — say it: ih-VOLV\nMeaning: to change and develop slowly over time\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: milestone, flourish, ponder, evolve.\nWords: milestone, flourish, ponder, evolve\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    },
+    {
+     "name": "Week 10: legacy · exquisite · radiant · serene",
+     "days": [
+      {
+       "day": "Monday",
+       "title": "legacy (noun)",
+       "summary": "WALT: We are learning what the noun “legacy” means and how to use it in our own writing.\nWord: legacy (noun) — say it: LEG-uh-see\nMeaning: something left behind for future people to enjoy or learn from\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Tuesday",
+       "title": "exquisite (adjective)",
+       "summary": "WALT: We are learning what the adjective “exquisite” means and how to use it in our own writing.\nWord: exquisite (adjective) — say it: ex-KWIZ-it\nMeaning: extremely beautiful and delicate\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Wednesday",
+       "title": "radiant (adjective)",
+       "summary": "WALT: We are learning what the adjective “radiant” means and how to use it in our own writing.\nWord: radiant (adjective) — say it: RAY-dee-unt\nMeaning: shining brightly; or looking very happy and healthy\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Thursday",
+       "title": "serene (adjective)",
+       "summary": "WALT: We are learning what the adjective “serene” means and how to use it in our own writing.\nWord: serene (adjective) — say it: seh-REEN\nMeaning: calm, peaceful and untroubled\nLength: ~5 minutes\nLesson flow: Write it (1 min) → Guess it (1 min) → Pick it (1 min) → Use it (2 min)"
+      },
+      {
+       "day": "Friday",
+       "title": "Reflect: recall, match, fit it, shine",
+       "summary": "WALT: We are learning to remember and use this week’s four vocabulary words: legacy, exquisite, radiant, serene.\nWords: legacy, exquisite, radiant, serene\nLength: ~5 minutes\nLesson flow: Recall (1 min) → Match (1 min) → Fit it (1 min) → Shine (2 min)"
+      }
+     ]
+    }
+   ]
   }
  ]
 };
