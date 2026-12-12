@@ -334,7 +334,7 @@ function mdHTML(src){const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').r
  return o}
 
 /* ---------- LESSON PLANS (in-app browser, same look as the planner) ---------- */
-function lpStep(d){if(V.lp.sk==='homework'){const n=verses().length+wonders().length;V.lp.day=Math.max(0,Math.min(n-1,(V.lp.day||0)+d));render();return}const s=SRC[V.lp.sk],r=resolve(s,V.lp.sel),L=r.lists[s.lv.length-1]||[];V.lp.day=Math.max(0,Math.min(L.length-1,(V.lp.day||0)+d));render()}
+function lpStep(d){if(V.lp.sk==='homework'){const n=(V.lp.hw==='wonder'?wonders():verses()).length;V.lp.day=Math.max(0,Math.min(n-1,(V.lp.day||0)+d));render();return}const s=SRC[V.lp.sk],r=resolve(s,V.lp.sel),L=r.lists[s.lv.length-1]||[];V.lp.day=Math.max(0,Math.min(L.length-1,(V.lp.day||0)+d));render()}
 
 
 function wonderDoc(w,total){const g=(l,v)=>`<tr class="lt-row"><th class="lt-th">${l}</th><td class="lt-td">${v}</td></tr>`,sec=(h,b)=>`<div class="lt-group"><div class="lt-section-head">${h}</div>${b}</div>`,ul=L=>`<ul class="lt-list">${L.map(x=>`<li>${x}</li>`).join('')}</ul>`;
@@ -351,11 +351,11 @@ function wonderDoc(w,total){const g=(l,v)=>`<tr class="lt-row"><th class="lt-th"
  ${sec('Differentiation',`<table class="lt-tbl"><tbody>${g('Support','Read the clue with a partner or an adult, and give a sentence starter for the prediction. Accept a drawing or a word as a first prediction.')}${g('Extension','Find a fourth fact from a trusted source and say where it came from, or write two clue sentences for a new wonder.')}${g('ESOL / learning support','Discuss the clue at home in the home language first, then say the prediction in English. Use pictures with the answer and facts.')}</tbody></table>`)}
  ${sec('Assessment for learning',`<table class="lt-tbl"><tbody>${g('Look and listen for','Predictions that use the clue, reasons that are given, and children linking a fact back to their prediction.')}${g('Evidence','Homework book (prediction and finding), class discussion')}${g('Next steps','Children who only guess are shown how to underline key words in the clue before predicting next week.')}</tbody></table>`)}
  ${sec('Reflection &amp; next steps',`<table class="lt-tbl"><tbody>${g('Student reflection','What was the best thing I found out this week?')}${g('Teacher reflection','<div class="lt-blank"></div>')}</tbody></table>`)}</div>`}
-function homeworkLessons(){const vs=verses().map(v=>verseObj(v)),ws=wonders().map(w=>wonderObj(w)),all=[...vs.map(v=>({t:'Memory verse',l:`Verse ${v.number}: ${v.reference}`,v})),...ws.map(w=>({t:'Weekly Wonder',l:`Wonder ${w.number}: ${w.answer}`,w}))];
+function homeworkLessons(){const vs=verses().map(v=>verseObj(v)),ws=wonders().map(w=>wonderObj(w)),all=[...(V.lp.hw==='wonder'?ws.map(w=>({t:'Weekly Wonder',l:`Wonder ${w.number}: ${w.answer}`,w})):vs.map(v=>({t:'Memory verse',l:`Verse ${v.number}: ${v.reference}`,v})))];
  const di=Math.min(V.lp.day||0,Math.max(0,all.length-1)),cur=all[di],hl='var(--c-homework)';
  const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">Homework</span><span class="lp-path">${cur.t}</span></div><h2 class="lp-h">${esc(cur.l)}</h2>${cur.v?`<div class="pl"><div class="pl-sec"><span class="pl-lab">Reference</span> ${esc(cur.v.reference)}</div><div class="pl-sec"><span class="pl-lab">Verse</span> ${esc(cur.v.text)}</div></div>`:wonderDoc(cur.w,ws.length)}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No homework items.</p>';
  return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div><div class="lp-tabs">${SUBJECTS.map(([k,l])=>`<button class="chip${k==='homework'?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
- <div class="lp-grid"><section class="card lp-side"><div class="lp-list" style="margin-top:0">${all.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}">${esc(o.l)}</button>`).join('')}</div></section><section>${body}</section></div>`}
+ <div class="lp-grid"><section class="card lp-side"><label class="fl">Homework type</label><select data-ch="hwtype" style="width:100%"><option value="verse"${V.lp.hw!=='wonder'?' selected':''}>Memory verses</option><option value="wonder"${V.lp.hw==='wonder'?' selected':''}>Weekly Wonder</option></select><div class="lp-list">${all.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}">${esc(o.l)}</button>`).join('')}</div></section><section>${body}</section></div>`}
 
 function planBody(sk,r,n,cur,s){const kv=[...r.items.slice(0,n-1).map((o,i)=>s.lv[i].val(o)),s.lv[n-1].val(cur)],key=sk+'|'+kv.join('|'),ff=fullFile(sk,kv);
  if(ff&&!(window.FULL&&_fullLoaded[ff]===2)){loadFull(ff,()=>{if(V.view==='lessons')render()});return'<div class="lt-doc"><p class="empty">Loading the full lesson plan…</p></div>'}
@@ -598,7 +598,7 @@ document.addEventListener('change',e=>{const t=e.target,c=t.dataset&&t.dataset.c
  if(!c)return;
  if(c==='pick')pickChange(t);else if(c==='mtopic')planPane(t.value,M&&M.id?ensureDay(M.d).blocks.find(x=>x.id===M.id):null);
  else if(c==='mhw')hwPrev();else if(c==='datepick'){if(t.value){V.date=nextSchoolDay(t.value);render()}}
- else if(c==='lpsel'){const l=+t.dataset.l;V.lp.sel=V.lp.sel.slice(0,l);V.lp.sel[l]=t.value;V.lp.day=0;render()}
+ else if(c==='hwtype'){V.lp.hw=t.value;V.lp.day=0;render()}else if(c==='lpsel'){const l=+t.dataset.l;V.lp.sel=V.lp.sel.slice(0,l);V.lp.sel[l]=t.value;V.lp.day=0;render()}
   else if(c==='termsel'){S.termId=t.value;save();render()}
  else if(c==='reliefdate'){const d=t.value;$('#rN').value=S.relief[d]||''}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();
