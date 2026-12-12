@@ -331,6 +331,8 @@ function subjectView(k){
 
 const FULLFILES={math:'math',writing:'writing',reading:'reading',devotion:'devotion',spelling:'spelling'};
 const fullFile=(sk,sel)=>sk==='topic'?({'2027 Topics':'topics2027','Te Reo Māori':'tereo','PE':'pe'}[sel&&sel[0]]||null):FULLFILES[sk];
+const LPTABS=()=>{const L=SUBJECTS.slice(),h=L.pop();L.push(['reo','Te reo Māori'],['pe','PE'],h);return L};
+const lpKey=(sk,sel)=>{if(sk==='topic'){const a=(sel||[])[0]||'';return a==='PE'?'pe':/Reo/.test(a)?'reo':'topic'}return baseSk(sk)};
 const _fullLoaded={};
 function loadFull(name,cb){if(!name||(window.FULL&&_fullLoaded[name]===2)){cb&&cb();return}
  if(_fullLoaded[name]===1){const t=setInterval(()=>{if(_fullLoaded[name]===2){clearInterval(t);cb&&cb()}},120);return}
@@ -375,7 +377,7 @@ function wonderDoc(w,total){const g=(l,v)=>`<tr class="lt-row"><th class="lt-th"
 function homeworkLessons(){const vs=verses().map(v=>verseObj(v)),ws=wonders().map(w=>wonderObj(w)),all=[...(V.lp.hw==='wonder'?ws.map(w=>({t:'Weekly Wonder',l:`Wonder ${w.number}: ${w.answer}`,w})):vs.map(v=>({t:'Memory verse',l:`Verse ${v.number}: ${v.reference}`,v})))];
  const di=Math.min(V.lp.day||0,Math.max(0,all.length-1)),cur=all[di],hl='var(--c-homework)';
  const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">Homework</span><span class="lp-path">${cur.t}</span></div><h2 class="lp-h">${esc(cur.l)}</h2>${cur.v?`<div class="pl"><div class="pl-sec"><span class="pl-lab">Reference</span> ${esc(cur.v.reference)}</div><div class="pl-sec"><span class="pl-lab">Verse</span> ${esc(cur.v.text)}</div></div>`:wonderDoc(cur.w,ws.length)}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No homework items.</p>';
- return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div><div class="lp-tabs">${SUBJECTS.map(([k,l])=>`<button class="chip${k==='homework'?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
+ return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div><div class="lp-tabs">${LPTABS().map(([k,l])=>`<button class="chip${k==='homework'?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
  <div class="lp-grid"><section class="card lp-side"><label class="fl">Homework type</label><select data-ch="hwtype" style="width:100%"><option value="verse"${V.lp.hw!=='wonder'?' selected':''}>Memory verses</option><option value="wonder"${V.lp.hw==='wonder'?' selected':''}>Weekly Wonder</option></select><div class="lp-list">${all.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}">${esc(o.l)}</button>`).join('')}</div></section><section>${body}</section></div>`}
 
 function planBody(sk,r,n,cur,s){const kv=[...r.items.slice(0,n-1).map((o,i)=>s.lv[i].val(o)),s.lv[n-1].val(cur)],key=baseSk(sk)+'|'+kv.join('|'),ff=fullFile(baseSk(sk),kv);
@@ -385,13 +387,13 @@ function planBody(sk,r,n,cur,s){const kv=[...r.items.slice(0,n-1).map((o,i)=>s.l
 function lessonsView(){
  if(!V.lp)V.lp={sk:'spelling',sel:[],day:0};if(V.lp.sk==='homework')return homeworkLessons();const sk=V.lp.sk,s=SRC[sk],r=resolve(s,V.lp.sel),n=s.lv.length;
  const subs=SUBJECTS;
- const pick=r.lists.slice(0,n-1).map((L,i)=>`<label class="fl">${esc(s.names[i])}</label><select data-ch="lpsel" data-l="${i}" style="width:100%">${L.map(o=>`<option value="${esc(s.lv[i].val(o))}"${o===r.items[i]?' selected':''}>${esc(s.lv[i].txt(o))}</option>`).join('')}</select>`).join('');
+ const AK=lpKey(sk,r.items.map(o=>o&&o.name));const pick=r.lists.slice(0,n-1).map((L,i)=>sk==='topic'&&i===0&&AK!=='topic'?'':(sk==='topic'&&i===0?(L=L.filter(o=>o.name!=='PE'&&!/Reo/.test(o.name))):0,`<label class="fl">${esc(s.names[i])}</label><select data-ch="lpsel" data-l="${i}" style="width:100%">${L.map(o=>`<option value="${esc(s.lv[i].val(o))}"${o===r.items[i]?' selected':''}>${esc(s.lv[i].txt(o))}</option>`).join('')}</select>`)).join('');
  const days=r.lists[n-1]||[],di=Math.min(V.lp.day||0,Math.max(0,days.length-1)),cur=days[di];
  const lab=o=>s.lbl(o),hl=`var(--c-${baseSk(sk)})`;
  const list=days.map((o,i)=>`<button class="lp-row${i===di?' on':''}" data-a="lpday" data-v="${i}" style="--c:${hl}"><b>${esc(sk==='math'||sk==='topic'&&false?'':'')}</b>${esc(lab(o))}</button>`).join('');
- const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">${esc((SUBJECTS.find(x=>x[0]===baseSk(sk))||[])[1])}</span><span class="lp-path">${r.items.slice(0,n-1).map(o=>esc(o&&(o.name||o.label)||'')).join(' › ')}</span></div><h2 class="lp-h">${esc(lab(cur))}</h2><div class="lp-brief"><span class="pl-lab">Weekly planner summary</span> ${esc(shortSum(cur.summary||''))}</div>${planBody(sk,r,n,cur,s)}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No lessons here yet.</p>';
+ const body=cur?`<div class="lp-card" style="background:${hl}"><div class="lp-top"><span class="lp-tag">${esc((LPTABS().find(x=>x[0]===AK)||[])[1])}</span><span class="lp-path">${r.items.slice(0,n-1).map(o=>esc(o&&(o.name||o.label)||'')).join(' › ')}</span></div><h2 class="lp-h">${esc(lab(cur))}</h2><div class="lp-brief"><span class="pl-lab">Weekly planner summary</span> ${esc(shortSum(cur.summary||''))}</div>${planBody(sk,r,n,cur,s)}<div class="row noprint" style="margin-top:12px"><button class="btn sm" data-a="lpprev">‹ Previous</button><button class="btn sm" data-a="lpnext">Next ›</button><button class="btn sm" onclick="window.print()">Print</button></div></div>`:'<p class="empty">No lessons here yet.</p>';
  return`<div class="bar"><h2>Lesson Plans</h2><span class="small">Browse every lesson plan, formatted like your planner</span></div>
- <div class="lp-tabs">${subs.map(([k,l])=>`<button class="chip${k===baseSk(sk)?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="lp-tabs">${LPTABS().map(([k,l])=>`<button class="chip${k===lpKey(sk,V.lp.sel)?' on':''}" data-a="lpsk" data-v="${k}">${l}</button>`).join('')}</div>
  <div class="lp-grid"><section class="card lp-side">${baseSk(sk)==='writing'?`<label class="fl">Writing part</label><select data-ch="wpart" style="width:100%">${[['vocab','Vocabulary'],['warmup','Warm-up'],['writing','Focus (writing process)']].map(([v,l])=>`<option value="${v}"${v===sk?' selected':''}>${l}</option>`).join('')}</select>`:''}${pick}<div class="lp-list">${list}</div></section><section>${body}</section></div>`}
 
 /* ---------- TODOS / NOTES ---------- */
@@ -534,7 +536,7 @@ function projectTerm(t){const c=srcOf(t),seq=mathSeq(c),vs=verses(),ws=wonders()
   const v=vs.length?vs[(c.verse.start-1+w)%vs.length]:null,wd=ws.length?ws[(c.wonder.start-1+w)%ws.length]:null;row.verse=v?v.reference:'';row.wonder=wd?wd.answer:'';W.push(row)}
  return{c,W}}
 const uniq=a=>[...new Set(a.filter(Boolean))];
-const unitShort=s=>mclean(s).replace(/^Te Reo Māori 2027 — /,'').replace(/^Term \d — (Morninglight 2027: )?/,'').replace(/^Term \d — (Writing Process: |Writing Keys|Vocabulary Focus: )/,'$1');
+const unitShort=s=>mclean(s).replace(/^Te Reo Māori 2027 — /,'').replace(/^Term \d:\s*/,'').replace(/^Term \d — (Morninglight 2027: )?/,'').replace(/^Term \d — (Writing Process: |Writing Keys|Vocabulary Focus: )/,'$1');
 function mapView(){const M2=V.map||(V.map={tab:'year'}),L=realTerms(),tab=M2.tab;
  const bar=`<div class="bar"><h2>Study Map</h2><span class="grow"></span><span class="row noprint"><button class="btn sm${tab==='year'?' on':''}" data-a="mapv" data-v="year">Whole year</button>${L.map(t=>`<button class="btn sm${tab===t.id?' on':''}" data-a="mapv" data-v="${t.id}">${esc(termNm(t))}</button>`).join('')}<button class="btn sm" data-a="print">Print</button></span></div>`;
  if(tab!=='year'){const t=L.find(x=>x.id===tab);if(t)return bar+mapTerm(t)}
@@ -548,7 +550,7 @@ function mapView(){const M2=V.map||(V.map={tab:'year'}),L=realTerms(),tab=M2.tab
   else if(k==='topic')h=`<div class="mi"><b>${esc(mclean(c.topic1.sel[1]))}</b></div>`;
   else if(k==='reo')h=uniq(W.flatMap(r=>r.reo.map(x=>unitShort(x[0].name)))).map(n=>`<div class="mi"><b>${esc(n)}</b></div>`).join('');
   else if(k==='pe')h=uniq(W.flatMap(r=>r.pe.map(x=>x[0].name))).map(n=>`<div class="mi"><b>${esc(n)}</b></div>`).join('');
-  else if(k==='hw'){const vs=uniq(W.map(r=>r.verse)),ws=uniq(W.map(r=>r.wonder));h=`<div class="mi"><b>Verses:</b> ${esc(vs[0]||'')} to ${esc(vs[vs.length-1]||'')}</div><div class="mi"><b>Weekly Wonders:</b> ${ws.length} (${esc(ws.slice(0,2).join(', '))}…)</div>`}
+  else if(k==='hw')h='<div class="mi"><b>Memory Verse</b></div><div class="mi"><b>Weekly Wonder</b></div><div class="mi"><b>Spelling</b></div><div class="mi"><b>Mad Math Minute or Basic Facts</b></div>';
   return h||'<span class="muted">Not planned yet</span>'};
  const evCell=({t})=>{const L2=[];calAll().filter(e=>e.from>=t.start&&e.from<=termEnd(t)&&e.cat!=='library').forEach(e=>L2.push(`${fmtShort(e.from)}: ${e.t}`));
   const off=[];for(let d=t.start;d<=termEnd(t);d=addDays(d,1))if(S.off[d]&&!isWeekend(d))off.push(`${fmtShort(d)}: ${S.off[d]}`);
@@ -630,16 +632,16 @@ function defaultSrc(t){const n=+((t.name.match(/Term\s*(\d)/i)||[])[1]||1),yr=P(
  const find=(arr,fn)=>(arr||[]).find(fn)||(arr||[])[0];
  const W=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes(y27&&n===2?'Writing Keys':'Writing Process')),
   VC=find(WRITING_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n+' — Vocabulary Focus')),WU=WRITING_LESSON_DATA.terms.find(x=>x.name==='Term '+n)||WRITING_LESSON_DATA.terms[0],
-  SP=find(SPELLING_LESSON_DATA.terms,x=>x.name.startsWith('Year 5 charts — Term '+n)),
+  SP=find(SPELLING_LESSON_DATA.terms,x=>x.name.startsWith((y27&&n>=3?'Year 6':'Year 5')+' charts — Term '+n)),
   DV=find(DEVOTIONS_LESSON_DATA.terms,x=>x.name.startsWith('Term '+n)&&x.name.includes('2027')),
   RD=(y27&&READING_LESSON_DATA.topics.find(x=>({1:/^Boy/,2:/Bible Stories/,3:/BFG/,4:/Japanese Legends/})[n]&&({1:/^Boy/,2:/Bible Stories/,3:/BFG/,4:/Japanese Legends/})[n].test(x.name)))||READING_LESSON_DATA.topics[0],
   areas=TOPIC_LESSON_DATA.areas,A27=areas.find(a=>a.name==='2027 Topics'),AA=areas.find(a=>a.name==='All'),REO=areas.find(a=>/Reo/.test(a.name)),PEA=areas.find(a=>a.name==='PE');
  const T1=A27?{a:A27,u:A27.units[Math.min(n-1,A27.units.length-1)]}:{a:areas[0],u:areas[0].units[0]};
  const T2u=REO&&(REO.units.find(u=>y27?u.name.includes('2027 — Term '+n):u.name.includes('Term '+n))||REO.units[0]);
  const r={math:{sel:[MATH_LESSON_DATA.topics[0].name],start:1},writing:{sel:[W&&W.name],start:1},vocab:{sel:[VC&&VC.name],start:1},warmup:{sel:[WU&&WU.name],start:1},reading:{sel:[RD&&RD.name],start:1},spelling:{sel:[SP&&SP.name],start:1},devotion:{sel:[DV&&DV.name],start:1},
-  topic1:{sel:[T1.a&&T1.a.name,T1.u&&T1.u.name],start:1},topic2:{sel:[REO&&REO.name,T2u&&T2u.name],start:1},pe:{sel:[PEA&&PEA.units.length?PEA.units[(n-1)%PEA.units.length].name:''],start:1},verse:{start:1},wonder:{start:1}};
+  topic1:{sel:[T1.a&&T1.a.name,T1.u&&T1.u.name],start:1},topic2:{sel:[REO&&REO.name,T2u&&T2u.name],start:1},pe:{sel:[PEA&&PEA.units.length?((y27&&PEA.units.find(u=>u.name===({1:'Netball',2:'Soccer',3:'Athletics',4:'Teeball'})[n]))||PEA.units[(n-1)%PEA.units.length]).name:''],start:1},verse:{start:1},wonder:{start:1}};
  /* later terms carry on from where the term before stopped (maths chapters, te reo, PE, verses, wonders) */
- try{const prev=realTerms().filter(x=>x.start<t.start).pop();if(prev){const pc=srcOf(prev),q=sess(prev);r.math=mathAt(mathPos(pc)+q.math);r.verse={start:(pc.verse.start||1)+prev.weeks};r.wonder={start:(pc.wonder.start||1)+prev.weeks};r.topic2={sel:pc.topic2.sel.slice(),start:pc.topic2.start+q.reo};r.pe={sel:pc.pe.sel.slice(),start:pc.pe.start+q.pe}}}catch(e){console.warn('carry',e)}
+ try{const prev=realTerms().filter(x=>x.start<t.start).pop();if(prev){const pc=srcOf(prev),q=sess(prev);r.math=mathAt(mathPos(pc)+q.math);r.verse={start:(pc.verse.start||1)+prev.weeks};r.wonder={start:(pc.wonder.start||1)+prev.weeks};r.topic2={sel:pc.topic2.sel.slice(),start:pc.topic2.start+q.reo};if(!y27||r.pe.sel[0]===pc.pe.sel[0])r.pe={sel:pc.pe.sel.slice(),start:pc.pe.start+q.pe}}}catch(e){console.warn('carry',e)}
  return r}
 function srcValid(c){try{return c.devotion.sel[0]&&SRC.devotion.data().terms.some(x=>x.name===c.devotion.sel[0])&&MATH_LESSON_DATA.topics.some(x=>x.name===c.math.sel[0])&&c.spelling&&SPELLING_LESSON_DATA.terms.some(x=>x.name===c.spelling.sel[0])}catch(e){return false}}
 function builderOpen(){const t=curTerm();if(!t.src||!srcValid(t.src))t.src=defaultSrc(t);const c=t.src;if(!c.pe)c.pe=defaultSrc(t).pe;if(!c.vocab||!c.warmup){const dd=defaultSrc(t);c.vocab=dd.vocab;c.warmup=dd.warmup}
@@ -746,7 +748,7 @@ function download(name,text){const a=document.createElement('a');a.href=URL.crea
 
 /* ---------- actions ---------- */
 const A={
- go:e=>setView(e.dataset.v),fullplan:e=>{const b=blocksFor(e.dataset.d).find(x=>x.id===e.dataset.id);if(b)openFull(b,e.dataset.part)},lpsk:e=>{V.lp={sk:e.dataset.v,sel:[],day:0};render()},lpprev:()=>{lpStep(-1)},lpnext:()=>{lpStep(1)},lpday:e=>{V.lp.day=+e.dataset.v;render()},subj:e=>setView('subject',{subj:e.dataset.v}),theme:e=>{S.theme=e.dataset.v;save();render()},
+ go:e=>setView(e.dataset.v),fullplan:e=>{const b=blocksFor(e.dataset.d).find(x=>x.id===e.dataset.id);if(b)openFull(b,e.dataset.part)},lpsk:e=>{const v=e.dataset.v;V.lp=v==='pe'?{sk:'topic',sel:['PE'],day:0}:v==='reo'?{sk:'topic',sel:['Te Reo Māori'],day:0}:{sk:v,sel:[],day:0};render()},lpprev:()=>{lpStep(-1)},lpnext:()=>{lpStep(1)},lpday:e=>{V.lp.day=+e.dataset.v;render()},subj:e=>setView('subject',{subj:e.dataset.v}),theme:e=>{S.theme=e.dataset.v;save();render()},
  open:e=>{const k=e.dataset.d+'|'+e.dataset.id;V.open=V.open===k?null:k;render()},
  edit:e=>{ev&&ev.stopPropagation;editorOpen(e.dataset.d,e.dataset.id)},add:e=>editorOpen(e.dataset.d),
  goday:e=>{V.date=e.dataset.d;setView('today')},goweek:e=>{V.wk=mondayOf(e.dataset.d);setView('week')},

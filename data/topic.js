@@ -3355,6 +3355,131 @@ window.TOPIC_LESSON_DATA = {
        ]
       }
      ]
+    },
+    {
+     "name": "Athletics",
+     "weeks": [
+      {
+       "name": "Week 1",
+       "days": [
+        {
+         "day": "Monday",
+         "title": "Lesson 1: Ready, Set, Go",
+         "summary": "Part of the Sprinting Foundations block, this lesson focuses on sprint starts (standing and crouch). Reaction Starts: pairs face the same way on a line; one gives a signal (clap or ‘go’) and the other sprints 10m, then they swap. Crouch Start Practice: learners practise on your marks, set, go from a low start, with a slow demonstration of each position first. Chase the Tail: one runner starts with a short head start and the partner tries to catch them over 20m. The Big Game, Sprint Showdown: heats of four sprint 20m off a call; the winner of each heat moves up a lane group while the others cheer the next race. Value focus: Aroha, encouraging teammates whose starts feel wobbly on the first day, and cheering every runner home. Faith connection: Hebrews 12:1 — run with perseverance the race marked out for us. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Tuesday",
+         "title": "Lesson 2: Arms and Posture",
+         "summary": "Part of the Sprinting Foundations block, this lesson focuses on sprint technique (arms, knees, posture). Arm Swing Stations: in a standing line, students swing arms fast for 10 seconds, rest, and repeat; then add a jog. Ladder Runs: students run through a ladder of ropes laid flat, one foot per gap, then sprint out. Tall Runner Relay: teams run 20m with perfect posture, then tag the next runner. The Big Game, Technique Tag: taggers must use good running form; anyone who tags with poor form hands back the point and the tag. Value focus: Mōhio, learning how our bodies are designed to move and giving thanks for them. Faith connection: Psalm 139:14 — we are fearfully and wonderfully made. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Wednesday",
+         "title": "Lesson 3: Top Speed",
+         "summary": "Part of the Sprinting Foundations block, this lesson focuses on reaching and holding top speed. Flying 20s: students run a 20m build-up then sprint through a timed 20m zone. Wicket Runs: runners sprint over low cones placed at even spacing to find a good stride length. Team Times: teams add up their members’ times; the team that improves most on a previous total wins. The Big Game, Speed Relay Cup: teams run a shuttle relay over 30m, with each runner aiming to hold full speed through the zone. Value focus: Manaaki, using the speed we have been given, and cheering others on with theirs. Faith connection: Colossians 3:23 — work at it with all your heart as for the Lord. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Thursday",
+         "title": "Lesson 4: Finish Strong",
+         "summary": "Part of the Sprinting Foundations block, this lesson focuses on running through the finish line. Line Hit: pairs race 20m with a finish tape; the finishing lean is practised at half speed first. Come From Behind: runners start with staggered starts and try to catch the runner in front by the line. Finish Photo: pairs take turns judging who crossed the line first and recording the result. The Big Game, Heat and Final: run heats, then a final with the heat winners; all students rotate through judging, starting and cheering roles. Value focus: Pānga, finishing what we start and encouraging others to do the same. Faith connection: Philippians 3:14 — press on toward the goal. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Friday",
+         "title": "Lesson 5: Sprint Mini-Meet",
+         "summary": "Part of the Sprinting Foundations block, this lesson focuses on sprint races and personal bests. Sprint Heats: run 50m heats with timers and recorders. Personal Best Race: each student races the clock to beat a previous time. Officials Rotation: students take turns as starter, timer, judge and recorder. The Big Game, Sprint Mini-Meet: a short meet where every student runs a 50m race, with officials working and results recorded. Value focus: Aroha, celebrating every personal best and encouraging every runner. Faith connection: 1 Corinthians 9:24 — run in such a way as to get the prize. Curriculum focus: Strand B, movement concepts and motor skills."
+        }
+       ]
+      },
+      {
+       "name": "Week 2",
+       "days": [
+        {
+         "day": "Monday",
+         "title": "Lesson 6: Baton Basics",
+         "summary": "Part of the Relays and Distance Running block, this lesson focuses on holding, carrying and handing over a baton. Stand-and-Pass: pairs stand and pass the baton from right to left, then left to right. Walking Exchanges: pairs walk and pass the baton in a 10m zone. Team Baton Circle: teams jog in a circle, passing the baton to the next runner as they pass the start point. The Big Game, Baton Relay Basics: teams run a short relay with passes inside a marked zone. Value focus: Manaaki, working as a team and looking after something that belongs to the group. Faith connection: Ecclesiastes 4:9 — two are better than one. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Tuesday",
+         "title": "Lesson 7: The Exchange",
+         "summary": "Part of the Relays and Distance Running block, this lesson focuses on baton exchange zones and timing. Check Marks: pairs find a check mark that tells the receiver when to start. Non-Visual Pass: receivers reach back with an open hand and the passer places the baton in it. Zone Practice: pairs practise a full-speed exchange inside a zone. The Big Game, Exchange Challenge: teams complete a full relay, scoring a bonus if every pass is inside the zone. Value focus: Mōhio, knowing our place on the team and trusting each other. Faith connection: 1 Corinthians 12:12 — one body with many parts. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Wednesday",
+         "title": "Lesson 8: Pace Yourself",
+         "summary": "Part of the Relays and Distance Running block, this lesson focuses on pacing over a longer distance. Talking Pace Laps: students run laps at a pace they can chat at. Even Pace Challenge: students aim for the same lap time on each lap. Buddy Pacers: a pair runs together, with one setting the pace and the other keeping it steady. The Big Game, Distance Challenge: teams run as many steady laps as they can in 6 minutes, combining their totals. Value focus: Pānga, running our own race and encouraging others to keep going. Faith connection: Isaiah 40:31 — those who hope in the Lord will run and not grow weary. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Thursday",
+         "title": "Lesson 9: Run Your Race",
+         "summary": "Part of the Relays and Distance Running block, this lesson focuses on endurance running and goal setting. Goal Cards: students set a goal for a 6-minute run and record laps. Pyramid Run: students run 1, 2, 3 laps then back down, walking between each. Team Distance: team members run in turn to build a team total distance. The Big Game, Marathon Mile: teams combine to run an imaginary ‘mile’ in as few minutes as possible, taking turns over short loops. Value focus: Manaaki, using our energy to keep going and serve our team. Faith connection: Galatians 6:9 — don’t grow weary of doing good. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Friday",
+         "title": "Lesson 10: Relay Carnival",
+         "summary": "Part of the Relays and Distance Running block, this lesson focuses on relay races and team spirit. 4x50m Relay: teams run a 4 x 50m relay with clean exchanges. Shuttle Relay: teams run a shuttle relay with a turn cone. Medley Relay: each leg uses a different movement such as skipping, bounding, sprinting or backwards jogging. The Big Game, Relay Carnival: teams rotate through three relay races, earning points for clean exchanges, good effort and encouragement. Value focus: Aroha, showing love to every team by cheering them on. Faith connection: Romans 12:10 — be devoted to one another in love. Curriculum focus: Strand B, movement concepts and motor skills."
+        }
+       ]
+      },
+      {
+       "name": "Week 3",
+       "days": [
+        {
+         "day": "Monday",
+         "title": "Lesson 11: Run-Up and Take-Off",
+         "summary": "Part of the Jumping Events block, this lesson focuses on long jump run-up and take-off. Find Your Foot: students jump over a low line to find their natural take-off foot. Run-Up Markers: students run 8–10 steps and mark where their take-off foot lands. Bounce and Drive: students run up and drive a knee up, landing on both feet. The Big Game, Jump Zone: students run up and jump into a marked zone, earning points for hitting the take-off mark. Value focus: Mōhio, learning how God made our bodies to jump and giving thanks. Faith connection: Psalm 18:29 — with my God I can leap over a wall. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Tuesday",
+         "title": "Lesson 12: Fly and Land",
+         "summary": "Part of the Jumping Events block, this lesson focuses on flight and landing in the long jump. Soft Landings: students jump from a low line into the pit, landing on both feet. Reach Forward: students aim their feet forward at a marker placed in the pit. Measure It: pairs measure each jump and record it. The Big Game, Long Jump Challenge: students complete 3 jumps, with the farthest counting as their best. Value focus: Manaaki, using our bodies safely and helping others land well. Faith connection: Proverbs 3:6 — He will make our paths straight. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Wednesday",
+         "title": "Lesson 13: Hop, Step, Jump",
+         "summary": "Part of the Jumping Events block, this lesson focuses on triple jump rhythm. Hop-Step-Jump Rhythm: students practise the triple jump rhythm along a line without a pit. Hoop Hops: students hop, step and jump through hoops in a line. Pit Jump: students perform a full triple jump into the pit. The Big Game, Triple Challenge: teams add up their longest jumps; the highest team total wins. Value focus: Pānga, making each part of the jump count and encouraging others. Faith connection: Hebrews 12:1 — throw off what hinders and run the race. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Thursday",
+         "title": "Lesson 14: Scissor Jump",
+         "summary": "Part of the Jumping Events block, this lesson focuses on high jump (scissor technique). Angle Run-Ups: students practise angled approaches to a line on the ground. Low Bar Scissors: students scissor over a low elastic with soft landings. Height Ladder: students aim to clear a bar raised in small steps. The Big Game, High Jump Challenge: students take turns clearing the bar, with a spotter and a recorder at each stand. Value focus: Aroha, looking after each other at the landing mat and celebrating each clearance. Faith connection: Psalm 121:2 — our help comes from the Lord. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Friday",
+         "title": "Lesson 15: Jump Mini-Meet",
+         "summary": "Part of the Jumping Events block, this lesson focuses on long jump and high jump meet. Long Jump Heats: students take three jumps with the best one recorded. High Jump Heights: students attempt heights with up to three tries each. Officials Rotation: students rotate as measurer, raker, recorder and spotter. The Big Game, Jump Mini-Meet: a short meet with rotating events and officials, with results recorded for everyone. Value focus: Manaaki, serving our team as officials, measurers and encouragers. Faith connection: 1 Peter 4:10 — use your gifts to serve others. Curriculum focus: Strand B, movement concepts and motor skills."
+        }
+       ]
+      },
+      {
+       "name": "Week 4",
+       "days": [
+        {
+         "day": "Monday",
+         "title": "Lesson 16: Throw Fundamentals",
+         "summary": "Part of the Throwing and Athletics Day block, this lesson focuses on basic throwing action (push and throw). Target Throws: students throw beanbags at hoops and score points for accuracy. Step and Throw: students practise stepping forward with the opposite foot as they throw. Distance Zones: students aim to land their throw in a distance zone and score points. The Big Game, Throw Challenge: teams take turns throwing for accuracy and distance with a team total. Value focus: Mōhio, learning how our bodies are made to push, throw and balance. Faith connection: Psalm 18:32 — it is God who arms me with strength. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Tuesday",
+         "title": "Lesson 17: Shot Put Push",
+         "summary": "Part of the Throwing and Athletics Day block, this lesson focuses on shot put technique with soft shots. Wall Push: students practise pushing a soft shot from the neck toward a wall target. Standing Put: students push the shot from a standing stance into a marked zone. Step and Put: students add a step to build momentum before pushing. The Big Game, Shot Put Challenge: students take three puts with the best counting; everyone measures and records. Value focus: Manaaki, using our strength to help and serve others. Faith connection: Isaiah 41:10 — I will strengthen you and help you. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Wednesday",
+         "title": "Lesson 18: Turbo Throw",
+         "summary": "Part of the Throwing and Athletics Day block, this lesson focuses on turbo javelin / vortex throw. Aim and Release: students practise the arm action with a gentle throw. Step and Throw: students add a step and throw for distance. Distance Zones: students aim to land in the farthest zone possible. The Big Game, Turbo Distance Challenge: teams take turns throwing and add their best throws for a team total. Value focus: Pānga, throwing with care and aiming to bring glory to God. Faith connection: 1 Corinthians 10:31 — whatever you do, do it all for the glory of God. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Thursday",
+         "title": "Lesson 19: Meet Prep",
+         "summary": "Part of the Throwing and Athletics Day block, this lesson focuses on preparing for our athletics carnival. Event Cards: students choose events and write goals on cards. Official Training: students practise starter, timer, measurer and recorder roles. Team Rehearsal: teams rehearse their rotation and cheers. The Big Game, Mini Carnival Rehearsal: teams rotate through short versions of each event. Value focus: Manaaki, preparing well and serving others as helpers and officials. Faith connection: Luke 14:28 — plan before you begin. Curriculum focus: Strand B, movement concepts and motor skills."
+        },
+        {
+         "day": "Friday",
+         "title": "Lesson 20: Athletics Day",
+         "summary": "Part of the Throwing and Athletics Day block, this lesson focuses on class athletics carnival. Sprint Station: students run a 50m sprint and record their time. Jump Station: students complete a long jump or high jump with measurements. Throw Station: students complete a shot put or vortex throw. The Big Game, Athletics Carnival: teams rotate through sprint, jump and throw stations, earning points for effort, teamwork and personal bests. Value focus: Aroha, celebrating each other’s efforts and giving thanks for the gifts God has given each of us. Faith connection: Colossians 3:17 — whatever you do, do it in the name of the Lord Jesus. Curriculum focus: Strand B, movement concepts and motor skills."
+        }
+       ]
+      }
+     ]
     }
    ]
   }
